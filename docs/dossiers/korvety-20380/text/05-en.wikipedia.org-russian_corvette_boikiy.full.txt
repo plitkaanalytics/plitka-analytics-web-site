@@ -1,0 +1,786 @@
+URL:         https://en.wikipedia.org/wiki/Russian_corvette_Boikiy
+Кінцевий:    https://en.wikipedia.org/wiki/Russian_corvette_Boikiy
+Заголовок:   Russian corvette Boikiy - Wikipedia
+Дата публ.:  2011-04-18
+Завантажено: 2026-11-24 08:23 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 162106
+Оригінал:    raw/05-en.wikipedia.org-russian_corvette_boikiy.html
+sha256:      8ee0ee5d2fdfc1d4412886717a3c7df0bf16015b8f8927035740fe683d03d2b1
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 22
+==============================================================================
+Russian corvette Boikiy - Wikipedia
+From Wikipedia, the free encyclopedia
+Steregushchiy-class Russian warship
+For other ships with the same name, see
+2 × MTPU pedestal 14.5 mm machine gun
+9M100 SAM quad-packed configuration
+tubes (for Paket-NK anti-sub/anti-torpedo torpedoes)
+Hero of the Russian Federation Aldar Tsydenzhapov
+List of corvettes of the Russian Navy
+Shipwrecks and maritime incidents in 2026
+https://en.wikipedia.org/w/index.php?title=Russian_corvette_Boikiy&oldid=1387191250
+Ships involved in the Russian invasion of Ukraine
+Naval ships commissioned in 2013
+Articles with short description
+Short description is different from Wikidata
+CS1 Russian-language sources (ru)
+Articles containing Russian-language text
+Pages using shipwrecks navbox footer with missing navigation links
+This page was last edited on 22 November 2026, at 23:53
+Creative Commons Attribution-ShareAlike 4.0 License
+additional terms may apply. By using this site, you agree to the
+. Wikipedia® is a registered trademark of the
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russian corvette Boikiy - Wikipedia
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+History
+Toggle History subsection
+1.1
+June 2026 strike
+2
+References
+Toggle the table of contents
+Russian corvette
+Boikiy
+6 languages
+Deutsch
+Français
+Polski
+Русский
+Українська
+中文
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikimedia Commons
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Steregushchiy-class Russian warship
+For other ships with the same name, see
+Soviet ship Boyky
+.
+Russian corvette
+Boikiy
+History
+Russia
+Name
+Boikiy
+Builder
+Severnaya Verf
+Laid down
+27 July 2005
+Launched
+15 April 2011
+Commissioned
+14 May 2013
+Status
+Heavily damaged while in drydock
+General characteristics
+Class & type
+Steregushchiy
+-class
+corvette
+Displacement
+2,100
+t
+(2,100
+long tons
+) full load
+Length
+104.5
+m (342
+ft 10
+in)
+Beam
+11.1
+m (36
+ft 5
+in)
+Draught
+3.7
+m (12
+ft 2
+in)
+Propulsion
+2 shaft
+CODAD
+, 4 16D49 diesels 24,000
+hp (18,000
+kW), power supply AC 380/220 V, 50 Hz, 4 × 630 kW diesel genset
+Speed
+26 knots (48
+km/h; 30
+mph)
+Range
+4,000
+nmi (7,400
+km) at 14 knots (26
+km/h; 16
+mph)
+Endurance
+15 days
+Complement
+100
+Sensors &
+processing systems
+Air search radar: Furke-E 3D, E/F band Monument targeting radar
+Electronic warfare
+& decoys
+TK-25E-5 ECM, 4 × PK-10 decoy launchers
+Armament
+1 × Arsenal A-190 100 mm gun
+2 × MTPU pedestal 14.5 mm machine gun
+12-cell Redut VLS
+[
+1
+]
+9M96E/M SAM
+9M100 SAM quad-packed configuration
+8 × 3M24 Uran missiles
+2 × AK-630М CIWS
+2 × quad 330 mm
+torpedo
+tubes (for Paket-NK anti-sub/anti-torpedo torpedoes)
+Aircraft carried
+Helipad for
+Ka-27
+helicopter
+Boikiy
+(
+Russian
+:
+Бойкий
+,
+lit.
+'
+Brisk
+'
+) is a
+Steregushchiy
+-class
+corvette
+of the
+Russian Navy
+, the third ship of that class. The ship was launched on 15 April 2011 and was
+commissioned
+on 14 May 2013. In June 2026,
+Boikiy
+was struck by
+drones
+while docked at the
+Kronstadt
+naval base in Saint Petersburg, Russia.
+History
+[
+edit
+]
+Construction commenced in July 2005 and it was launched on 15 April 2011. She was presented to the
+Baltic Fleet
+for final inspection by the Navy on 16 March 2012, ahead of her commissioning later in the year.
+[
+2
+]
+On 16 November 2012, it was reported that the corvette had passed the shipyard's sea trials; about 70 certificates were signed then. JSC Arsenal intended to produce a 100-mm gun mount A190-01 for the corvette. In late 2012, the ship moved to Baltiysk, which initiated state acceptance trials, as the second phase of sea trials.
+[
+3
+]
+[
+4
+]
+On 14 May 2013, the corvette was handed over to the Russian Navy.
+[
+5
+]
+In April 2017,
+Boikiy
+and sister
+Soobrazitelny
+were escorted through the
+English Channel
+by
+HMS
+Sutherland
+.
+[
+6
+]
+On 20 March 2021,
+Boikiy
+, accompanied by
+tank landing ships
+(LSTs)
+Korolyov
+,
+Minsk
+and
+Kaliningrad
+transited the English Channel unannounced.
+[
+7
+]
+A significance of the deployment was the lack of the public announcement of the exit to sea by the Baltic Fleet, and the strong amphibious component of the ship detachment. The deployment could have simulated keeping the
+sea lines of communication
+between the Baltic and Black Sea Fleets open in a wartime scenario. Since the mission took place soon after the exercise of
+USS
+Dwight D. Eisenhower
+and
+Tonnerre
+with the
+Greek Navy
+, the deployment could have been meant to relieve the besieged Black Sea Fleet in drills.
+[
+8
+]
+The four-ship detachment then separated:
+Kaliningrad
+and
+Korolyov
+entered the Mediterranean Sea on 25 March, while
+Boikiy
+and
+Minsk
+returned to the Baltic Sea on 27 March.
+[
+9
+]
+On 22 March, the three LSTs of the Baltic Fleet were joined by two LSTs of the Northern Fleet:
+Aleksandr Otrakovsky
+and
+Kondopoga
+, escorted by the tug
+SB-406 Vikhr
+.
+In early March 2025,
+Boikiy
+was part of a task group tracked by
+HMS
+Somerset
+for three days as she made her way through the English Channel and North Sea, escorting the Russian merchant vessel
+Baltic Leader
+on her return from the seaport and Russian naval base of
+Tartus
+, Syria, to Russia.
+[
+10
+]
+On 21 June 2025, the ship was identified passing through the
+English Channel
+while escorting two
+Russian shadow fleet
+tankers,
+Selva
+and
+Sierra
+.
+[
+11
+]
+[
+12
+]
+Boikiy
+disguised itself by broadcasting a
+spoofed
+shared Maritime Mobile Service Identity (MMSI), making it appear in tracking systems as different maritime objects. The ship was reported active as of early 2026.
+[
+13
+]
+June 2026 strike
+[
+edit
+]
+On 3 June 2026,
+Boikiy
+was struck by at least two
+drones
+while in dry dock at the
+Kronstadt
+naval base in
+Saint Petersburg
+, Russia. Satellite imagery and video from the dock showed the ship engulfed in fire with severe damage to the ship's superstructure.
+[
+14
+]
+[
+15
+]
+[
+16
+]
+The damage was described as "catastrophic", with the ship's integrated mainmast completely collapsed and the bridge likely severely damaged.
+[
+17
+]
+[
+18
+]
+The UK-based publication
+Navy Lookout
+assessed that
+Boikiy
+"will require an extensive programme of repair and system replacement" before it is returned to service, and that "there is a realistic prospect that the damage could be assessed as beyond economic repair" given constraints in Russia's industrial base.
+[
+17
+]
+References
+[
+edit
+]
+↑
+"Третье поколение "Сообразительных". Зачем России корветы"
+[
+The third generation of "Steregushchy". Why Russia needs corvettes
+]
+.
+RIA Novosti
+(in Russian). 31 March 2010
+. Retrieved
+20 February
+2015
+.
+↑
+"Russian Navy to Commission Corvette Boiky"
+.
+Shipbuilding Tribune
+. 22 March 2012. Archived from
+the original
+on 20 February 2015
+. Retrieved
+23 March
+2012
+.
+↑
+"Russian Navy to Receive Corvette Boiky by Year End"
+.
+Rusnavy.com
+. 16 November 2012. Archived from
+the original
+on 1 February 2013
+. Retrieved
+20 February
+2015
+.
+↑
+"Russian Navy to Receive Newest Baltic Fleet Warship"
+.
+NavalToday.com
+. 8 May 2013
+. Retrieved
+20 February
+2015
+.
+↑
+"Boikiy (532) Guide-Missile Corvette / Frigate Warship"
+.
+www.militaryfactory.com
+. Retrieved
+8 June
+2026
+.
+↑
+"HMS Sutherland escorts two Russian warships past UK coastline"
+.
+Royal Navy
+. 15 April 2017
+. Retrieved
+18 April
+2017
+.
+↑
+"Russian Baltic Fleet naval group fulfilling deployment tasks in Atlantic, says source"
+.
+TASS
+. 22 March 2021
+. Retrieved
+24 March
+2021
+.
+↑
+"USS Dwight D. Eisenhower Conducts Interoperability Exercise with Hellenic Armed Forces"
+.
+U.S. 6th Fleet
+. 11 March 2021
+. Retrieved
+18 March
+2021
+.
+↑
+"Ropucha LST deployment – Spring 2021"
+.
+Russian Fleet Analysis
+. 25 March 2021
+. Retrieved
+30 March
+2021
+.
+↑
+"Russian warship tracked near British waters by Royal Navy"
+. 6 March 2025. Archived from
+the original
+on 6 March 2025
+. Retrieved
+6 March
+2025
+.
+↑
+"Russian naval ship 'disguised' itself while passing through English Channel"
+. 24 June 2025
+. Retrieved
+5 June
+2026
+.
+↑
+"Russian warship escorts sanctioned "shadow fleet" tankers through the English Channel"
+. 23 June 2025
+. Retrieved
+5 June
+2026
+.
+>
+↑
+Van Lokeren, Frederik (6 January 2026).
+"Russian Naval Operations - Weekly Situation Report"
+.
+Russian Fleet Analysis
+. Retrieved
+10 January
+2026
+.
+↑
+"Досье Шпиона"
+.
+Telegram
+. Retrieved
+4 June
+2026
+.
+↑
+Vladyslav Khomenko (3 June 2026).
+"Russian Corvette Boikiy Likely Suffers Severe Superstructure Damage in Fire, Satellite Images Show"
+.
+militarnyi
+. Retrieved
+4 June
+2026
+.
+↑
+"Russian corvette Boikiy, known for escorting "shadow fleet" ships through the English Channel, hit by Ukrainian drones in Kronstadt"
+.
+The Insider
+. 3 June 2026
+. Retrieved
+10 June
+2026
+.
+1
+2
+NavyLookout (5 June 2026).
+"No safe harbour: Ukrainian drones strike Russian warship in the Baltic for the first time - Navy Lookout"
+. Retrieved
+13 June
+2026
+.
+↑
+"Leaked video confirms Ukrainian drones destroyed Russian corvette Boikiy in St Petersburg attack"
+.
+Army Recognition
+. 6 June 2026
+. Retrieved
+10 June
+2026
+.
+v
+t
+e
+Steregushchiy
+-class corvettes
+Steregushchiy
+Soobrazitelny
+Boikiy
+Sovershennyy
+Stoikiy
+Gromkiy
+Retiviy
+/
+Merkury
+Strogiy
+Hero of the Russian Federation Aldar Tsydenzhapov
+Rezkiy
+Grozniy
+Braviy
+List of corvettes of the Russian Navy
+v
+t
+e
+Shipwrecks and maritime incidents in 2026
+Shipwrecks
+23 January:
+Devon Bay
+26 January:
+Trisha Kerstin 3
+31 January:
+Ethel von Brixham
+3 February:
+Chios migrant boat
+9 April:
+Tanjina Sultana
+4 May:
+Ballina boating accident
+2
+July:
+Pilot
+5 July:
+Victory Chimes
+12 July:
+USS
+Mobile Bay
+17 July:
+USS
+Peleliu
+18 July:
+Barima
+,
+Kokopo sea tragedy
+11 August:
+Mbuya Nehanda
+30 August:
+Filo Jet
+9 September:
+June Aster
+11 September:
+MV
+Matui
+13 September:
+Virgo Transport 8
+11 November:
+United States
+13 November:
+American Heritage
+(collision)
+Military action
+(
+Russo-Ukrainian war
+)
+2 March:
+Admiral Makarov
+Admiral Essen
+4 March:
+Arctic Metagaz
+3 June:
+Boikiy
+21 November:
+Sparta II
+22 November:
+Merkury
+Military action
+(
+2026
+Iran
+war
+)
+28 February:
+IRIS
+Jamaran
+IRIS
+Makran
+IRIS
+Shahid Bagheri
+IRIS
+Sahand
+1 March:
+IRIS
+Bayandor
+IRIS
+Naghdi
+IRIS
+Shahid Mahdavi
+IRIS
+Sabalan
+IRIS
+Zagros
+3 March:
+IRIS
+Fateh
+IRIS
+Shahid Soleimani
+IRIS
+Shahid Sayyad Shirazi
+4 March:
+IRIS
+Dena
+sinking
+IRIS
+Shahid Rais-Ali Delvari
+11 March:
+IRIS
+Abu Mahdi al-Muhandis
+IRIS
+Alvand
+Mayuree Naree
+18 March:
+IRIS
+Deylaman
+22 March:
+IRIS
+Hamzeh
+19 April:
+Touska
+Other incidents
+26 February:
+HSwMS
+Rapp
+,
+Zhigulevsk
+(Øresund drone incident)
+7 January:
+Marinera
+(
+Bella 1
+)
+M Sophia
+9 January:
+Olina
+(
+Minerva M
+)
+15 January:
+Veronica
+25 February:
+Cuban boat
+April–May:
+Hondius
+hantavirus outbreak
+3 May:
+Alpine Eternity
+14 June:
+Smyrtos
+16 June:
+Bright Future
+(English Channel incident)
+18 November:
+New Mwanza
+20 November:
+Bayelsa boat
+2025
+2027
+Retrieved from "
+https://en.wikipedia.org/w/index.php?title=Russian_corvette_Boikiy&oldid=1387191250
+"
+Categories
+:
+Steregushchiy-class corvettes
+2011 ships
+Ships built at Severnaya Verf
+Maritime incidents in 2026
+Ships involved in the Russian invasion of Ukraine
+Naval ships commissioned in 2013
+Hidden categories:
+Articles with short description
+Short description is different from Wikidata
+Use dmy dates from June 2021
+CS1 Russian-language sources (ru)
+Articles containing Russian-language text
+Pages using shipwrecks navbox footer with missing navigation links
+This page was last edited on 22 November 2026, at 23:53
+(UTC)
+.
+Page was rendered with
+Parsoid
+.
+Text is available under the
+Creative Commons Attribution-ShareAlike 4.0 License
+;
+additional terms may apply. By using this site, you agree to the
+Terms of Use
+and
+Privacy Policy
+. Wikipedia® is a registered trademark of the
+Wikimedia Foundation, Inc.
+, a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Russian corvette
+Boikiy
+6 languages
+Add topic

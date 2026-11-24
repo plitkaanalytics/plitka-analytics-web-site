@@ -1,0 +1,241 @@
+URL:         https://jamestown.org/?p=84602
+Кінцевий:    https://jamestown.org/new-generation-of-russian-naval-vessels-riven-with-serious-shortcomings/
+Заголовок:   New Generation of Russian Naval Vessels Riven With Serious Shortcomings - Jamestown
+Дата публ.:  2019-11-12
+Завантажено: 2026-11-24 08:23 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 193527
+Оригінал:    raw/09-jamestown.org-index.html
+sha256:      f42522961977d42021c9d7ce88e821c7d18b4bff78995162d0d22b1ba3e5d4bc
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 14
+==============================================================================
+New Generation of Russian Naval Vessels Riven With Serious Shortcomings - Jamestown
+Russian Black Sea Fleet Intrudes Bulgarian Waters, Harasses Turkish Grain Freighter
+Russia’s Combat Losses in Ukraine Deduced From Rosstat’s ‘Unassigned Deaths’ Category
+Russia Exhausts Soviet-Era Arms Storage Bases
+The foregoing analysis and commentary published by The Jamestown Foundation are provided for informational purposes only and do not constitute legal, financial, intelligence, security, medical, diplomatic, or other professional advice. Readers should not act or rely on any content herein without seeking independent professional guidance appropriate to their circumstances. All analytical conclusions reflect information available at the time of writing and may be superseded by subsequent events; Jamestown undertakes no obligation to update published content. Jamestown does not warrant the accuracy, completeness, or continued availability of third-party sources cited in its publications. The views expressed by individual authors are their own and do not necessarily represent the positions of The Jamestown Foundation, its board, staff, funders, or advisors. Nothing in Jamestown’s publications constitutes an endorsement of any government, organization, policy, product, or service. Jamestown’s publications are protected by copyright; reproduction or redistribution without written permission is prohibited except as permitted by applicable law.
+Moscow Expresses Warnings on Kaliningrad Defense Against NATO
+Russia’s Drone Surge Depends on Chinese Supplies
+(Source: Russian Industrial Parks Portal)
+Lessons Learned From Russia’s War Against Ukraine: Russian Military Adaptation and Defense Implications for Baltic States
+We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking "Accept All", you consent to our use of cookies.
+This website uses cookies so that we can provide you with the best user experience possible. Cookie information is stored in your browser and performs functions such as recognising you when you return to our website and helping our team to understand which sections of the website you find most interesting and useful.
+Strictly Necessary Cookie should be enabled at all times so that we can save your preferences for cookie settings.
+This website uses Google Analytics to collect anonymous information such as the number of visitors to the site, and the most popular pages.
+Keeping this cookie enabled helps us to improve our website.
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+New Generation of Russian Naval Vessels Riven With Serious Shortcomings - Jamestown
+Skip to content
+China Brief
+Eurasia Daily Monitor
+Terrorism Monitor
+Subscribe
+Account
+Donate
+About Us
+Who We Are
+Our Team
+History
+Careers
+Funding
+Publications
+China Brief
+China Brief Notes
+Eurasia Daily Monitor
+Terrorism Monitor
+Militant Leadership Monitor
+Issue Briefs
+Jamestown Perspectives
+Projects
+Black Sea
+Commentaries
+Guardians of the Belt
+New Versus Old
+Topics
+Military & Security
+Foreign Policy
+Information Warfare
+Economics & Energy
+Politics & Society
+Technology
+Media
+Foundation Updates
+Mentions
+Books
+Events
+Technology
+Politics & Society
+Economics & Energy
+Information Warfare
+Foreign Policy
+Military & Security
+New Generation of Russian Naval Vessels Riven With Serious Shortcomings
+Military & Security
+Publication
+Eurasia Daily Monitor
+Russia
+Volume 16 Issue 158
+11.12.2019
+Paul Goble
+Top Stories
+Russian Black Sea Fleet Intrudes Bulgarian Waters, Harasses Turkish Grain Freighter
+Foreign Policy
+Russia’s Combat Losses in Ukraine Deduced From Rosstat’s ‘Unassigned Deaths’ Category
+Military & Security
+Russia Exhausts Soviet-Era Arms Storage Bases
+Military & Security
+New Generation of Russian Naval Vessels Riven With Serious Shortcomings
+Last month (October 21), Russian naval yards launched the
+Aldar Tsydenzhapov
+(
+Vzglyad
+, October 21), a project 20380 corvette that is part of the new generation of ships intended to replace the aging Soviet vessels on which Moscow still relies, perhaps best symbolized by the failures surrounding Russia’s only aircraft carrier, the
+Admiral Kuznetsov
+(see
+EDM
+, November 1, 2018). The Moscow media has since been filled with stories about the
+Tsydenzhapov
+, praising it as a breakthrough development with “no analogues” in Western navies. But that upbeat coverage has largely ignored three serious problems with this ship in particular, and the Russian navy more generally—problems that should lead everyone to take the Moscow media coverage less seriously.
+First, far more than almost any other form of military equipment, capital ships have a long lead time. This is especially true in Russia, where the period from approval of plans to the navy’s full acceptance of a ship for regular service may be longer than a decade. Consequently, the Russian Military-Maritime Fleet (
+Voyenno-Morskoy Flot
+—VMF) is not receiving new vessels as rapidly as it is losing older ones—and given current production schedules and financial stringencies, it is not likely to replenish those dwindling stocks anytime soon. Two years ago, the Ministry of Defense said the navy would have 35 new vessels over the next two years; but in that time it has only received 25, according to military analyst Aleksandr Golts (
+Ekho Moskvy
+, September 27, 2019). Indeed, the military spending cutbacks President Vladimir Putin recently announced may hit the VMF even harder than the more prominent Ground Forces (Army) if, as seems likely, past practice holds (
+Topwar.ru
+, October 17, 2018;
+Lenta.ru
+, July 16, 2017;
+Moskovsky Komsomolets
+, September 22, 2019).
+Second, not only is Russia not receiving the new ships Moscow has announced, but many of them, like many Russian weapons systems in general, are being accepted without being thoroughly tested. That problem has been highlighted in Syria, Golts notes, where many Russian weapons systems failed and had to be scrapped entirely or sent back for serious modification, as was most prominently the case with the ill-fated
+Admiral Kuznetsov
+(
+Ekho Moskvy
+, September 27).
+Third, and perhaps most seriously, the new ships coming from the yards suffer serious shortcomings. These arise, in part, from problems in the Russian naval yards themselves, which lack personnel and equipment needed to produce modern vessels as quickly as the Kremlin wants, thus compelling the shipbuilding facilities to take hazardous shortcuts. An additional set of issues arises from the fact that many of the most important systems intended for these new vessels are subject to the Western sanctions regime, passed in response to Russia’s invasion of Ukraine and its illegal annexation of Crimea in 2014. That has been the case with all Russian naval ships launched over the last five years and is especially true of the
+Tsydenzhapov
+, according to Kyiv-based military analyst Aleksandr Kovalenko (
+Sprotyv.info
+, November 8).
+Among the
+Tsydenzhapov’s
+key systems that are not fully functional, the Ukrainian expert writes, is the hydro-acoustic complex Zarya-2, which lacks components from DSP Block and Analog Devices—US firms that cannot sell them to Russia because of sanctions. In the rush to meet Putin’s stated objectives for the VMF’s expansion, Russian yards and Russian naval commanders are producing and accepting vessels incapable of doing their jobs. These new ships look impressive sitting on the water, but they lack the electronic gear required for modern warfare, rendering them largely useless in any combat situation (
+Sprotyv.info
+, November 8).
+According to Kovalenko, this situation “not only speaks about the extremely low culture of production and technical potential of [Russia], which has proven incapable of developing substitutes for imported components in a timely and qualitative way, but also about the horrific irresponsibility of the [Russian navy’s] acceptance commissions, which are closing their eyes to such glaring flaws” in order to be able to claim that they now have the ships needed to carry out the president’s orders.
+Russian analysts add that the problems with the development of a new fleet are not limited to Western sanctions. Writing in
+Armeiskii Vestnik
+this month, Ilya Legat says that many of those hurdles, in fact, reflect Moscow’s earlier plans to rely on purchasing weapons systems and entire ships from the West—like the French amphibious helicopter-carrier assault ship
+Mistral
+(see EDM,
+December 9, 2009
+,
+January 7, 2010
+,
+March 9, 2010
+)—rather than producing them indigenously. Others, however, lie entirely within the Russian defense establishment itself. He argues that the Soviet past provides little guidance for the construction of the new generation of ships that modern naval warfare requires; and Russian planners have done little besides continuing what their Soviet predecessors did, thus putting Russia ever further behind the curve. Those problems have, in turn, been exacerbated by the rapid decay of Soviet-era ships and the failure to develop Russian naval yards to the point that they could both repair existing ships as well as build new vessels. As a result, Legat says, Moscow’s boasts about the ships it will be bringing on line over the next seven or eight years must be treated with extreme skepticism (
+Armeiskii Vestnik
+, November 9).
+At least for the next decade, then, the Russian Military-Maritime Fleet is likely to be far less capable of supporting Putin’s war aims than his boastful words suggest (see EDM,
+August 2, 2018
+and
+April 25, 2019
+). The Russian navy can still carry out many missions, as events in the Sea of Azov show (see EDM,
+February 22, 2018
+,
+June 11, 2018
+,
+June 28, 2018
+,
+November 6, 2018
+), but it does not have—and is unlikely to have anytime soon—the blue-water capabilities that the Soviet fleet at least aspired to.
+The foregoing analysis and commentary published by The Jamestown Foundation are provided for informational purposes only and do not constitute legal, financial, intelligence, security, medical, diplomatic, or other professional advice. Readers should not act or rely on any content herein without seeking independent professional guidance appropriate to their circumstances. All analytical conclusions reflect information available at the time of writing and may be superseded by subsequent events; Jamestown undertakes no obligation to update published content. Jamestown does not warrant the accuracy, completeness, or continued availability of third-party sources cited in its publications. The views expressed by individual authors are their own and do not necessarily represent the positions of The Jamestown Foundation, its board, staff, funders, or advisors. Nothing in Jamestown’s publications constitutes an endorsement of any government, organization, policy, product, or service. Jamestown’s publications are protected by copyright; reproduction or redistribution without written permission is prohibited except as permitted by applicable law.
+Related Articles
+Moscow Expresses Warnings on Kaliningrad Defense Against NATO
+11.04.2026
+Sergey Sukhankin
+Military & Security
+(Source: RIA Novosti)
+Russia’s Drone Surge Depends on Chinese Supplies
+10.26.2026
+Simone Chiusa
+Military & Security
+(Source: Russian Industrial Parks Portal)
+Lessons Learned From Russia’s War Against Ukraine: Russian Military Adaptation and Defense Implications for Baltic States
+10.23.2026
+Hlib Parfonov
+Military & Security
+(Source: RIA Novosti)
+1310 L St. NW, Suite 810,
+Washington DC, 20005
+Phone:
++1 202 483 8888
+Email:
+pubs@jamestown.org
+Quick Links
+Who We Are
+Our Team
+Events
+Funding
+Foundation Updates
+Contact Us
+Publications
+China Brief Notes
+China Brief
+Eurasia Monitor
+Terrorism Monitor
+Militant Leadership Monitor
+Jamestown Perspectives
+Topics
+Military & Security
+Foreign Policy
+Information Warfare
+Economics & Energy
+Politics & Society
+Technology
+Projects
+Black Sea
+Commentaries
+Guardians of the Belt
+New Versus Old
+Privacy Policy
+Terms of Service
+© 2026 Jamestown
+Design by Cast from Clay
+GDPR Cookie Banner
+We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking "Accept All", you consent to our use of cookies.
+Accept all
+Reject all
+Customize
+Close GDPR Cookie Settings
+Privacy Overview
+Strictly Necessary Cookies
+Analytics
+Cookie Policy
+Powered by
+GDPR Cookie Compliance
+(opens in a new tab)
+Privacy Overview
+This website uses cookies so that we can provide you with the best user experience possible. Cookie information is stored in your browser and performs functions such as recognising you when you return to our website and helping our team to understand which sections of the website you find most interesting and useful.
+Strictly Necessary Cookies
+Strictly Necessary Cookie should be enabled at all times so that we can save your preferences for cookie settings.
+Enabled
+Disabled
+Analytics
+This website uses Google Analytics to collect anonymous information such as the number of visitors to the site, and the most popular pages.
+Keeping this cookie enabled helps us to improve our website.
+Enabled
+Disabled
+Cookie Policy
+More information about our
+Cookie Policy
+and
+Terms of Service
+Enable All
+Save Settings

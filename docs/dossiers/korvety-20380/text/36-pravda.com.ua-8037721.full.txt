@@ -1,0 +1,164 @@
+URL:         https://www.pravda.com.ua/eng/news/2026/06/04/8037721/
+Кінцевий:    https://www.pravda.com.ua/eng/news/2026/06/04/8037721/
+Заголовок:   Strike on Boiky corvette in Russia's Kronstadt: satellite images capture Russians extinguishing fire on ship
+Дата публ.:  2026-06-04
+Завантажено: 2026-11-24 08:25 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 166762
+Оригінал:    raw/36-pravda.com.ua-8037721.html
+sha256:      e7df30a75529b3b7f14bd5ed13fecda56d4198d1fdea82fef18f61d2da5d36fa
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 17
+==============================================================================
+Strike on Boiky corvette in Russia's Kronstadt: satellite images capture Russians extinguishing fire on ship | Ukrainska Pravda
+Projects of "Ukrainian Pravda"
+Ukrainian military should not have to ask for help: the story of the Liberty Ukraine charity
+Life under constant stress: rebuilding a sense of safety for little Ukrainians
+Швидкий вхід, якщо ви вже авторизовані на УП/ЕП
+Satellite image. Photo: Vantor
+Add UP as preferred source in Google
+© 2000-2026, Ukrainska Pravda,
+Principles and Rules of UP Work
+The use of site materials is allowed only with a reference (for online publications — a hyperlink) to "Ukrainska Pravda" no lower than the third paragraph.
+Any copying, publication, reprinting, or further distribution of information containing a reference to "
+Any copying, reprinting, or reproduction of photographic works and/or audiovisual works owned by Getty Images is strictly prohibited.
+Materials marked as PROMOTED are advertisements and are published as advertising. The editorial board may not share the views promoted in them. Materials marked as SPECIAL PROJECT and WITH SUPPORT are also advertisements, but the editorial team participates in preparing this content and shares the views expressed in these materials.
+The editorial board is not responsible for the facts and value judgments published in advertising materials. According to Ukrainian law, the advertiser is responsible for the content of the advertisements.
+Project founder: Georgiy Gongadze,
+Registered online media entity; media identifier — R40-02280.
+Address: 01032, Kyiv, Zhylianska St., 48, 50A.
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Strike on Boiky corvette in Russia's Kronstadt: satellite images capture Russians extinguishing fire on ship | Ukrainska Pravda
+Ukrainska Pravda
+Укр
+Рос
+Eng
+Support Us
+Укр
+Рос
+Eng
+Sections
+News
+Stories
+Opinions
+Interview
+Podcasts
+Special Projects
+Archive
+Projects of "Ukrainian Pravda"
+Ukrainska Pravda (UKR)
+Ekonomichna Pravda (UKR)
+Life (UKR)
+Sport (UKR)
+European Pravda (ENG)
+Blogs
+Istorychna Pravda (ENG)
+Tabloid
+Mezha (ENG)
+Defence (ENG)
+Topics
+Kyiv
+Trump
+ATACMS
+Russia-Ukraine war
+Special projects
+Ukrainian military should not have to ask for help: the story of the Liberty Ukraine charity
+Life under constant stress: rebuilding a sense of safety for little Ukrainians
+Увійти або зареєструватися
+Увійти з Google
+або
+Email
+Пароль
+Забули пароль?
+Увійти
+Швидкий вхід, якщо ви вже авторизовані на УП/ЕП
+Ще не маєте підписки?
+Долучайтеся до клубу УП!
+News
+Stories
+Opinions
+Interview
+Podcasts
+Special Projects
+Archive
+Strike on Boiky corvette in Russia's Kronstadt: satellite images capture Russians extinguishing fire on ship
+Anastasia Prots
+—
+                4 June, 12:26
+Satellite image. Photo: Vantor
+Посилання скопійовано
+Add UP as preferred source in Google
+Satellite images published by Skhemy, a Radio Liberty project, show Russian firefighters attempting to extinguish a fire on the Boiky corvette in the port of Kronstadt in Russia following a Ukrainian attack.
+Source:
+Defence Express
+;
+Skhemy
+Details:
+The satellite images from Vantor, dated 3 June, reportedly show a fire onboard the vessel in the port of Kronstadt in St Petersburg and firefighters working to put it out.
+Advertisement:
+Defence Express has reported that the corvette was in a dry dock. The outlet reports that the ship was hit in the middle of the hull – in the area of the bridge and the mast structure.
+According to Defence Express, that is where the Project 20380 corvette's key radio-electronic equipment is located, including surveillance radar, missile targeting radar, navigation radar, an electronic warfare system, and artillery control stations.
+Satellite image
+Photo: Vantor
+In a world flooded with AI-generated content, journalism you can trust matters more than ever.
+Every Ukrainska Pravda story is verified by experienced reporters, and translated and edited by humans who understand the context behind the news.
+Support our work on Patreon
+The outlet suggests that the roof of the bridge may have collapsed after the strike. Defence Express says this would have been caused by the strike and the subsequent fire, as metal is weakened by high temperatures and composite materials were used in the ship's construction.
+Defence Express says the greatest damage to the corvette may have been caused by the fire following the drone strike, rather than solely by the explosive force of the warheads.
+Quote from Defence Express:
+"Overall, the fire that broke out after the drone strike caused more damage to the Russian ship than the blast effect and fragments of the warheads. Fires on ships are extremely destructive, as flames spread through cable routes, ventilation channels, and spaces between decks."
+Background:
+Ukrainian
+President Volodymyr Zelenskyy reported that on the night of 2-3 June, Ukraine's defence forces struck the
+Kronstadt naval base
+, the main stronghold of Russia's Baltic Fleet, as well as a military plant in Russia's Tambov Oblast.
+Later, the General Staff of the Armed Forces of Ukraine also reported that it had early reports that ships and infrastructure facilities had been hit in the port of Kronstadt.
+Ukraine's Unmanned Systems Forces and the Security Service of Ukraine reported striking the
+Boiky corvette
+, a carrier of missile weaponry, at the Kronstadt naval base in Russia's Leningrad Oblast.
+Support Ukrainska Pravda on
+Patreon
+!
+Advertisement:
+Top news of today
+All news
+Latest news
+Advertisement:
+Advertisement:
+Ukrainska Pravda
+© 2000-2026, Ukrainska Pravda,
+LLC "UP Media Plus"
+. All rights reserved.
+Advertising on the site
+Events
+Rules for using UP materials
+AI policy
+Gender policy
+Principles and Rules of UP Work
+How to Write for UP
+Internship
+Promocodes
+The use of site materials is allowed only with a reference (for online publications — a hyperlink) to "Ukrainska Pravda" no lower than the third paragraph.
+Any copying, publication, reprinting, or further distribution of information containing a reference to "
+Interfax-Ukraine
+" is strictly prohibited.
+Any copying, reprinting, or reproduction of photographic works and/or audiovisual works owned by Getty Images is strictly prohibited.
+Materials marked as PROMOTED are advertisements and are published as advertising. The editorial board may not share the views promoted in them. Materials marked as SPECIAL PROJECT and WITH SUPPORT are also advertisements, but the editorial team participates in preparing this content and shares the views expressed in these materials.
+The editorial board is not responsible for the facts and value judgments published in advertising materials. According to Ukrainian law, the advertiser is responsible for the content of the advertisements.
+Project founder: Georgiy Gongadze,
+Editor-in-chief:
+Sevgil Musaeva
+,
+Founding editor:
+Olena Prytula
+,
+Editorial e-mail:
+[email protected]
+Registered online media entity; media identifier — R40-02280.
+Address: 01032, Kyiv, Zhylianska St., 48, 50A.
+Phone: +380 95 641 22 07

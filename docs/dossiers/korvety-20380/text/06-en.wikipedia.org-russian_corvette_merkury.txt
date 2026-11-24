@@ -1,0 +1,201 @@
+URL:         https://en.wikipedia.org/wiki/Russian_corvette_Merkury
+Кінцевий:    https://en.wikipedia.org/wiki/Russian_corvette_Merkury
+Заголовок:   Russian corvette Merkury - Wikipedia
+Дата публ.:  2021-03-04
+Завантажено: 2026-11-24 08:23 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 221180
+Оригінал:    raw/06-en.wikipedia.org-russian_corvette_merkury.html
+sha256:      4803d2dccc737ea8c6178e340ec0dc606e56fd57d9ce3c464711d6c733af561f
+Витяг:       trafilatura
+
+==============================================================================
+# Russian corvette *Merkury*
+
+			
+
+| History | |
+|---|---|
+| Russia | |
+| Name | Merkury(Меркурий) | 
+| Namesake | [Russian brig ](https://en.wikipedia.org/wiki/Russian_brig_Merkuriy)Merkuriy | 
+| Builder | [Severnaya Verf](https://en.wikipedia.org/wiki/Severnaya_Verf),[Saint Petersburg](https://en.wikipedia.org/wiki/Saint_Petersburg) | 
+| Way number | 535 [[1]](#cite_note-p20380-1) | 
+| Laid down | 20 February 2015 as Retiviy[[1]](#cite_note-p20380-1) | 
+| Launched | 12 March 2020 | 
+| Acquired | 11 May 2023 | 
+| Commissioned | 13 May 2023 [[2]](#cite_note-2) | 
+| Renamed | 15 October 2021 | 
+| Fate | Sunk by drone attack, 22 November 2026 | 
+| General characteristics | |
+| Class & type | Steregushchiy-class[corvette](https://en.wikipedia.org/wiki/Corvette) | 
+| Displacement | |
+| Length | 104.5 m (342 ft 10 in) | 
+| Beam | 13 m (42 ft 8 in)11.6 m (38 ft 1 in) (waterline)
+ | 
+| Draught | 3.7 m (12 ft 2 in) | 
+| Installed power | 380/220 V AC, 50 Hz, 4x630 kW diesel genset | 
+| Propulsion | 2 shaft [CODAD](https://en.wikipedia.org/wiki/CODAD), 4 Kolomna 16D49 diesels 23,664 hp (17.6 MW) | 
+| Speed | 27 knots (50 km/h; 31 mph) | 
+| Range | 3,800 nmi (7,000 km; 4,400 mi) at 14 kn (26 km/h; 16 mph) | 
+| Endurance | 15 days | 
+| Complement | 90 | 
+| Sensors & processing systems | **Air search radar:**[Furke 2](https://en.wikipedia.org/wiki/Furke_(radar))**Surface search radar:**Granit Central Scientific Institute Garpun-B/3Ts-25E/[Plank Shave](https://en.wikipedia.org/wiki/Plank_Shave)radarMonument targeting radar**Fire control radar:**Ratep 5P-10E Puma for A-190**Sonar:**Zarya-M suite, bow mounted. Vinyetka low frequency active/passive towed array**Navigation:**Gorizont-25 integrated navigation system
+ | 
+| Electronic warfare & decoys | **EW Suite:**TK-25E-5 ECM**Countermeasures:**4 × PK-10 decoy launchers
+ | 
+| Armament | 1 × 100 mm [A-190 Arsenal](https://en.wikipedia.org/wiki/A-190_Arsenal)or 130 mm[A-192](https://en.wikipedia.org/wiki/A-192?action=edit&redlink=1)naval gun1 × [Kashtan CIWS](https://en.wikipedia.org/wiki/Kashtan_CIWS)-M2 × quad [Kh-35](https://en.wikipedia.org/wiki/Kh-35)(SS-N-25)2 × [AK-630](https://en.wikipedia.org/wiki/AK-630)М[CIWS](https://en.wikipedia.org/wiki/CIWS)2 × quad 330 mm [torpedo tubes](https://en.wikipedia.org/wiki/Torpedo_tube)for[Paket-NK](https://en.wikipedia.org/wiki/Paket-NK)anti-torpedo/anti-submarine torpedoes2 × [14.5 mm MTPU](https://en.wikipedia.org/wiki/KPV)pedestal machine guns
+ | 
+| Aircraft carried | |
+
+* Merkury* (
+
+[Russian](https://en.wikipedia.org/wiki/Russian_language): Меркурий) was a
+
+
+*Steregushchiy*-class[corvette](https://en.wikipedia.org/wiki/Corvette)of the
+
+[Russian Navy](https://en.wikipedia.org/wiki/Russian_Navy). The original name for the corvette was
+
+*Retivy*(Ретивый) prior to 2021.
+
+
+[[1]](#cite_note-p20380-1)The ship was partly sunk by Ukrainian [unmanned surface vehicles](https://en.wikipedia.org/wiki/Unmanned_surface_vehicle) while anchored in the [Port of Benghazi](https://en.wikipedia.org/wiki/Port_of_Benghazi), Libya, on 22 November 2026.[[3]](#cite_note-BBC23Nov-3)
+
+## Development and design
+
+The *Steregushchiy*-class corvettes  (Стерегущий) have a steel hull and [composite material](https://en.wikipedia.org/wiki/Composite_material) superstructure, with a [bulbous bow](https://en.wikipedia.org/wiki/Bulbous_bow) and nine [watertight subdivisions](https://en.wikipedia.org/wiki/Watertight_subdivision). They have a combined bridge and command centre, and space and weight provision for eight [Kh-35](https://en.wikipedia.org/wiki/Kh-35) missiles. Newest physical field reduction[ solutions were applied too. As a result, designers considerably reduced the ship's 
+
+[clarification needed](https://en.wikipedia.org/wiki/Wikipedia:Please_clarify)]
+
+[radar signature](https://en.wikipedia.org/wiki/Radar_signature)thanks to hull architecture and fire-resistant
+
+[radar-absorbent](https://en.wikipedia.org/wiki/Radar-absorbent)
+
+[fiberglass](https://en.wikipedia.org/wiki/Fiberglass)applied in the
+
+[tophamper](https://en.wiktionary.org/wiki/top-hamper)'s design.
+
+
+[[4]](#cite_note-ReferenceA-4)[Stealth technology](https://en.wikipedia.org/wiki/Stealth_technology)was widely used during construction of the ships, as well as 21 patents and 14 new computer programs.
+
+
+[[5]](#cite_note-5)The [Kashtan CIWS](https://en.wikipedia.org/wiki/Kashtan_CIWS) on the first ship was replaced in subsequent 20381 vessels by 12 Redut VLS cells containing 9M96E medium-range SAMs of the [S-350](https://en.wikipedia.org/wiki/S-350E_Vityaz_50R6) system.[[6]](#cite_note-6)
+
+It also carries two twin-tube launchers for 533 mm heavy torpedoes. The A-190E 100 mm gun first used in the [ Talwar-class frigates](https://en.wikipedia.org/wiki/Talwar-class_frigate) is controlled by a 5P-10E system that can track four targets simultaneously. Protection from air attacks is provided by the Kashtan CIWS and eight mounts for the 9K38 Igla SAM.
+
+
+[[7]](#cite_note-Avweek-7)## Construction and service
+
+The ship was [laid down](https://en.wikipedia.org/wiki/Keel_laying) on 20 February 2015 as *Retiviy*, and [launched](https://en.wikipedia.org/wiki/Launched_(ship)) on 12 March 2020 by [Severnaya Verf](https://en.wikipedia.org/wiki/Severnaya_Verf) in [Saint Petersburg](https://en.wikipedia.org/wiki/Saint_Petersburg). [8] In April 2020, the ship's crew was formed. The crew arrived in St. Petersburg at the beginning of May 2020 for training. The ship was originally planned to go for sea trials at the end of 2020. However, mooring trials were first initiated in October 2021.
+
+While the transfer to the
+
+[[9]](#cite_note-9)[Black Sea Fleet](https://en.wikipedia.org/wiki/Black_Sea_Fleet)was scheduled for the end of 2021,
+
+
+[[10]](#cite_note-10)
+
+[[11]](#cite_note-11)as of January 2022 the vessel remained on trials.
+
+[[12]](#cite_note-12)The name of the ship was changed to *Merkury* in 2021. [1] The ship was reported to have started sea trials in May 2022
+
+and was reported as planned for commissioning in October.
+
+[[13]](#cite_note-13)In October it was reported that commissioning may have been postponed into 2023.
+
+[[14]](#cite_note-14)The ship was commissioned on 13 May 2023.
+
+[[15]](#cite_note-15)
+
+[[16]](#cite_note-16)In late 2024, amid heightened tensions with [NATO](https://en.wikipedia.org/wiki/NATO) during the [Russo-Ukrainian war](https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022–present)), *Merkury* was deployed as an escort for a Russian tanker on its way through the [Baltic Sea](https://en.wikipedia.org/wiki/Baltic_Sea). The ships were shadowed by the German frigate * Nordrhein-Westfalen*. Near 
+
+[Bornholm](https://en.wikipedia.org/wiki/Bornholm)the Germans deployed an
+
+[NH 90](https://en.wikipedia.org/wiki/NHIndustries_NH90)helicopter for closer investigation. Four flares were fired from
+
+*Merkury*towards the helicopter.
+
+
+[[17]](#cite_note-17)## Sinking
+
+On 22 November 2026, the [Government of National Stability](https://en.wikipedia.org/wiki/Government_of_National_Stability) (GNS), a quasi-state which controls eastern Libya, [a] stated that an explosion had occurred aboard the 
+
+*Merkury*in the
+
+[Port of Benghazi](https://en.wikipedia.org/wiki/Port_of_Benghazi), following a suspected drone attack on the port.
+
+
+[[18]](#cite_note-Reuters2026-1-19)
+
+[[19]](#cite_note-russian_warship_explosion-20)[Satellite imagery](https://en.wikipedia.org/wiki/Satellite_imagery)published by
+
+[Vantor](https://en.wikipedia.org/wiki/Vantor_(company))before and after the attack showed that the vessel had sunk as a result, with only the
+
+[bow](https://en.wikipedia.org/wiki/Bow_(watercraft))above the waterline.
+
+
+[[3]](#cite_note-BBC23Nov-3)Ukraine officially claimed responsibility for the strikes, stating that seven [unmanned surface vehicles](https://en.wikipedia.org/wiki/Unmanned_surface_vehicle) were deployed in Libya against a Russian corvette and a dry-cargo vessel.[[20]](#cite_note-Anadolu2026-1-21)[Al Jazeera](https://en.wikipedia.org/wiki/Al_Jazeera_English) cited local sources saying that an unknown number of Libyan and Russian nationals had been killed in the attack.[[21]](#cite_note-22)*Reuters* reported medical sources as saying that ten people, Russians and Libyans, had been slightly injured and were receiving treatment in Benghazi.[[22]](#cite_note-Al-Warfali2026-1-23)
+
+[MV  Angara](https://en.wikipedia.org/wiki/MV_Angara?action=edit&redlink=1), a merchant ship that allegedly transported Russian military equipment, was also attacked.
+
+
+[[23]](#cite_note-Website-1-24)### Responses
+
+Ukrainian President [Volodymyr Zelenskyy](https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy) confirmed that the [Ukrainian Armed Forces](https://en.wikipedia.org/wiki/Armed_Forces_of_Ukraine) had sunk a Russian corvette in "an exemplary Ukrainian operation in response to Russia's war". [24] A 
+
+[Ka-27](https://en.wikipedia.org/wiki/Kamov_Ka-27)naval military helicopter was destroyed along with the corvette.
+
+
+[[23]](#cite_note-Website-1-24)The Russian Ambassador to Libya [Aydar Aganin](https://en.wikipedia.org/wiki/Aydar_Aganin), based in [Tripoli](https://en.wikipedia.org/wiki/Tripoli,_Libya), told media that the attack was an attempt to expand the conflict further.[[20]](#cite_note-Anadolu2026-1-21)[Egypt](https://en.wikipedia.org/wiki/Egypt), a supporter of the GNS, also issued a statement condemning the attack.[[25]](#cite_note-26)
+
+Prior to Zelenskyy's confirmation of Ukraine's involvement, Prime Minister of the GNS [Osama Hamad](https://en.wikipedia.org/wiki/Osama_Hammad) condemned the attack, describing it as a violation on the sovereignty of Libya, emphasising that Libya is not a party to the [Russo-Ukrainian war](https://en.wikipedia.org/wiki/Russo-Ukrainian_war), or any conflict outside its borders. [26] Eastern Libyan naval and air forces claimed the interception of more than 20 drone boats, suspecting that the boats had been launched from Western Libya.
+
+
+[[22]](#cite_note-Al-Warfali2026-1-23)Several investigative reports have claimed that Ukrainian drone specialists operate out of territory controlled by the
+
+[[27]](#cite_note-28)[Government of National Unity](https://en.wikipedia.org/wiki/Government_of_National_Unity_(Libya)), an accusation denied by Tripoli and Kyiv.
+
+
+[[28]](#cite_note-29)
+
+[[29]](#cite_note-30)
+
+[[30]](#cite_note-31)Following the attack, the [United Nations Support Mission in Libya](https://en.wikipedia.org/wiki/United_Nations_Support_Mission_in_Libya) released a statement calling for an investigation into the attacks carried out on the Port of Benghazi and Libyan littoral waters, emphasising that Libyan sovereignty, territorial integrity, and the safety of citizens and assets must be respected.[[31]](#cite_note-32)
+
+## References
+
+- [1](#cite_ref-p20380_1-0)- [2](#cite_ref-p20380_1-1)- [3](#cite_ref-p20380_1-2)- [4](#cite_ref-p20380_1-3)- ["Project 20380, 20385"](http://russianships.info/eng/warships/project_20380.htm).- *Guard Ships*. Russian ships.
+- [↑](#cite_ref-2)- ["В МО РФ сообщили о вхождении новейшего ракетного корвета "Меркурий" в состав ВМФ"](https://tass.ru/armiya-i-opk/17739523)[The MoD of the RF reported on the accepted newest missile corvette "Merkury" in the part of the Navy].- *Tass*(in Russian). 13 March 2023. Retrieved 13 March 2023.
+- [1](#cite_ref-BBC23Nov_3-0)- [2](#cite_ref-BBC23Nov_3-1)Khalil, Hafsa; Inwood, Joe (23 November 2026).- ["Russian warship hit by Ukrainian drones in Libya, Zelensky says"](https://www.bbc.com/news/articles/cr894gjz0j0yo).- [BBC News](https://en.wikipedia.org/wiki/BBC_News). Retrieved 23 November 2026.
+- [↑](#cite_ref-ReferenceA_4-0)- ["Russian Navy to Receive Corvette Boiky by Year End"](https://web.archive.org/web/20141230004650/http://rusnavy.com/news/navy/index.php?ELEMENT_ID=16470).- *Rus navy*. 16 November 2012. Archived from- [the original](http://rusnavy.com/news/navy/index.php?ELEMENT_ID=16470)on 30 December 2014. Retrieved 29 December 2014.
+- [↑](#cite_ref-5)- ["Проворный "Меркурий" споткнулся о тщеславие"](https://nvo.ng.ru/armament/2021-09-09/1_1157_mercury.html).- *NVO*. RU: NG.
+- [↑](#cite_ref-6)- ["Corvette Boikiy was launched in St. Petersburg"](https://web.archive.org/web/20141230000045/http://rusnavy.com/news/navy/index.php?ELEMENT_ID=12053).- *Rus navy*. 19 April 2011. Archived from- [the original](http://rusnavy.com/news/navy/index.php?ELEMENT_ID=12053)on 30 December 2014. Retrieved 29 December 2014.
+- [↑](#cite_ref-Avweek_7-0)Pyadushkin, Maxim (20 August 2007).- ["Russian Navy Renews Surface Fleet"](http://www.aviationweek.com/aw/generic/story_generic.jsp?channel=dti&id=news/dtiRUSSIAN.xml).- *Aviation Week*. Retrieved 10 November 2011.- [- [dead link](https://en.wikipedia.org/wiki/Wikipedia:Link_rot)
+- [↑](#cite_ref-8)- ["В Петербурге судостроители спустили на воду корвет "Ретивый""](https://tass.ru/armiya-i-opk/7958111)[In St. Petersburg shipbuilders launched the corvette "Retivyy"].- [TASS](https://en.wikipedia.org/wiki/TASS)
+- [↑](#cite_ref-9)- ["В Санкт-Петербурге начаты швартовные испытания корвета «Ретивый»"](https://structure.mil.ru/structure/forces/navy/news/more.htm?id=12386960@egNews)[Mooring trials of the corvette *Retivy* have begun in St. Petersburg].- *mil.ru*. 4 October 2021.
+- [↑](#cite_ref-10)- ["Russia resumes construction of project 20380, 20385 corvettes"](https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2020/russia-resumes-construction-of-project-20380-20385-corvettes).- *Navyrecognition.com*. 9 November 2020. Retrieved 4 March 2021.
+- [↑](#cite_ref-11)Shishkin, Alexander (1 August 2019).- ["Строительство боевых кораблей океанской и дальней морской зоны для ВМФ РФ на 01.08.2019"](https://navy-korabel.livejournal.com/212933.html)[Construction of warships for the Russian Navy on 1 August 2019].- *Флот открытого океана: третья попытка*(in Russian). Retrieved 4 March 2021.
+- [↑](#cite_ref-12)Stepova, Bogdan; Ramm, Alexei (18 May 2020).- ["В меру "Ретивый": Черноморский флот усилят "невидимым" кораблем"](https://iz.ru/1011810/aleksei-ramm-bogdan-stepovoi/v-meru-retivyi-chernomorskii-flot-usiliat-nevidimym-korablem)[Moderately "Zealous": the Black Sea Fleet will be strengthened by an "invisible" ship].- [Izvestia](https://en.wikipedia.org/wiki/Izvestia)
+- [↑](#cite_ref-13)- ["New Russian Navy's corvette Mercury begins sea trials"](https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2022/new-russian-navy-s-corvette-mercury-begins-sea-trials).- *www.armyrecognition.com*. 24 May 2022.
+- [↑](#cite_ref-14)- ["Russian corvette Merkuriy will be commissioned by October 2022"](https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2022/russian-corvette-merkuriy-will-be-commissioned-by-october-2022).- *www.armyrecognition.com*. 19 August 2022.
+- [↑](#cite_ref-15)- ["Delivery of corvette Merkuriy to Russia postponed to 2023"](https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2022/delivery-of-corvette-merkuriy-to-russia-postponed-to-2023).- *www.armyrecognition.com*. 25 October 2022.
+- [↑](#cite_ref-16)- ["Новейший корвет «Меркурий» вошёл в состав ВМФ России"](https://function.mil.ru/news_page/country/more.htm?id=12467241@egNews)[The latest corvette, *Merkury*, has joined the Russian Navy].- *mil.ru*. 13 May 2023.
+- [↑](#cite_ref-17)- ["Brush With Russia in Baltic Points to New Flashpoint in NATO-Moscow Shadow War"](https://www.wsj.com/world/europe/brush-with-russia-in-baltic-points-to-new-flashpoint-in-nato-moscow-shadow-war-08b5b182?mod=Searchresults_pos2&page=1).- *www.wsj.com*. 15 December 2024.
+- [↑](#cite_ref-Reuters2026-1_19-0)Al-Warfali, Ayman (22 November 2026).- ["Libya's eastern government suspects drone attack caused explosion on Russian ship at Benghazi port"](https://www.reuters.com/world/middle-east/libyas-eastern-government-suspects-drone-attack-caused-explosion-russian-ship-2026-11-22/).- *Reuters*. Retrieved 22 November 2026.
+- [↑](#cite_ref-russian_warship_explosion_20-0)Sutton, H. I. (22 November 2026).- ["Russian Warship Explosion in Libya Destroys Corvette Merkury"](http://web.archive.org/web/20261122124718/https://www.navalnews.com/naval-news/2026/11/russian-warship-destroyed-in-huge-explosion-in-libya/).- *Naval News*. Archived from- [the original](https://www.navalnews.com/naval-news/2026/11/russian-warship-destroyed-in-huge-explosion-in-libya/)on 22 November 2026. Retrieved 22 November 2026.
+- [1](#cite_ref-Anadolu2026-1_21-0)- [2](#cite_ref-Anadolu2026-1_21-1)Teslova, Elena (23 November 2026).- ["Ukraine says it sank Russian warship in naval drone attack off Libya"](https://www.aa.com.tr/en/russia-ukraine-war/ukraine-says-it-sank-russian-warship-in-naval-drone-attack-off-libya/4134067).- *Anadolu*(in Turkish). Retrieved 23 November 2026.
+- [↑](#cite_ref-22)Staff, Al Jazeera (22 November 2026).- ["Russian vessel hit by suspected Ukrainian drone at Libya's Benghazi port"](https://www.aljazeera.com/news/2026/11/22/suspected-drone-strike-hits-russian-vessel-in-libya).- *Al Jazeera*. Retrieved 23 November 2026.
+- [1](#cite_ref-Al-Warfali2026-1_23-0)- [2](#cite_ref-Al-Warfali2026-1_23-1)Al-Warfali, Ayman (22 November 2026).- ["Libya's eastern government suspects drone attack caused explosion on Russian ship"](https://www.reuters.com/world/middle-east/libyas-eastern-government-suspects-drone-attack-caused-explosion-russian-ship-2026-11-22/). Reuters. Retrieved 23 November 2026.
+- [1](#cite_ref-Website-1_24-0)- [2](#cite_ref-Website-1_24-1)- ["Ukraine bekennt sich zu Zerstörung von russischem Kriegsschiff"](https://www.tagesschau.de/ausland/afrika/russisches-kriegsschiff-zerstoert-100.html)[Ukraine claims responsibility for destruction of Russian warship].- *Tagesschau*(in German). 23 November 2026.
+- [↑](#cite_ref-25)Krupa, Jakub (23 November 2026).- ["Zelenskyy says Ukraine responsible for sinking Russian warship in Libya"](https://www.theguardian.com/world/live/2026/nov/23/russia-ukraine-war-zelenskyy-libya-benghazi-drone-attack-ship-merkury-un-nato-europe-latest-news-updates).- [The Guardian](https://en.wikipedia.org/wiki/The_Guardian)- [ISSN](https://en.wikipedia.org/wiki/ISSN_(identifier))- [0261-3077](https://search.worldcat.org/issn/0261-3077). Retrieved 23 November 2026.
+- [↑](#cite_ref-26)- ["Egypt condemns bombing targeting Libya's Benghazi port"](https://english.ahram.org.eg/NewsContent/1/1234/583138/Egypt/Foreign-Affairs/Egypt-condemns-bombing-targeting-Libya;s-Benghazi-.aspx).- *Ahram Online*. 22 November 2026. Retrieved 23 November 2026.
+- [↑](#cite_ref-27)- [عقب انفجار سفينة بميناء بنغازي.. الحكومة الليبية تتوعد بمساءلة المخططين والمنفذين والداعمين - صحيفة المرصد الليبية](https://almarsad.co/2026/11/22/%d8%b9%d9%82%d8%a8-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d8%a7%d9%84%d8%b3%d9%81%d9%8a%d9%86%d8%a9-%d8%a7%d9%84%d8%b1%d9%88%d8%b3%d9%8a%d8%a9-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a7%d9%84/)[Following an explosion on a ship at the port of Benghazi, the Libyan government vows to hold those who planned, executed, and supported the act accountable].- *Al-Marsad*(in Arabic). 22 November 2026. Retrieved 22 November 2026.
+- [↑](#cite_ref-28)- ["Zelenskyy Confirms Ukraine Struck Russian Warship Near Benghazi"](https://www.rferl.org/a/benghazi-libya-russian-ship-sunk-drone-ukraine/33903623.html).- *Radio Free Europe/Radio Liberty*. 23 November 2026. Retrieved 23 November 2026.
+- [↑](#cite_ref-29)- ["UN warns Libya must not become stage for Russia-Ukraine war after drone strikes"](https://www.rfi.fr/en/international/20261123-un-warns-libya-must-not-become-stage-for-russia-ukraine-war-after-drone-strikes).- *rfi.fr*. 23 November 2026. Retrieved 23 November 2026.
+- [↑](#cite_ref-30)- ["RFI Investigation: Ukrainian military in Libya and the strike on the Russian gas carrier Arctic Metagaz"](https://www.euronews.com/2026/04/04/rfi-investigation-ukrainian-military-in-libya-and-the-strike-on-the-russian-gas-carrier-ar).- *Euronews*. 4 April 2026.- [Archived](http://web.archive.org/web/20260608124308/https://www.euronews.com/2026/04/04/rfi-investigation-ukrainian-military-in-libya-and-the-strike-on-the-russian-gas-carrier-ar)from the original on 8 June 2026. Retrieved 23 November 2026.
+- [↑](#cite_ref-31)Kottasová, Ivana (12 September 2026).- ["Ukraine is fighting Russia anywhere it can – even in the deserts of Africa"](https://edition.cnn.com/2026/09/12/africa/ukraine-russia-drones-mali-libya-intl).- [CNN](https://en.wikipedia.org/wiki/CNN). Retrieved 23 November 2026.
+- [↑](#cite_ref-32)- ["UNSMIL expresses serious concern over the attacks carried out at Benghazi Seaport and off the city's coast on Sunday"](https://unsmil.unmissions.org/en/press-releases/unsmil-expresses-serious-concern-over-the-attacks-carried-out-at-benghazi).- *unmissions.org*.- [United Nations Support Mission in Libya](https://en.wikipedia.org/wiki/United_Nations_Support_Mission_in_Libya). Retrieved 23 November 2026.
+
+## Notes
+
+- [↑](#cite_ref-18)The Tripoli-based Government of National Unity and the Benghazi-based Government of National Stability operate under a- [modus vivendi](https://en.wikipedia.org/wiki/Modus_vivendi)

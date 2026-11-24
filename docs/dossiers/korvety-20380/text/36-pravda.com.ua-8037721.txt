@@ -1,0 +1,60 @@
+URL:         https://www.pravda.com.ua/eng/news/2026/06/04/8037721/
+Кінцевий:    https://www.pravda.com.ua/eng/news/2026/06/04/8037721/
+Заголовок:   Strike on Boiky corvette in Russia's Kronstadt: satellite images capture Russians extinguishing fire on ship
+Дата публ.:  2026-06-04
+Завантажено: 2026-11-24 08:25 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 166762
+Оригінал:    raw/36-pravda.com.ua-8037721.html
+sha256:      e7df30a75529b3b7f14bd5ed13fecda56d4198d1fdea82fef18f61d2da5d36fa
+Витяг:       trafilatura
+
+==============================================================================
+# Strike on Boiky corvette in Russia's Kronstadt: satellite images capture Russians extinguishing fire on ship
+
+Satellite images published by Skhemy, a Radio Liberty project, show Russian firefighters attempting to extinguish a fire on the Boiky corvette in the port of Kronstadt in Russia following a Ukrainian attack.
+
+	**Source:** [Defence Express](https://defence-ua.com/photo/korvet_bojkij_baltijskogo_flotu_rf_pislja_udaru_sbs_zsu_mozhlivo_zapisuvati_u_znischeni_rozbir_suputnikovih_znimkiv-459.html); [Skhemy](https://t.me/cxemu/4834)
+
+	**Details:** The satellite images from Vantor, dated 3 June, reportedly show a fire onboard the vessel in the port of Kronstadt in St Petersburg and firefighters working to put it out.
+
+Defence Express has reported that the corvette was in a dry dock. The outlet reports that the ship was hit in the middle of the hull – in the area of the bridge and the mast structure.
+
+According to Defence Express, that is where the Project 20380 corvette's key radio-electronic equipment is located, including surveillance radar, missile targeting radar, navigation radar, an electronic warfare system, and artillery control stations.
+
+[
+      
+  ](https://www.patreon.com/pravdaua)
+
+In a world flooded with AI-generated content, journalism you can trust matters more than ever.
+
+Every Ukrainska Pravda story is verified by experienced reporters, and translated and edited by humans who understand the context behind the news.
+
+Support our work on Patreon
+
+Your support helps us keep reporting from Ukraine and making stories like this one accessible to readers around the world.
+
+Become a Patreon supporter and help independent journalism reach beyond Ukraine.
+
+Support our work on Patreon
+
+Since the first day of Russia's full-scale invasion, we've helped international readers understand Ukraine through reliable reporting.
+
+Support Ukrainska Pravda on Patreon and help us continue this mission.
+
+Support our work on PatreonThe outlet suggests that the roof of the bridge may have collapsed after the strike. Defence Express says this would have been caused by the strike and the subsequent fire, as metal is weakened by high temperatures and composite materials were used in the ship's construction.
+
+Defence Express says the greatest damage to the corvette may have been caused by the fire following the drone strike, rather than solely by the explosive force of the warheads.
+
+	**Quote from Defence Express:** "Overall, the fire that broke out after the drone strike caused more damage to the Russian ship than the blast effect and fragments of the warheads. Fires on ships are extremely destructive, as flames spread through cable routes, ventilation channels, and spaces between decks."
+
+	**Background:**
+
+- 
+		
+			Ukrainian  President Volodymyr Zelenskyy reported that on the night of 2-3 June, Ukraine's defence forces struck the [Kronstadt naval base](https://www.pravda.com.ua/eng/news/2026/06/03/8037555/), the main stronghold of Russia's Baltic Fleet, as well as a military plant in Russia's Tambov Oblast.
+- Later, the General Staff of the Armed Forces of Ukraine also reported that it had early reports that ships and infrastructure facilities had been hit in the port of Kronstadt.
+- 
+		
+			Ukraine's Unmanned Systems Forces and the Security Service of Ukraine reported striking the [Boiky corvette](https://www.pravda.com.ua/eng/news/2026/06/03/8037562/), a carrier of missile weaponry, at the Kronstadt naval base in Russia's Leningrad Oblast.
+
+	**Support Ukrainska Pravda on** **Patreon****!**

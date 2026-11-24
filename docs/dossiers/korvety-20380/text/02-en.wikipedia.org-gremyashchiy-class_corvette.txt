@@ -1,0 +1,193 @@
+URL:         https://en.wikipedia.org/wiki/Gremyashchiy-class_corvette
+Кінцевий:    https://en.wikipedia.org/wiki/Gremyashchiy-class_corvette
+Заголовок:   Gremyashchiy-class corvette - Wikipedia
+Дата публ.:  2012-02-05
+Завантажено: 2026-11-24 08:23 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 246818
+Оригінал:    raw/02-en.wikipedia.org-gremyashchiy-class_corvette.html
+sha256:      eca156b2467c56c4ee73307d597f747c73ebfbd71ff54dd029c0c60e8e651cb9
+Витяг:       trafilatura
+
+==============================================================================
+*Gremyashchiy*-class corvette
+
+			
+
+| Class overview | |
+|---|---|
+| Name | Gremyashchiyclass | 
+| Builders | |
+| Operators | [Russian Navy](https://en.wikipedia.org/wiki/Russian_Navy) | 
+| Preceded by | Steregushchiyclass | 
+| Succeeded by | [Project 20386](https://en.wikipedia.org/wiki/Project_20386_corvette) | 
+| Built | 2011–present | 
+| In commission | 2020– | 
+| Planned | 6 [[1]](#cite_note-Tass16-12-20-1)[[2]](#cite_note-navykorabel2022b-2) | 
+| Building | 4 | 
+| Completed | 2 | 
+| Active | 1 | 
+| General characteristics | |
+| Type | [Guided missile corvette](https://en.wikipedia.org/wiki/Corvette) | 
+| Displacement | 2,500 tons [[3]](#cite_note-3) | 
+| Length | 106.0 m (347.8 ft) [[4]](#cite_note-marprop-4) | 
+| Beam | 13 m (42.7 ft) [[4]](#cite_note-marprop-4) | 
+| Draught | 5 m (16.4 ft) [[4]](#cite_note-marprop-4) | 
+| Installed power | AC 380/220 V, 50 Hz, 4 × 630 kW diesel genset | 
+| Propulsion | 2 shaft [CODAD](https://en.wikipedia.org/wiki/CODAD), 4 Kolomna 16D49 diesels 23,664 hp (17.6 MW)[[4]](#cite_note-marprop-4) | 
+| Speed | 27 knots (50 km/h; 31 mph) [[4]](#cite_note-marprop-4) | 
+| Range | 4,000 nmi (7,400 km; 4,600 mi) at 14 knots (26 km/h; 16 mph) [[4]](#cite_note-marprop-4) | 
+| Endurance | ? | 
+| Complement | 100 | 
+| Sensors & processing systems | **Air search radar**: Multi-purpose AESA naval radar mast/system "Zaslon"**Fire control**: MTK-201M3 electronic-optical television system for Gun system**Sonar**: Zarya-M bow mounted. Vinyetka low frequency active/passive towed array**Navigation**: PAL-N Navigation Radar
+ | 
+| Electronic warfare & decoys | **EW Suite:**TK-25-5**Countermeasures:**4 × PK-10
+ | 
+| Armament | 1 × 100 mm [A-190 Arsenal](https://en.wikipedia.org/wiki/A-190_Arsenal)naval gun8 (1 × 8) UKSK [VLS](https://en.wikipedia.org/wiki/Vertical_launching_system)cells for[Kalibr](https://en.wikipedia.org/wiki/3M-54_Klub),[Oniks](https://en.wikipedia.org/wiki/P-800_Oniks),[Medvedka](https://en.wikipedia.org/wiki/RPK-9_Medvedka)or[Zircon](https://en.wikipedia.org/wiki/3M22_Zircon)anti-ship/cruise missiles16 (2 × 8) VLS cells [Redut](https://en.wikipedia.org/wiki/Vityaz_missile_system)(can be quad-pack if use 9M100 variant)2 × [AK-630](https://en.wikipedia.org/wiki/AK-630)M[CIWS](https://en.wikipedia.org/wiki/CIWS)2 × [Paket-NK](https://en.wikipedia.org/wiki/Paket-NK)324 mm quad torpedo tubes for anti-torpedo/anti-submarine torpedoes2 × [14.5 mm MTPU](https://en.wikipedia.org/wiki/KPVT)pedestal machine guns
+ | 
+| Aviation facilities | Helipad and hangar for [Kamov Ka-27](https://en.wikipedia.org/wiki/Kamov_Ka-27)helicopter | 
+
+The ** Gremyashchiy class** (
+
+[Russian](https://en.wikipedia.org/wiki/Russian_language): Гремящий,
+
+[lit.](https://en.wikipedia.org/wiki/Literal_translation)'Thunderous'), Russian designation
+
+**Project 20385**, is an update of the
+
+
+*Steregushchiy*-class[corvettes](https://en.wikipedia.org/wiki/Corvette)of the
+
+[Russian Navy](https://en.wikipedia.org/wiki/Russian_Navy)
+
+at a cost of $150 million. This follow-on project was designed by the
+
+[[5]](#cite_note-rusnavy.com-5)[Almaz Central Marine Design Bureau](https://en.wikipedia.org/wiki/Almaz_Central_Marine_Design_Bureau)in
+
+[Saint Petersburg](https://en.wikipedia.org/wiki/Saint_Petersburg). The first ship was laid down on 26 May 2011
+
+[and the official laying down ceremony took place on 1 February 2012.
+
+*]*[citation needed](https://en.wikipedia.org/wiki/Wikipedia:Citation_needed)[Although classified as corvettes by the Russian Navy, these ships carry sensors and weapon systems akin to
+
+*]*[citation needed](https://en.wikipedia.org/wiki/Wikipedia:Citation_needed)[frigates](https://en.wikipedia.org/wiki/Frigate)and, as a result, are so classified by NATO.
+
+
+[[6]](#cite_note-6)## History
+
+[[edit](/w/index.php?title=Gremyashchiy-class_corvette&action=edit§ion=1)]
+
+*Gremyashchiy*-class corvettes are very large multipurpose vessels, designed to complement the *Steregushchiy* class already being commissioned with the [Russian Navy](https://en.wikipedia.org/wiki/Russian_Navy). They have been designed to have an improved habitability for higher endurance missions, and are able to launch cruise missiles.
+
+The class was designed with German MTU diesels for propulsion. [7] However, because of sanctions arising from the 
+
+[Russo-Ukrainian war](https://en.wikipedia.org/wiki/Russo-Ukrainian_war), deliveries of MTU diesels beyond the first two units were stopped, resulting in the cancellation of further units. Instead, new units of the preceding
+
+*Steregushchiy*class are being ordered. In May 2016, corvette
+
+*Gremyashchiy*received two Russian-made 1DDA-12000 diesel units from
+
+[Kolomna Works](https://en.wikipedia.org/wiki/Kolomna_Locomotive_Works), based on their 16D49 engines, replacing the previously required German MTU diesels.
+
+
+[[8]](#cite_note-8)The lead vessel of the class, *Gremyashchiy*, went on sea trials in late April 2019. [9] On 31 October 2019, Russian President 
+
+[Vladimir Putin](https://en.wikipedia.org/wiki/Vladimir_Putin)announced
+
+*Gremyashchiy*will be equipped with the hypersonic
+
+[3M22 Zircon](https://en.wikipedia.org/wiki/3M22_Zircon)anti-ship cruise missiles.
+
+In December 2019, as part of its state acceptance trials, the ship entered
+
+[[10]](#cite_note-10)[White Sea](https://en.wikipedia.org/wiki/White_Sea)to test its main missile system against various types of targets.
+
+
+[[11]](#cite_note-Sea_trials-11)An additional order of two corvettes was made in August 2020. Since the order for the Project 20385 vessels was made in conjunction with a larger order for additional Project 20380 ships, the new vessels could be built either at the [Amur Shipyard](https://en.wikipedia.org/wiki/Amur_Shipbuilding_Plant), if destined for the [Pacific Fleet](https://en.wikipedia.org/wiki/Pacific_Fleet_(Russia)), or alternatively at [Severnaya Verf](https://en.wikipedia.org/wiki/Severnaya_Verf).[[12]](#cite_note-12) [13] As of November 2020, the allocation between shipyards had still to be decided.
+
+In December it was announced that four new corvettes of the class would be built at the Amur Shipyard for the Pacific Fleet with service entry envisaged between 2024 and 2028, though subsequently the initial dates for service entry slipped by several years.
+
+[[14]](#cite_note-14)
+
+[[1]](#cite_note-Tass16-12-20-1)In December 2021, *Provorny* suffered severe fire damage while under construction at the Severnaya Verf yard. A rebuild was reported as likely to take five years.[[15]](#cite_note-tass.com-15)
+
+In June 2024, *Provorny* was relaunched at the Northern Shipyard in St. Petersburg.[[16]](#cite_note-TASS-16)
+
+## Design
+
+[[edit](/w/index.php?title=Gremyashchiy-class_corvette&action=edit§ion=2)]
+
+Project 20385 differs from its predecessor by greater dimensions and displacement. They have a steel hull and composite superstructure, with a bulbous bow and nine [watertight subdivisions](https://en.wikipedia.org/wiki/Watertight_subdivision). Compared with the *Soobrazitelny*, *Boikiy*, *Sovershennyy* and *Stoikiy* ships, which are fitted with Redut air defense VLS system of 12 launchers on the bow, these new ships are equipped with a UKSK VLS system comprising eight launchers for either Kalibr, Oniks or Zircon [17] anti-ship/cruise missiles. The Redut VLS system with 16 launchers has been placed on the stern. Another difference is the lack of the aft mast above the helicopter hangar, and single integrated mainmast that no longer includes separate open shelves for artillery and navigation radars.
+
+## Ships
+
+[[edit](/w/index.php?title=Gremyashchiy-class_corvette&action=edit§ion=3)]
+
+All of the Gremyashchiy-class corvettes are destined to serve in the Pacific Fleet.
+
+| Name | Hull No. | Builders | Laid down | Launched | Commissioned | Fleet | Status | 
+|---|---|---|---|---|---|---|---|
+| Gremyashchiy | 337 | [Severnaya Verf](https://en.wikipedia.org/wiki/Severnaya_Verf), St. Petersburg | 26 May 2011 [][citation needed](https://en.wikipedia.org/wiki/Wikipedia:Citation_needed) | 30 June 2017 [[18]](#cite_note-18) | 29 December 2020 [[19]](#cite_note-19) | [Pacific](https://en.wikipedia.org/wiki/Pacific_Fleet_(Russia)) | Active as of 2026 [[20]](#cite_note-20)[[21]](#cite_note-21) | 
+| Provornyy | Severnaya Verf, St. Petersburg | 25 July 2013 [[22]](#cite_note-22) | September 2019 (original launch date) [[23]](#cite_note-23) | 2026?[[24]](#cite_note-24)[[25]](#cite_note-25)[[2]](#cite_note-navykorabel2022b-2)[[26]](#cite_note-26) | Pacific | Ftting out; severe fire damage December 2021; [[15]](#cite_note-tass.com-15)re-launched 18 June 2024[[27]](#cite_note-27) | |
+| Buiniy[[28]](#cite_note-28) | [Amur Shipyard](https://en.wikipedia.org/wiki/Amur_Shipbuilding_Plant) | 23 August 2021 [[29]](#cite_note-29) | 2027[[2]](#cite_note-navykorabel2022b-2) | Pacific | Under construction [[30]](#cite_note-Russianships-30) | ||
+| Razumnyy | Amur Shipyard | 12 June 2022 [[31]](#cite_note-31) | 2027[[2]](#cite_note-navykorabel2022b-2) | Pacific | Under construction | ||
+| Bystriy | Amur Shipyard | 4 July 2022 [[32]](#cite_note-32) | 2028[[2]](#cite_note-navykorabel2022b-2) | Pacific | Under construction | ||
+| Retiviy | Amur Shipyard | 9 June 2023 [[33]](#cite_note-33) | Pacific | Under construction [[1]](#cite_note-Tass16-12-20-1)[[2]](#cite_note-navykorabel2022b-2) | 
+
+## Gallery
+
+[[edit](/w/index.php?title=Gremyashchiy-class_corvette&action=edit§ion=4)]
+
+- The[A-190 Arsenal](https://en.wikipedia.org/wiki/AK-100_(naval_gun)#A190)on the Gremyashchiy
+- One of the[AK-630s](https://en.wikipedia.org/wiki/AK-630)on the Gremyashchiy
+- The various sensors and radars on the Gremyaschiy
+- The[3S-14 (UKSK)](https://en.wikipedia.org/wiki/3S-14)on the Gremyashchiy.
+- A view of the Gremyashchiy's[superstructure](https://en.wikipedia.org/wiki/Superstructure)
+- The helicopter launch/control center on the aft of the Gremyashchiy, next to the[portside](https://en.wikipedia.org/wiki/Port_and_starboard)Redut system
+- The single helicopter[hangar](https://en.wikipedia.org/wiki/Hangar#Hangars_aboard_ships)on the Gremyashchiy's aft
+- A decoy launcher on the Gremyashchiy
+
+## See also
+
+[[edit](/w/index.php?title=Gremyashchiy-class_corvette&action=edit§ion=5)]
+
+## References
+
+[[edit](/w/index.php?title=Gremyashchiy-class_corvette&action=edit§ion=6)]
+
+- [1](#cite_ref-Tass16-12-20_1-0)- [2](#cite_ref-Tass16-12-20_1-1)- [3](#cite_ref-Tass16-12-20_1-2)- ["Shipbuilders to launch construction of latest corvettes for Russian Navy in 2021"](https://tass.com/defense/1235589).- *TASS*. 16 December 2020.
+- [↑](#cite_ref-3)- ["Displacement of the](http://ic.pics.livejournal.com/ruspodplav/72462136/118761/118761_original.jpg).- *Gremyashchiy*corvette, according to Severnaya Verf"- *ruspodplav*.
+- [1](#cite_ref-marprop_4-0)- [2](#cite_ref-marprop_4-1)- [3](#cite_ref-marprop_4-2)- [4](#cite_ref-marprop_4-3)- [5](#cite_ref-marprop_4-4)- [6](#cite_ref-marprop_4-5)Henderson, Keith (13 October 2011).- ["Russian Corvette Steregushchiy"](https://web.archive.org/web/20160716171343/http://articles.maritimepropulsion.com/article/Russian-Corvette-Steregushchiy-1081.aspx).- *Maritime Propulsion*. Archived from- [the original](http://articles.maritimepropulsion.com/article/Russian-Corvette-Steregushchiy-1081.aspx)on 16 July 2016. Retrieved 10 November 2011.
+- [↑](#cite_ref-6)- ["Russian Baltic Fleet Steregushchiy-Class Corvette Complete Anti-Submarine Training"](https://militaryleak.com/2020/04/03/russian-baltic-fleet-steregushchiy-class-corvette-complete-anti-submarine-training/). 3 April 2020.
+- [↑](#cite_ref-7)- ["Russia To Lay Down Two New Project 20380 Corvettes Instead of Improved Version Project 20385"](https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2015/russia-to-lay-down-two-new-project-20380-corvettes-instead-of-improved-version-project-20385).- *Navy Recognition*. 30 January 2015.- [Archived](https://web.archive.org/web/20150408045553/http://www.navyrecognition.com/index.php/news/defence-news/year-2015-news/january-2015-navy-naval-forces-defense-industry-technology-maritime-security-global-news/2377-russia-to-lay-down-two-new-project-20380-corvettes-instead-of-improved-version-project-20385.html)from the original on 8 April 2015. Retrieved 27 July 2015.
+- [↑](#cite_ref-8)- ["Gremyashchiy fully equip with engine"](http://www.nordsy.spb.ru/pressroom/14362/).- [Severnaya Verf](https://en.wikipedia.org/wiki/Severnaya_Verf)- [Archived](https://web.archive.org/web/20160623222511/http://www.nordsy.spb.ru/pressroom/14362/)from the original on 23 June 2016. Retrieved 3 November 2019.
+- [↑](#cite_ref-9)- ["Russia's lead Gremyashchy-class corvette starts first trials"](https://navaltoday.com/2019/04/22/russias-lead-gremyashchy-class-corvette-starts-first-trials/).- *NavalToday.com*. 22 April 2019.- [Archived](https://web.archive.org/web/20190422155121/https://navaltoday.com/2019/04/22/russias-lead-gremyashchy-class-corvette-starts-first-trials/)from the original on 22 April 2019. Retrieved 22 April 2019.
+- [↑](#cite_ref-10)- ["Corvette Gremyashchiy to carry Tsirkon hypersonic missiles, says Putin"](https://tass.com/defense/1086428).- [TASS](https://en.wikipedia.org/wiki/TASS)
+- [↑](#cite_ref-Sea_trials_11-0)- ["Russian cutting-edge missile corvette enters White Sea for state trials"](https://tass.com/defense/1096629).- [TASS](https://en.wikipedia.org/wiki/TASS)
+- [↑](#cite_ref-12)- ["Russia Places Orders for Project 20380 Corvettes, Cruise Missile Onix"](https://www.defaiya.com/news/International%20News/North%20America/2020/08/28/russia-places-orders-for-project-20380-corvettes-cruise-missile-onix).- *Al Defaiya*. 27 August 2020.
+- [↑](#cite_ref-13)- ["Минфин и "Роскосмос" вступили в публичные препирательства о сокращении расходов"](https://www.vedomosti.ru/politics/articles/2020/08/25/837739-minfin-roskosmos)[The Ministry of Finance and "Roscosmos" entered into a public altercation about cutting costs].- [Vedomosti](https://en.wikipedia.org/wiki/Vedomosti)
+- [↑](#cite_ref-14)- ["Russia resumes construction of project 20380, 20385 corvettes"](https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2020/russia-resumes-construction-of-project-20380-20385-corvettes).- *Navy Recognition*. 9 November 2020.
+- [1](#cite_ref-tass.com_15-0)- [2](#cite_ref-tass.com_15-1)- ["Russian Navy corvette Provorny may be restored in five years after shipyard fire — source"](https://tass.com/defense/1381131).
+- [↑](#cite_ref-TASS_16-0)- ["Shipbuilders float out next-generation missile corvette for Russian Navy"](https://tass.com/defense/1804821).
+- [↑](#cite_ref-17)- ["Известия: Корветы проекта 20385 модернизировали под ракеты "Циркон""](https://flotprom.ru/2024/%D0%9E%D0%B1%D0%BE%D1%80%D0%BE%D0%BD%D0%BA%D0%B015/).- *ФлотПром*(in Russian). 1 July 2024. Retrieved 2 July 2024.
+- [↑](#cite_ref-18)- ["Корвет "Гремящий" спущен на воду"](http://www.nordsy.spb.ru/pressroom/16054/)[Corvette "Gremyashchiy" launched] (Press release) (in Russian). Severnaya Verf. 30 June 2017.- [Archived](https://web.archive.org/web/20171105141326/http://www.nordsy.spb.ru/pressroom/16054/)from the original on 5 November 2017. Retrieved 9 November 2017.
+- [↑](#cite_ref-19)- ["Новейший корвет "Гремящий" принят в состав ВМФ России"](https://function.mil.ru/news_page/country/more.htm?id=12332548@egNews)[Newest corvette "Gremyashchiy" accepted into the Russian Navy] (Press release) (in Russian). Ministry of Defense of Russia. 29 December 2020.- [Archived](https://web.archive.org/web/20201229210147/https://function.mil.ru/news_page/country/more.htm?id=12332548@egNews)from the original on 29 December 2020. Retrieved 29 December 2020.
+- [↑](#cite_ref-20)Sato, Daisuke (2 February 2026).- ["Japan shadows Russian guided-missile corvette transit"](https://defence-blog.com/japan-shadows-russian-guided-missile-corvette-transit/).- *Defence Blog*. Retrieved 2 February 2026.
+- [↑](#cite_ref-21)- ["New Pacific Fleet Trio Visits Manila on Delivery Voyage – SeaWaves Magazine"](https://web.archive.org/web/20211117130513/https://seawaves.com/?p=17152). Archived from- [the original](https://seawaves.com/?p=17152)on 17 November 2021. Retrieved 17 November 2021.
+- [↑](#cite_ref-22)- ["Guard Ships - Project 20380, 20385"](http://russianships.info/eng/warships/project_20380.htm).
+- [↑](#cite_ref-23)- ["Корвет "Ретивый" выведен из эллинга Северной верфи"](https://bmpd.livejournal.com/3893765.html?view=402528261#t402528261)[Corvette "Provornyy" emerges from the boathouse of Severnaya Verf].- *bmpd.livejournal.com*(in Russian). 2 January 2020. Retrieved 5 January 2020.
+- [↑](#cite_ref-24)Grotnik, Tomasz (24 June 2024).- ["Russia launches second Gremyashchy-class corvette"](https://www.navalnews.com/naval-news/2024/06/russia-launches-second-gremyashchy-class-corvette/).- *Naval News*. Retrieved 8 September 2025.
+- [↑](#cite_ref-25)- ["Строительство боевых кораблей океанской и дальней морской зоны для ВМФ РФ на 01.08.2019"](https://navy-korabel.livejournal.com/212933.html)[Construction of warships of the ocean and far sea zone for the Russian Navy on 1 August 2019].- *navy-korabel.livejournal.com*(in Russian). 1 August 2019. Retrieved 5 January 2020.
+- [↑](#cite_ref-26)- ["Корвет "Проворный" планируют передать ВМФ России в 2024 году"](https://tass.ru/armiya-i-opk/15478893).- *TASS*(in Russian). 16 August 2022.
+- [↑](#cite_ref-27)- ["Gremyashchiy-class corvette "Provornyi" Engulfed in Flames"](https://www.overtdefense.com/2021/12/20/gremyashchiy-class-corvette-provornyi-engulfed-in-flames/). 20 December 2021.
+- [↑](#cite_ref-28)- ["Russian shipbuilders to lay down two cutting-edge corvettes for Pacific Fleet"](https://tass.com/defense/1292381).- *TASS*. 21 May 2021. Retrieved 21 May 2021.
+- [↑](#cite_ref-29)- ["Putin launches construction of six warships for Russian Navy"](https://tass.com/defense/1329121).
+- [↑](#cite_ref-Russianships_30-0)- ["Guard Ships - Project 20380, 20385"](http://russianships.info/eng/warships/project_20380.htm).- *Russianships.info*. Retrieved 21 May 2021.
+- [↑](#cite_ref-31)- ["Russian shipyards lay six ships for the Russian Navy"](https://www.navalnews.com/naval-news/2022/06/russian-shipyards-lay-six-ships-for-the-russian-navy/).- *navalnews.com*. 14 June 2022.
+- [↑](#cite_ref-32)- ["Russian Amur shipyard holds keel laying ceremong for Bystry corvette"](https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2022/russian-amur-shipyard-holds-keel-laying-ceremong-for-bystry-corvette).- *navyrecognition.com*. 4 July 2022.
+- [↑](#cite_ref-33)- ["На Амурском судостроительном заводе прошла церемония закладки корвета "Ретивый" для ТОФ"](https://tass.ru/armiya-i-opk/17970401)[At Amur Shipbuilding Plant held a ceremony of keel-laying for corvette "Retiviy" for PF].- *TASS*(in Russian). 9 June 2023. Retrieved 9 June 2023.
+
+## External links
+
+[[edit](/w/index.php?title=Gremyashchiy-class_corvette&action=edit§ion=7)]
+
+[Gremyashchy class corvette](https://commons.wikimedia.org/wiki/Category:Gremyashchy%20class%20corvette).

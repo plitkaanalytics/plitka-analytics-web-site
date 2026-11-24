@@ -1,0 +1,177 @@
+URL:         https://www.navalnews.com/naval-news/2026/11/russian-warship-destroyed-in-huge-explosion-in-libya/
+Кінцевий:    https://www.navalnews.com/naval-news/2026/11/russian-warship-destroyed-in-huge-explosion-in-libya/
+Заголовок:   Russian Warship Explosion in Libya Destroys Corvette Merkury - Naval News
+Дата публ.:  2026-11-22
+Завантажено: 2026-11-24 08:25 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 386259
+Оригінал:    raw/41-navalnews.com-russian-warship-destroyed-in-huge-explosion-in-libya.html
+sha256:      3cb56542ce4f376f613551df291f35479f50e78025fe2ab5f3661843bf89f7df
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 18
+==============================================================================
+Russian Warship Explosion in Libya Destroys Corvette Merkury - Naval News
+Russian Warship Destroyed In Huge Explosion In Libya
+Click to enlarge. Reference image of Project 20380 Steregushchiy Class corvette Merkury. Photo 13243546A
+A Russian Navy Warship has been engulfed in flames following an explosion in Benghazi in Libya. The vessel is almost certainly destroyed.
+New satellite imagery shows the aftermath of an attack on a Russian naval vessel in Libya’s Benghazi port.
+Most of the Steregushchiy-class corvette has capsized and sunk. Debris, fires, and thick smoke can be seen along the pier.
+An exemplary Ukrainian operation in response to Russia’s war. I thank the warriors of the Security Service of Ukraine and all our Defense Forces of Ukraine who took part in carrying out these tasks. I received detailed briefings on the operation’s steps yesterday and today – the…
+— Volodymyr Zelenskyy / Володимир Зеленський (@ZelenskyyUa)
+“An exemplary Ukrainian operation in response to Russia’s war. I thank the warriors of the Security Service of Ukraine and all our Defense Forces of Ukraine who took part in carrying out these tasks. I received detailed briefings on the operation’s steps yesterday and today – the targets we set were achieved.
+It all took place off the coast of Libya. Our warriors deployed seven Ukrainian-made naval drones. Despite all the enemy’s efforts to counter the attack, the Russian corvette Merkury was sunk. It’s one of their newest ships, commissioned in 2023, during the full-scale war. A Ka-27 combat helicopter was also destroyed along with the corvette. Our second target was the Russian dry cargo vessel MV ANGARA, which the enemy used to transport weapons. Result: target hit.
+We continue our operations in designated waters. We are responding to Russia’s aggression. We are developing Ukrainian weapons. Glory to Ukraine!”
+H I Sutton writes about the secretive and under-reported submarines, seeking out unusual and interesting vessels and technologies involved in fighting beneath the waves. Submarines, capabilities, naval special forces underwater vehicles and the changing world of underwater warfare and seabed warfare. To do this he combines the latest Open Source Intelligence (OSINT) with the traditional art and science of defense analysis. He occasionally writes non-fiction books on these topics and draws analysis-based illustrations to bring the subject to life. In addition, H I Sutton is a naval history buff and data geek. His personal website about these topics is Covert Shores (www.hisutton.com)
+U.S. Navy Prepares for Third Zumwalt Hypersonic Upgrade
+Japan Confirms Ten-Shot Railgun Test Using Battery-Based Power Supply
+Royal Thai Navy Forced to Retender Frigate Programme
+ASELSAN’s GÖKDENIZ Destroys High-Speed Jet Drone in Live-Fire Sea Trial
+brings you news coverage of the latest naval defense shows & events. We are also reporting on naval technology from all over the world.
+Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russian Warship Explosion in Libya Destroys Corvette Merkury - Naval News
+News
+Event News
+Euronaval 2026
+CNE 2026
+Sea Air Space 2026
+DIMDEX 2026
+Indo Pacific 2025
+Interviews
+Features
+Videos
+Advertising
+About Us
+News
+Event News
+Euronaval 2026
+CNE 2026
+Sea Air Space 2026
+DIMDEX 2026
+Indo Pacific 2025
+Interviews
+Features
+Videos
+Advertising
+About Us
+Search
+Search
+Home
+»
+Russian Warship Destroyed In Huge Explosion In Libya
+Russian Warship Destroyed In Huge Explosion In Libya
+Published on
+22/11/2026
+By
+H I Sutton
+In
+News
+Click to enlarge. Reference image of Project 20380 Steregushchiy Class corvette Merkury. Photo 13243546A
+A Russian Navy Warship has been engulfed in flames following an explosion in Benghazi in Libya. The vessel is almost certainly destroyed.
+Share
+Breaking: A Russian warship explosion in Benghazi, Libya engulfed the Steregushchiy-class corvette
+Merkury
+in flames, almost certainly destroying it.
+A large explosion reported in the Libyan port of Benghazi indicates that a Russian missile corvette has almost certainly been destroyed. Flames engulfed the vessel although it is currently unclear whether it has sunk at its berth, ort merely been burnt out.
+The Russian warship, provisionally identified as the
+Project 20380 Steregushchiy-class corv
+e
+tte
+Merkury
+had been at the port for several days when the explosion occurred. The ship, nominally part of the Black Sea Fleet but currently operating out of the Northern Fleet bases in the Arctic due to the war in the Black Sea was escorting a convoy of ships. Those Russian government linked ships, similar to the Sparta II hit in the Baltic yesterday, are used for carrying arms exports.
+Several sources seen by
+Naval News
+confirm the incident. Merkury can been seen on fire in multiple satellite images and other collaborating sources shared with us.
+Merkury is the sistership of Boikiy which was,
+on 3
+rd
+June 2026
+seriously damaged by Ukrainian aerial drones (UAVs) in Veleshinsky drydock of the Kronstadt, St. Petersburg. The attack resulted in a powerful explosion and a huge fire which heavily damaged the ship’s superstructure.
+The ship is almost certainly destroyed. Exactly how the explosion came about has not been reported, but Ukraine has been reported to be behind a number of successful attacks on Russian ships in the Mediterranean. On 23rd December 2024 the Russian government linked ship Ursa Major was sunk, likely by limpet mines. On 3rd March 2026 the LNG (liquified natural gas) tanker Arctic Metagaz was destroyed off the Libyan coast,
+likely by uncrewed surface vessels
+.
+Update November 23, 2026
+It is now confirmed that Ukrainian surface drones successfully sank the Russian Navy’s Steregushchiy Class corvette Merkury at its berth in the Libyan port of Benghazi
+New satellite imagery shows the aftermath of an attack on a Russian naval vessel in Libya’s Benghazi port.
+Most of the Steregushchiy-class corvette has capsized and sunk. Debris, fires, and thick smoke can be seen along the pier.
+Yesterday vs today (📸:
+@vantortech
+)
+pic.twitter.com/a0CvzoxlCS
+— Jake Epstein (@byjepstein)
+November 22, 2026
+Ukrainian President Zelensky release an onboard video of the USV attacks
+An exemplary Ukrainian operation in response to Russia’s war. I thank the warriors of the Security Service of Ukraine and all our Defense Forces of Ukraine who took part in carrying out these tasks. I received detailed briefings on the operation’s steps yesterday and today – the…
+pic.twitter.com/eW6DGfPuIZ
+— Volodymyr Zelenskyy / Володимир Зеленський (@ZelenskyyUa)
+November 23, 2026
+“An exemplary Ukrainian operation in response to Russia’s war. I thank the warriors of the Security Service of Ukraine and all our Defense Forces of Ukraine who took part in carrying out these tasks. I received detailed briefings on the operation’s steps yesterday and today – the targets we set were achieved.
+It all took place off the coast of Libya. Our warriors deployed seven Ukrainian-made naval drones. Despite all the enemy’s efforts to counter the attack, the Russian corvette Merkury was sunk. It’s one of their newest ships, commissioned in 2023, during the full-scale war. A Ka-27 combat helicopter was also destroyed along with the corvette. Our second target was the Russian dry cargo vessel MV ANGARA, which the enemy used to transport weapons. Result: target hit.
+We continue our operations in designated waters. We are responding to Russia’s aggression. We are developing Ukrainian weapons. Glory to Ukraine!”
+Volodymyr Zelenskyy
+Check out our interview on the Seawulf / Sargan-3000 conducted at Euronaval 2026:
+Tags
+Project 20380
+,
+Russia
+,
+Russian Navy
+H I Sutton
+H I Sutton writes about the secretive and under-reported submarines, seeking out unusual and interesting vessels and technologies involved in fighting beneath the waves. Submarines, capabilities, naval special forces underwater vehicles and the changing world of underwater warfare and seabed warfare. To do this he combines the latest Open Source Intelligence (OSINT) with the traditional art and science of defense analysis. He occasionally writes non-fiction books on these topics and draws analysis-based illustrations to bring the subject to life. In addition, H I Sutton is a naval history buff and data geek. His personal website about these topics is Covert Shores (www.hisutton.com)
+Prev
+Article précédent
+U.S. Navy Prepares for Third Zumwalt Hypersonic Upgrade
+Article suivant
+Japan Confirms Ten-Shot Railgun Test Using Battery-Based Power Supply
+Next
+Back to home
+Advertisement
+Advertisement
+Advertisement
+Advertisement
+Advertisement
+Advertisement
+Read more
+Royal Thai Navy Forced to Retender Frigate Programme
+ASELSAN’s GÖKDENIZ Destroys High-Speed Jet Drone in Live-Fire Sea Trial
+Do you like our content ?
+Naval News
+brings you news coverage of the latest naval defense shows & events. We are also reporting on naval technology from all over the world.
+Name
+Email
+Subscribe now
+All news
+Event news
+Interviews
+Videos
+Cavasships
+Follow us
+Facebook-f
+Twitter
+Rss
+Linkedin-in
+Youtube
+Instagram
+News
+All news
+Event news
+Interviews
+Videos
+Cavasships
+Advertising
+Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+Read more
+Legal
+Privacy policy
+About Naval News
+Contact us
+Follow us
+Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+Facebook-f
+Instagram
+Linkedin-in

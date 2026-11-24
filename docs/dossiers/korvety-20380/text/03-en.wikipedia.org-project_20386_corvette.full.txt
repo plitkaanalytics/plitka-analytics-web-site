@@ -1,0 +1,669 @@
+URL:         https://en.wikipedia.org/wiki/Project_20386_corvette
+Кінцевий:    https://en.wikipedia.org/wiki/Project_20386_corvette
+Заголовок:   Russian corvette Derzky - Wikipedia
+Дата публ.:  2016-10-30
+Завантажено: 2026-11-24 08:23 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 153913
+Оригінал:    raw/03-en.wikipedia.org-project_20386_corvette.html
+sha256:      33ba0d0603dfca49a1c9fbdd0199af7e08f493af2fe49a023a6811d9144dbe8e
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 14
+==============================================================================
+Russian corvette Derzky - Wikipedia
+From Wikipedia, the free encyclopedia
+Class of warship for the Russian Navy
+"Строительство боевых кораблей основных классов для ВМФ России на 01.01.2022"
+This article about a specific military ship or boat of Russia is a
+https://en.wikipedia.org/w/index.php?title=Russian_corvette_Derzky&oldid=1381403258
+Articles with short description
+Short description matches Wikidata
+CS1 French-language sources (fr)
+CS1 Russian-language sources (ru)
+This page was last edited on 22 October 2026, at 06:18
+Creative Commons Attribution-ShareAlike 4.0 License
+additional terms may apply. By using this site, you agree to the
+. Wikipedia® is a registered trademark of the
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russian corvette Derzky - Wikipedia
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+History
+2
+Ships
+3
+References
+Toggle the table of contents
+Russian corvette
+Derzky
+5 languages
+Čeština
+Français
+Italiano
+Русский
+中文
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikimedia Commons
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+(Redirected from
+Project 20386 corvette
+)
+Class of warship for the Russian Navy
+Class overview
+Name
+Project 20386
+Builders
+Severnaya Verf
+Operators
+Russian Navy
+Preceded by
+Gremyashchiy
+class
+Built
+2016–present
+Planned
+10
+Building
+1
+Canceled
+9
+General characteristics
+Type
+Guided missile corvette
+Displacement
+3,400 tons
+Length
+109
+m (357.6
+ft)
+Beam
+13
+m (42.7
+ft)
+Propulsion
+2x
+Saturn
+M90FR
+gas turbine engine (27000hp) 20.58 MW with 2x electroengine each 2200 hp (or secondary can be M70FRU or M70FRU2 E80D7 M85RU/FR for cruise , diesel (
+Kolomna Plant
+,
+Penzadieselmash
+or
+RUMO
+, else) or other GT from different builder)
+Speed
+30 knots (56
+km/h; 35
+mph)
+Range
+5,000
+nmi (9,300
+km; 5,800
+mi)
+Armament
+Guns
+1 × 100 mm
+A-190 Arsenal
+2 × 30 mm
+AK-630
+M CIWS
+2 × 14.5 mm
+MTPU machine guns
+Missiles
+8 (2 × 4)
+VLS cells
+for
+Kalibr
+or
+Oniks
+anti-ship/cruise missiles
+16 (2 × 8)
+Redut
+VLS cells for surface-to-air missiles
+Torpedoes
+8 (2 × 4) launchers for
+Paket-NK
+anti-torpedo/anti-submarine torpedoes
+Aviation facilities
+Helipad and hangar for
+Kamov Ka-27
+helicopter
+Derzky
+is the sole member of the Russia's
+Project 20386
+class
+corvette
+. All ships of Project 20386 except Derzki have been canceled.
+[
+1
+]
+The ship is being constructed by
+Severnaya Verf
+for the
+Russian Navy
+. The ship is larger than
+Steregushchiy
+and
+Gremyashchiy
+classes, incorporating a more
+stealthy
+design. As originally conceived, there were plans to build a series of at least ten such corvettes.
+[
+2
+]
+History
+[
+edit
+]
+The ship was
+laid down
+on 28 October 2016 and is expected to enter service after 2020.
+[
+3
+]
+[
+4
+]
+In February 2019, the technical readiness of the vessel reached 12%.
+[
+5
+]
+On 9 April 2019, Russian Defence Minister
+Sergey Shoygu
+announced, the ship will be named
+Merkuriy
+(
+Mercury
+).
+[
+6
+]
+[
+7
+]
+However, the name may have been again changed to
+Derzky
+.
+[
+8
+]
+In July 2021, the superstructure of
+Derzky
+was delivered to
+Severnaya Verf
+.
+[
+9
+]
+On 31 May 2023, it was reported that the corvette would be redesigned for further development of innovative solutions.
+[
+10
+]
+On 7 July 2023, however,
+TASS
+quoted a source in the Russian defense industry that reported there would be no further construction of corvettes under the Project 20386 in its current form, with the program effectively being closed. The main reasons for this is due to the high cost and new technologies of the corvettes. Instead, more
+Steregushchiy-class
+and
+Gremyashchiy-class
+corvettes will be built by
+Severnaya Verf
+and the
+Amur Shipbuilding Plant
+.
+[
+11
+]
+Ships
+[
+edit
+]
+Name
+Builders
+Laid down
+Launched
+Commissioned
+Fleet
+Status
+Derzky
+[
+8
+]
+Severnaya Verf
+,
+Saint Petersburg
+28 October 2016
+March 2021
+[
+12
+]
+Fitting out
+References
+[
+edit
+]
+↑
+Ozberk, Tayfun (2023-07-07).
+"Russia Cancels its Own LCS Program: Project 20386 Corvettes"
+.
+Naval News
+.
+Archived
+from the original on 2023-07-07
+. Retrieved
+2026-05-23
+.
+↑
+"Construction of second project 20386 corvette to start in 2018"
+.
+TASS
+. 28 June 2017
+. Retrieved
+21 February
+2019
+.
+↑
+"Severnaya Verf shipyard lays down Derzky corvette of Project 20386 for RF Navy (photo)"
+.
+En.portnews.ru
+. 28 October 2016
+. Retrieved
+2016-12-26
+.
+↑
+"Keel Laying of Russia's First Project 20386 Corvette "Derzky", the Russian LCS"
+.
+Navyrecognition.com
+(in French)
+. Retrieved
+2016-12-26
+.
+↑
+"Техническая готовность корвета "Дерзкий" достигла 12%"
+.
+flotprom.ru
+. 18 February 2019
+. Retrieved
+21 February
+2019
+.
+↑
+"Two frigates, two amphibious ships to be laid down April 23"
+. TASS. 9 April 2019
+. Retrieved
+13 April
+2019
+.
+↑
+"23 апреля будут заложены еще два фрегата проекта 22350 и два больших десантных корабля проекта 11711"
+.
+bmpd.livejournal.com
+. 10 April 2019
+. Retrieved
+23 April
+2019
+.
+1
+2
+"Строительство боевых кораблей основных классов для ВМФ России на 01.01.2022"
+.
+navy-korabel
+(in Russian). 1 January 2022.
+↑
+"Надстройку для корвета "Меркурий" доставили на "Северную верфь"
+"
+.
+flotprom.ru
+(in Russian). 20 July 2021
+. Retrieved
+31 May
+2023
+.
+↑
+"СМИ узнали о перепроектировании головного корвета проекта 20386"
+.
+flotprom.ru
+(in Russian). 31 May 2023.
+↑
+"Russia to close its advanced stealth corvette project — source"
+. TASS. 7 July 2023
+. Retrieved
+7 July
+2023
+.
+↑
+"Russian shipbuilders float out latest multi-purpose corvette"
+.
+v
+t
+e
+Soviet
+and
+Russian
+ship classes after 1945
+Aircraft carriers
+Moskva
+Project 1160
+P X
+OREL
+P X
+Kiev
+Kuznetsov
+Ulyanovsk
+X
+Project 23000
+P
+Project LMA
+P
+Battlecruisers
+Stalingrad
+X
+Kirov
+Cruisers
+Sverdlov
+Kynda
+Kresta I
+Kresta II
+Kara
+Slava
+Project 22350MK
+P
+Project 21956MK
+P
+Project 23560
+Skval
+P
+Destroyers
+Skory
+Neustrashimy
+Kotlin
+Kildin
+Kanin
+Kashin
+Sovremenny
+Udaloy
+Project 22350M
+Project 21956
+P
+Frigates
+Kola
+Riga
+Petya
+Mirka
+Koni
+Burevestnik
+Gepard
+Neustrashimy
+Novik
+P X
+Admiral Grigorovich
+Admiral Gorshkov
+Corvettes
+Poti
+Pauk
+Parchim
+Nanuchka
+Tarantul
+Bora
+Grisha
+Babochka
+Mukha
+Buyan
+Buyan-M
+Steregushchiy
+Gremyashchiy
+Karakurt
+Derzky
+P
+/
+M
+/
+T boats
+Kronshtadt
+P 6
+P 4
+Komar
+Osa
+Shershen
+Stenka
+BG
+Turya
+Zhuk
+Bogomol
+Matka
+Muravey
+BG
+Sarancha
+Svetlyak
+BG
+Rubin
+BG
+Project 22160
+Project 23550
+Raptor
+Okean
+BG
+Shmel
+Grachonok
+Pr 12260 Yastreb
+BG
+Sobol
+BG
+Mirage
+BG
+Komandor
+BG
+Mangust
+BG
+Pr 02800 DShL
+BG
+Sokzhoy
+BG
+River patrol ships
+Vosh
+BG
+Piyavka
+BG
+Ogonek
+BG
+Yaz
+BG
+Minesweepers
+T43
+T58
+Yurka
+Natya
+Gorya
+Sasha
+Vanya
+Zhenya
+Sonya
+Yevgenya
+Alexandrit
+Lida
+Amphibious ships
+Nosorog
+Tapir
+Ropucha
+Polnocny
+Dyugon
+Ondatra
+Serna
+Project 10200
+Khalzan
+P X
+Project 11780
+Kherson
+P X
+Ivan Gren
+° Andreev ° Kajman
+Project 23900
+Intelligence ships
+Moma
+Primor'ye
+Balzam
+Vishnya
+Yury Ivanov
+Air-cushioned landing craft
+Gus
+Lebed
+Tsaplya
+Aist
+Zubr
+Czilim
+BG
+Icebreaking
+patrol ships
+Ivan Susanin
+BG
+Purga
+BG
+Project 23550
+Tracking ships
+SSV-33
+Marshal Krylov
+Kosmonavt Vladimir Komarov
+Akademik Sergey Korolyov
+Kosmonavt Yuriy Gagarin
+Other ships
+Sorum
+BG
+Don
+Ugra
+Smolnyy
+Dunay
+Lun
+X
+Cancelled
+BG
+Border Guard service
+P
+Project
+P X
+Project, Cancelled
+This article about a specific military ship or boat of Russia is a
+stub
+. You can help Wikipedia by
+adding missing information
+.
+v
+t
+e
+Retrieved from "
+https://en.wikipedia.org/w/index.php?title=Russian_corvette_Derzky&oldid=1381403258
+"
+Categories
+:
+Corvettes of the Russian Navy
+Corvette classes
+Ships built at Severnaya Verf
+European naval ship stubs
+Russian military stubs
+Hidden categories:
+Articles with short description
+Short description matches Wikidata
+CS1 French-language sources (fr)
+CS1 Russian-language sources (ru)
+All stub articles
+This page was last edited on 22 October 2026, at 06:18
+(UTC)
+.
+Page was rendered with
+Parsoid
+.
+Text is available under the
+Creative Commons Attribution-ShareAlike 4.0 License
+;
+additional terms may apply. By using this site, you agree to the
+Terms of Use
+and
+Privacy Policy
+. Wikipedia® is a registered trademark of the
+Wikimedia Foundation, Inc.
+, a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Russian corvette
+Derzky
+5 languages
+Add topic

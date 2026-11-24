@@ -1,0 +1,2985 @@
+URL:         https://en.wikipedia.org/wiki/Steregushchiy-class_corvette
+Кінцевий:    https://en.wikipedia.org/wiki/Steregushchiy-class_corvette
+Заголовок:   Steregushchiy-class corvette - Wikipedia
+Дата публ.:  2006-07-15
+Завантажено: 2026-11-24 08:23 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 553908
+Оригінал:    raw/01-en.wikipedia.org-steregushchiy-class_corvette.html
+sha256:      a1a8eeb5f9aed42812cbf1da4ee2d38a4923da8715401c1784050665b57215a0
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 37
+==============================================================================
+Steregushchiy-class corvette - Wikipedia
+Toggle Operational history subsection
+From Wikipedia, the free encyclopedia
+Class of corvettes of the Russian Navy
+Russian destroyer Steregushchiy
+and was expected to start sea trials in November/December 2010.
+The ship was commissioned in October 2011.
+at the naval parade in St. Petersburg. July 2022
+"Project 20380 Steregushchy Class Corvettes"
+"Analysis: Latest Russian Navy contracts offer development conclusions"
+. 16 September 2020. Archived from the original on 20 November 2021
+"Строительство боевых кораблей основных классов для ВМФ России на 01.01.2022"
+Manaranche, Martin (21 May 2020).
+"Russia's Black Sea Fleet Completes the First Stage of its Modernization"
+List of corvettes of the Russian Navy
+https://en.wikipedia.org/w/index.php?title=Steregushchiy-class_corvette&oldid=1387299879
+Articles with short description
+Short description is different from Wikidata
+Use dmy dates from November 2026
+CS1 Russian-language sources (ru)
+Articles containing Russian-language text
+Wikipedia articles needing clarification from April 2015
+All articles with unsourced statements
+Articles with unsourced statements from November 2020
+All articles with dead external links
+Articles with dead external links from December 2014
+CS1 uses Russian-language script (ru)
+CS1 French-language sources (fr)
+Articles with dead external links from December 2024
+Articles with permanently dead external links
+All articles lacking reliable references
+Articles lacking reliable references from November 2026
+Articles with unsourced statements from April 2023
+This page was last edited on 23 November 2026, at 09:28
+Creative Commons Attribution-ShareAlike 4.0 License
+additional terms may apply. By using this site, you agree to the
+. Wikipedia® is a registered trademark of the
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Steregushchiy-class corvette - Wikipedia
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+History
+2
+Design
+3
+Export
+4
+Operational history
+Toggle Operational history subsection
+4.1
+2017
+4.2
+2020
+4.3
+2021
+4.4
+2022
+4.5
+2024
+4.6
+2025
+4.7
+2026
+5
+Ships
+6
+See also
+Toggle See also subsection
+6.1
+Equivalent modern corvettes
+7
+References
+8
+External links
+Toggle the table of contents
+Steregushchiy
+-class corvette
+18 languages
+العربية
+Čeština
+Dansk
+Deutsch
+Español
+Eesti
+فارسی
+Français
+Italiano
+日本語
+Bahasa Melayu
+Polski
+Português
+Русский
+Slovenščina
+Svenska
+Tiếng Việt
+中文
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikimedia Commons
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Class of corvettes of the Russian Navy
+For other ships named
+Steregushchiy
+, see
+Russian destroyer Steregushchiy
+.
+The corvette
+Steregushchiy
+Class overview
+Name
+Steregushchiy
+class
+Builders
+Severnaya Verf
+Amur Shipyard
+Operators
+Russian Navy
+Preceded by
+Grisha class
+Succeeded
+by
+Gremyashchiy
+class
+Subclasses
+Project 20382
+Tigr
+(export)
+Project 20385
+(domestic)
+Project 20386
+(domestic)
+Cost
+US$120–150M (est. for
+Tigr
+)
+Built
+2001–present
+In commission
+2008–present
+Planned
+12 (20380/81)
+Building
+3 (20381)
+Completed
+9 (20380/81)
+Active
+7 (20380/81)
+Lost
+2 (
+Merkury
+,
+Boikiy
+)
+General characteristics
+Type
+Guided missile corvette
+Displacement
+Standard:
+1,800 tons
+Full:
+2,200 tons
+[
+1
+]
+Length
+104.5
+m (342
+ft 10
+in)
+[
+1
+]
+Beam
+13
+m (42
+ft 8
+in)
+[
+2
+]
+11.6
+m (38
+ft 1
+in) (waterline)
+[
+1
+]
+Draught
+3.7
+m (12
+ft 2
+in)
+[
+1
+]
+Installed power
+380/220 V AC, 50 Hz, 4x630 kW diesel genset
+Propulsion
+2
+shaft
+CODAD
+, 4
+Kolomna
+16D49 diesels 23,664
+hp (17.6
+MW)
+[
+1
+]
+Speed
+27 knots (50
+km/h; 31
+mph)
+[
+1
+]
+Range
+3,800
+nmi (7,000
+km; 4,400
+mi) at 14
+kn (26
+km/h; 16
+mph)
+[
+1
+]
+Endurance
+15 days
+Complement
+90
+Sensors &
+processing systems
+Air search radar:
+Furke 2
+(Furke-E, Positiv-ME1, SMILE Thales for export)
+From Retiviy and Hero of the Russian Federation Aldar Tsydenzhapov onwards
+: Multi-purpose radar
+Zaslon
+(X- and S-band)
+Surface search radar:
+Granit Central Scientific Institute Garpun-B/3Ts-25E/PLANK SHAVE radar
+Monument targeting radar
+Fire control radar:
+Ratep 5P-10E Puma for A-190
+Sonar:
+Zarya-M (Zarya-ME for export) suite, bow mounted. Vinyetka low frequency active/passive towed array
+Navigation:
+Gorizont-25 integrated navigation system
+Electronic warfare
+& decoys
+EW Suite:
+TK-25E-5 ECM
+Countermeasures:
+4 x PK-10 decoy launchers
+Armament
+1 × 100 mm
+A-190 Arsenal
+or 130 mm
+A-192
+naval gun
+2 ×
+AK-630
+М
+CIWS
+(Project 20381)
+2 × 4
+Kh-35
+(SS-N-25)
+12
+Redut
+VLS cells (Project 20381) (9M100 missiles can be quadpacked)
+2 × 4 330 mm torpedo tubes for
+Paket-NK
+(Paket-NK/E for export) anti-torpedo/anti-submarine torpedoes
+2 ×
+14.5 mm MTPU
+pedestal machine guns
+Aircraft carried
+Hangar for
+Ka-27
+helicopter
+Launch pad for
+Orlan-10
+UAV
+[
+3
+]
+The
+Steregushchiy
+class
+(
+Russian
+:
+Стерегущий
+,
+lit.
+'
+Guarding
+'
+), Russian designation
+Project 20380
+, is a
+class
+of
+corvettes
+being built for the
+Russian Navy
+. Designed by the
+Almaz Central Marine Design Bureau
+, subsequent vessels were built to an improved design (Project 20381), incorporating the
+Zaslon-Redut
+SAM system.
+[
+1
+]
+The ship full displacement and dimensions are large for a corvette, thus it is designated as a
+frigate
+by NATO.
+[
+1
+]
+The
+Steregushchiy
+class has been further developed into the
+Gremyashchiy
+class
+(Project 20385) and
+Project 20386
+subclasses. The export variant is known as Project 20382
+Tigr
+.
+History
+[
+edit
+]
+The ships of the
+Steregushchiy
+class are multipurpose corvettes, designed to replace the
+Grisha class
+. Such ships are used for
+littoral zone
+operations, engagement of enemy submarines and surface ships, and gun support of landing operations.
+[
+4
+]
+The first batch built at the
+Severnaya Verf
+shipyard in
+St. Petersburg
+consists of four ships. A second building line has been started at
+Komsomolsk-on-Amur
+. The lead ship of this second batch was named
+Sovershennyy
+.
+The Russian Navy has publicly announced that they expect to buy at least 30 of these ships, for all four major fleets.
+[
+5
+]
+The first vessel was commissioned on 14 November 2007.
+[
+6
+]
+An additional order of eight corvettes of the project 20380 (and an additional two of the project 20385) was made in August 2020. Some of the ships may reportedly be built at the
+Amur Shipyard
+as destined for the
+Pacific Fleet
+, while others could be built at
+Severnaya Verf
+.
+[
+7
+]
+[
+8
+]
+[
+9
+]
+As of November 2020, the allocation between shipyards for the ten new vessels had still to be decided.
+[
+10
+]
+In December 2020, it was announced that the Amur Shipyard would build six new corvettes, two Project 20380 and four Project 20385, for the Pacific Fleet with projected service entry between 2024 and 2028. Construction was to begin in 2021.
+[
+11
+]
+Design
+[
+edit
+]
+The
+Steregushchiy
+-class corvettes have a steel hull and
+composite material
+superstructure, with a
+bulbous bow
+and nine
+watertight subdivisions
+. They have a combined bridge and command centre, and space and weight provision for eight
+SS-N-25
+missiles.
+Stealth technology
+was widely used during construction of the ships, as well as 21 patents and 14 new computer programs. Newest physical field reduction
+[
+clarification needed
+]
+solutions were applied. As a result, designers considerably reduced the ship's
+radar signature
+thanks to hull architecture and fire-resistant
+radar-absorbent
+fiberglass
+applied in tophamper's design.
+[
+4
+]
+The
+Kashtan CIWS
+on the first ship was replaced in subsequent vessels by twelve Redut VLS cells, containing
+[
+12
+]
+9M96E medium-range SAMs of the
+S-400
+system.
+SS-N-27
+(Kalibr type missiles) will be fitted to a larger domestic version, Project 20385. For anti-submarine warfare, the ships are equipped with two 4-tube launchers of the
+Paket-NK
+ASW system.
+[
+13
+]
+The export version known as Project 20382
+Tigr
+carries either eight supersonic SS-N-26 (
+P-800 Oniks
+)
+anti-ship missiles
+or sixteen subsonic
+SS-N-25
+'Switchblade' (Kh-35E Uran).
+[
+14
+]
+It also carries two twin-tube launchers for 533
+mm heavy torpedoes instead of
+Paket-NK
+on the domestic version.
+[
+14
+]
+The A-190E 100
+mm gun first used in the
+Talwar
+-class frigates
+is controlled by a 5P-10E system that can track four targets simultaneously.
+[
+14
+]
+Protection from air attacks is provided by the Kashtan CIWS and eight mounts for the
+SA-N-10
+'Grouse' (9K38 Igla) SAM.
+[
+14
+]
+Starting from
+Aldar Tsydenzhapov
+, newly built ships of the class received an upgraded sensor mast containing the
+Zaslon
+radar system, that was first installed on the Project 20385 corvette
+Gremyashchiy
+.
+[
+15
+]
+Export
+[
+edit
+]
+In 2007, the
+Indonesian Navy
+made an agreement in principle, pending a full contract, for four vessels of this type to replace their ageing Dutch-built
+Fatahillah
+-class
+corvettes. The first was to be built in Spain and fitted out in St. Petersburg, leaving open the option of Indonesian involvement in building the subsequent ships.
+[
+citation needed
+]
+This agreement appears to have lapsed; in 2011 Indonesia signed a deal for two
+Ada-class corvettes
+from Turkey. Rosoboronexport have briefed Singapore and the United Arab Emirates on the vessel.
+[
+14
+]
+The first actual contract for the export version, Project 20382
+Tigr
+, was signed at the 5th International Maritime Defense Show in St. Petersburg in July 2011 when Algeria ordered two ships.
+[
+16
+]
+The cost was estimated at US$120–150 million per ship.
+[
+17
+]
+One was to be delivered to the
+Algerian Navy
+in 2014 and one in 2015.
+[
+18
+]
+Over five years later, the
+IISS
+Military Balance 2020 did not list any such vessels in service with the Algerian Navy (IISS MB 2020, p.
+341).
+Operational history
+[
+edit
+]
+Steregushchiy
+started sea trials in November 2006 and was commissioned in the
+Baltic Fleet
+on 14 November 2007.
+Soobrazitelnyy
+, the second ship in the class, was launched on 31 March 2010
+[
+19
+]
+and was expected to start sea trials in November/December 2010.
+[
+19
+]
+The ship was commissioned in October 2011.
+Boikiy
+was commissioned in May 2013.
+Stoikiy
+was commissioned in May 2014. Flag-raising ceremony was conducted in July 2014.
+[
+20
+]
+Sovershennyy
+was launched in 2015 and joined the Pacific Fleet in late July 2017.
+Gromkiy
+was commissioned in December 2018.
+Hero of the Russian Federation Aldar Tsydenzhapov
+was commissioned in December 2020.
+[
+21
+]
+Merkury
+was commissioned in May 2023.
+[
+22
+]
+Rezkiy
+was commissioned in September 2023.
+[
+23
+]
+2017
+[
+edit
+]
+On 14 October 2017,
+Soobrazitelny
+,
+Boikiy
+and
+tanker
+Kola
+embarked a deployment to the
+Mediterranean Sea
+and the
+Red Sea
+. The ships returned to their homeport on 14 January 2018 and were greeted by the commander of the
+Baltic Fleet
+Vice-Admiral
+Aleksandr Nosatov
+.
+[
+24
+]
+2020
+[
+edit
+]
+Steregushchiy
+in 2018
+In March–April 2020, the first six corvettes participated in a large-scale exercise of the Russian Navy. The exercise has been suggested to be an answer to the largest
+NATO
+post-
+Cold War
+simulation of
+amphibious landing
+in Europe "Defender 2020".
+[
+25
+]
+In early March, the Russian exercise started with corvette
+Stoikiy
+and
+tank landing ship
+(LST)
+Korolyov
+being deployed to the
+North Sea
+.
+[
+26
+]
+In mid and late March, the three remaining corvettes saw deployments as well.
+Boikiy
+was active in the southern North Sea, together with LSTs
+Minsk
+and
+Kaliningrad
+, while
+Steregushchiy
+and
+Soobrazitelnyy
+were active in the central North Sea. Auxiliary ships present included the
+tug
+Nikolay Chiker
+, tankers
+Kola
+and
+Akademik Pashin
+,
+[
+27
+]
+as well as
+special-purpose ship
+Yantar
+.
+[
+28
+]
+Adding
+Yaroslav Mudry
+'
+s deployment to the
+Indian Ocean
+, all active major
+surface combatants
+of the Baltic Fleet were active at the same time, which was an unprecedented event at the time and can be roughly compared only with the "Ocean Shield 2019" exercise, where two LSTs, three corvettes and a frigate were active in the
+Baltic Sea
+.
+[
+29
+]
+At the same time, frigates
+Admiral Grigorovich
+,
+Admiral Essen
+[
+30
+]
+and
+Admiral Makarov
+of the
+Black Sea Fleet
+were active.
+[
+31
+]
+On 26 March, the combined Russian force with two Black Sea Fleet frigates, three corvettes and two LSTs of the Baltic Fleet was tracked by a nine-ship strong
+Royal Navy
+squadron.
+[
+32
+]
+At the Pacific Fleet,
+Sovershennyy
+and
+Gromkiy
+[
+33
+]
+held an exercise along with
+cruiser
+Varyag
+,
+destroyers
+Bystryy
+,
+Admiral Tributs
+,
+Admiral Panteleyev
+,
+tracking ship
+Marshal Krylov
+and
+icebreakers
+Sadko
+,
+Ivan Susanin
+, as well as civilian icebreaker
+Kapitan Khlebnikov
+[
+34
+]
+in the
+Sea of Japan
+. Another exercise was held in the
+Bering Sea
+by corvettes
+MPK-82
+,
+MPK-107
+,
+Ust-Ilimsk
+,
+Kholmsk
+,
+Moroz
+,
+Razliv
+,
+Iney
+,
+Smerch
+and two
+minesweepers
+.
+[
+35
+]
+[
+36
+]
+On 8 April, the second stage of the exercise started, when
+Steregushchiy
+,
+Soobrazitelnyy
+, and
+Stoikiy
+were again deployed to the Baltic Sea.
+[
+37
+]
+A day earlier, frigate
+Admiral Kasatonov
+, submarine
+Sankt Peterburg
+and tug
+Pamir
+of the
+Northern Fleet
+were reported to be in the
+Norwegian Sea
+on their way to the Baltic Sea as well.
+[
+38
+]
+[
+39
+]
+In mid April, the intense period of exercises continued. At the Pacific Fleet they involved one LST and six
+anti-ship
+corvettes.
+[
+40
+]
+At the Northern Fleet they included two anti-ship,
+[
+41
+]
+three
+anti-submarine
+corvettes
+[
+42
+]
+and supposedly six nuclear submarines.
+[
+43
+]
+The Baltic Fleet held three more exercises involving two LSTs,
+[
+44
+]
+six anti-ship corvettes,
+[
+45
+]
+two anti-submarine corvettes
+[
+46
+]
+as well as other ships.
+Boikiy
+was deployed to the
+English Channel
+with tanker
+Akademik Pashin
+on 30 April.
+[
+47
+]
+In November–December 2020, corvettes
+Steregushchiy
+,
+Boikiy
+, and tanker
+Kola
+took part in an unusually intensive Russian naval activity in the North Sea and areas near the
+United Kingdom
+.
+[
+48
+]
+[
+49
+]
+The deployments could have been an answer to the sailing of US, British and Norwegian warships to the Barents Sea for the first time after the Cold War earlier in 2020.
+[
+50
+]
+Destroyer
+Severomorsk
+, accompanied by the tanker
+Sergey Osipov
+had been active in the area, as well and shortly afterwards destroyer
+Vice-Admiral Kulakov
+, accompanied by the tanker
+Akademik Pashin
+and
+intelligence ship
+Viktor Leonov
+.
+[
+51
+]
+[
+52
+]
+Vice-Admiral Kulakov
+, unusually, sailed west of the United Kingdom, in the area where the Russian Navy hasn't been known to be active since 2009.
+[
+53
+]
+In 2012, there was a friendly port call of
+Vice-Admiral Kulakov
+to Cork
+[
+54
+]
+. Russian ships in the area included
+submarine
+Staryy Oskol
+, tug
+Kapitan Guryev
+and patrol ship
+Vasily Bykov
+.
+[
+55
+]
+2021
+[
+edit
+]
+During the February–March exercises of the Baltic Fleet,
+Boikiy
+,
+Soobrazitelnyy
+, and
+Steregushchy
+[
+56
+]
+were active in the Baltic Sea, along with frigate
+Yaroslav Mudry
+,
+[
+57
+]
+anti-ship corvettes
+Mytishchy
+,
+Sovetsk
+,
+Odintsovo
+,
+[
+58
+]
+Zelenyy Dol
+,
+Serpukhov
+,
+Morshansk
+,
+Zarechnyy
+,
+[
+59
+]
+Passat
+, anti-submarine corvettes
+Aleksin
+and
+Kabardino-Balkariya
+,
+[
+60
+]
+LSTs
+Minsk
+and
+Korolyov
+, tanker
+Aleksandr Grebenshchikov
+, tug
+Anatoly Ptytsyn
+,
+research vessel
+Sibiryakov
+, minesweepers and other ships. The crews of the warships conducted
+artillery
+fires against targets simulating enemy warships and air attack weapons.
+[
+61
+]
+[
+62
+]
+[
+63
+]
+On 18 February, conventional submarine
+Rostov-na-Donu
+and escort tug
+Nikolay Muru
+transited the area towards the Mediterranean Sea, as well.
+[
+64
+]
+Finally, an amphibious landing exercise has been held with landing craft
+Michman Lermontov
+,
+Leytenant Rimskiy Korsakov
+,
+D-325
+,
+[
+65
+]
+Mordoviya
+[
+66
+]
+and others.
+[
+67
+]
+2022
+[
+edit
+]
+Corvette
+Merkury
+at the naval parade in St. Petersburg. July 2022
+In January, a Russian Baltic Fleet task force made up of corvettes
+Stoikiy
+and
+Soobrazitelny
+departed from the naval base of Baltiysk for a long-distance deployment. As part of the long distance deployment the two corvettes carried out naval exercises in the Atlantic outside of the Irish
+exclusive economic zone
+along with other ships and then visited Algeria.
+[
+68
+]
+In February, the corvettes
+Sovershennyy
+,
+Gromkiy
+,
+Hero of the Russian Federation Aldar Tsydenzhapov
+of the Pacific fleet and 18 other combat ships and supply vessels including Project 20385 corvette
+Gremyashchiy
+, the frigates
+Marshal Shaposhnikov
+, the destroyer
+Admiral Panteleyev
+and the command ship
+Marshal Krylov
+carried out naval exercises at training grounds in the Sea of Japan and the Sea of Okhotsk.
+[
+69
+]
+From 21 to 27 December 2022, the Project 20380 corvettes
+Hero of the Russian Federation Aldar Tsydenzhapov
+,
+Sovershennyy
+along with
+Marshal Shaposhnikov
+and Pacific Fleet flagship
+Varyag
+carried out joint drills in the East China Sea with the Chinese Navy.
+[
+70
+]
+2024
+[
+edit
+]
+In October 2024, corvettes
+Rezkiy
+,
+Hero of the Russian Federation Aldar Tsydenzhapov
+and
+Gromkiy
+docked at
+Swettenham Pier
+in
+George Town
+, the capital city of the
+Malaysian state
+of
+Penang
+, where the crews attended a ceremony to commemorate the 110th anniversary of the
+Battle of Penang
+.
+[
+71
+]
+[
+72
+]
+2025
+[
+edit
+]
+Between 28 March and 2 April 2025, corvettes
+Aldar Tsydenzhapov,
+Rezkiy
+and
+fleet tanker
+Pechanga
+participated in
+Exercise INDRA
+with the
+Indian Navy
+'s
+INS
+Rana
+and
+INS
+Kuthar
+.
+[
+73
+]
+2026
+[
+edit
+]
+On 3 June,
+Boikiy
+was struck by Ukrainian drones while in dry dock at Veleshchynskyi, Kronstadt Naval base and set ablaze; the extent of damage is not publicly known.
+[
+74
+]
+On 22 November, while docked in
+Benghazi
+, an explosion occurred aboard the
+Steregushchiy
+-class corvette
+Merkury
+, sinking it at the pier.
+[
+75
+]
+[
+76
+]
+Ships
+[
+edit
+]
+Italics indicate estimates.
+Name
+Hull no.
+Builders
+Laid down
+Launched
+Commissioned
+Fleet
+Status
+Steregushchiy
+530
+Severnaya Verf
+, St. Petersburg
+21 December 2001
+16 May 2006
+28 February 2008
+Baltic
+Undergoing modernization
+[
+77
+]
+Soobrazitelny
+531
+Severnaya Verf, St. Petersburg
+20 May 2003
+31 March 2010
+[
+citation needed
+]
+14 October 2011
+[
+78
+]
+[
+79
+]
+Baltic
+Active as of 2026
+[
+80
+]
+[
+81
+]
+Boikiy
+532
+Severnaya Verf, St. Petersburg
+27 July 2005
+15 April 2011
+[
+citation needed
+]
+16 May 2013
+[
+citation needed
+]
+Baltic
+Future fate currently unknown, heavily damaged by fire, potentially destroyed on 3 June 2026
+[
+82
+]
+[
+83
+]
+[
+84
+]
+Sovershennyy
+333
+Amur Shipyard
+, Komsomolsk-on-Amur
+30 June 2006
+22 May 2015
+20 July 2017
+[
+85
+]
+Pacific
+Active as of 2025
+[
+86
+]
+Stoikiy
+545
+Severnaya Verf, St. Petersburg
+10 November 2006
+30 May 2012
+[
+87
+]
+18 July 2014
+[
+88
+]
+Baltic
+Active as of 2026
+[
+89
+]
+[
+90
+]
+[
+91
+]
+Gromkiy
+335
+Amur Shipyard, Komsomolsk-on-Amur
+17 February 2012
+[
+92
+]
+28 July 2017
+[
+93
+]
+25 December 2018
+[
+94
+]
+Pacific
+Active as of 2026
+[
+95
+]
+[
+96
+]
+Merkury
+535
+Severnaya Verf, St. Petersburg
+20 February 2015
+[
+97
+]
+12 March 2020
+[
+98
+]
+13 May 2023
+[
+22
+]
+Black Sea
+Destroyed in port, Libya, 22 November 2026
+[
+99
+]
+Strogiy
+Severnaya Verf, St. Petersburg
+20 February 2015
+[
+100
+]
+?
+[
+101
+]
+[
+102
+]
+Black Sea
+[
+103
+]
+[
+102
+]
+Under construction
+Hero of the Russian Federation Aldar Tsydenzhapov
+339
+Amur Shipyard, Komsomolsk-on-Amur
+22 July 2015
+[
+104
+]
+12 September 2019
+[
+105
+]
+25 December 2020
+[
+106
+]
+Pacific
+Active as of 2025
+[
+107
+]
+Rezkiy
+343
+[
+108
+]
+Amur Shipyard, Komsomolsk-on-Amur
+1 July 2016
+[
+109
+]
+[
+110
+]
+1 July 2021
+[
+111
+]
+14 September 2023
+[
+112
+]
+Pacific
+Active as of 2025
+[
+113
+]
+Grozniy
+Amur Shipyard, Komsomolsk-on-Amur
+[
+114
+]
+23 August 2021
+[
+115
+]
+[
+116
+]
+[
+117
+]
+[
+118
+]
+23 October 2026
+[
+119
+]
+[
+120
+]
+?
+[
+102
+]
+Pacific
+Fitting out
+[
+121
+]
+Braviy
+Amur Shipyard, Komsomolsk-on-Amur
+29 September 2021
+?
+[
+102
+]
+Pacific
+Under construction
+[
+122
+]
+See also
+[
+edit
+]
+List of ships of the Soviet Navy
+List of ships of Russia by project number
+Gremyashchiy
+-class corvette
+Project 20386 corvette
+Equivalent modern corvettes
+[
+edit
+]
+Diponegoro
+class
+–
+(
+Netherlands
+)
+Braunschweig
+class
+–
+(
+Germany
+)
+Kamorta
+class
+–
+(
+India
+)
+Ada class
+–
+(
+Turkey
+)
+Sa'ar 6 class
+–
+(
+Israel
+)
+Pohjanmaa
+class
+–
+(
+Finland
+)
+References
+[
+edit
+]
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Henderson, Keith (13 October 2011).
+"Russian Corvette Steregushchiy"
+.
+Maritime Propulsion
+. Archived from
+the original
+on 16 July 2016
+. Retrieved
+29 December
+2014
+.
+↑
+"Project 20380 Steregushchy Class Corvettes"
+.
+Naval-technology.com
+. Retrieved
+23 January
+2020
+.
+↑
+Ramm, Alexey; Stepovoy, Bogdan (18 December 2018).
+"С "Орланом" на корме: корветы-невидимки получат ударные дроны"
+[
+With "Orlan" at the stern: stealth corvettes will receive shock drones
+]
+.
+Izvestia
+(in Russian).
+Archived
+from the original on 22 December 2018
+. Retrieved
+22 December
+2018
+.
+1
+2
+"Russian Navy to Receive Corvette Boiky by Year End"
+.
+Rusnavy.com
+. 16 November 2012. Archived from
+the original
+on 30 December 2014
+. Retrieved
+29 December
+2014
+.
+↑
+"Corvette Boikiy built for Russian Navy to be launched in April"
+.
+Rusnavy.com
+. 18 February 2011. Archived from
+the original
+on 29 December 2014
+. Retrieved
+29 December
+2014
+.
+↑
+Scott, Richard (20 November 2007).
+"Russia commissions first Project 20380 corvette"
+.
+IHS Jane's 360
+. Archived from
+the original
+on 29 December 2008
+. Retrieved
+14 December
+2014
+.
+↑
+"Russia Places Orders for Project 20380 Corvettes, Cruise Missile Onix"
+.
+Al Defaiya: Arab Defense and Aerospace News
+. 28 August 2020.
+↑
+Nikolsky, Alexey (26 August 2020).
+"Минфин и "Роскосмос" вступили в публичные препирательства о сокращении расходов"
+[
+The Ministry of Finance and "Roscosmos" entered into a public altercation about cutting costs
+]
+.
+Vedomosti
+(in Russian).
+↑
+"Analysis: Latest Russian Navy contracts offer development conclusions"
+.
+Navy Recognition
+. 16 September 2020. Archived from the original on 20 November 2021
+. Retrieved
+19 October
+2020
+.
+↑
+"Russia resumes construction of project 20380, 20385 corvettes"
+.
+Navy Recognition
+. 9 November 2020.
+↑
+"Shipbuilders to launch construction of latest corvettes for Russian Navy in 2021"
+.
+TASS
+. 16 December 2020.
+↑
+"Corvette Boikiy was launched in St. Petersburg"
+.
+Rusnavy.com
+. 19 April 2011. Archived from
+the original
+on 30 December 2014
+. Retrieved
+29 December
+2014
+.
+↑
+"Antitorpedo is only for the Russian Navy"
+.
+Ria.ru
+. 26 July 2015.
+1
+2
+3
+4
+5
+Pyadushkin, Maxim (20 August 2007).
+"Russian Navy Renews Surface Fleet – Little Red Corvette"
+.
+Aviation Week
+. Retrieved
+10 November
+2011
+.
+[
+dead link
+]
+↑
+"Минобороны модернизирует корветы проекта 20380"
+[
+Defense Ministry modernizes Project 20380 corvettes
+]
+.
+Izvestiya
+(in Russian). 6 October 2021
+. Retrieved
+2 August
+2023
+.
+↑
+ОСК построит для Алжира два корвета проекта "Тигр"
+[
+USC to build two corvettes of the Tiger project for Algeria
+]
+.
+Flotprom.ru
+(in Russian). 1 July 2011.
+Archived
+from the original on 30 December 2014
+. Retrieved
+29 December
+2014
+.
+↑
+Arous, Hakim (30 June 2011).
+"L'Algérie achète deux corvettes à la Russie"
+[
+Algeria buys two corvettes from Russia
+]
+.
+Tout sur l'Algérie
+(in French). Archived from
+the original
+on 24 March 2012
+. Retrieved
+28 December
+2011
+.
+↑
+Kington, Tom (31 January 2014).
+"Algeria Prepares To Receive LPD Amid Defense Spending Boost"
+.
+Defense News
+. Retrieved
+29 December
+2014
+.
+{{
+cite web
+}}
+:  CS1 maint: deprecated archival service (
+link
+)
+1
+2
+"Corvette Soobrazitelnyy is ready to meet the crew"
+.
+Rus navy
+. 19 October 2010. Archived from
+the original
+on 29 December 2014
+. Retrieved
+29 December
+2014
+.
+↑
+Корвет «Стойкий» вошел в состав Балтийского флота
+[
+Corvette "Stoyky" entered the Baltic Fleet
+]
+.
+Topspb.tv
+(in Russian). 27 July 2014.
+Archived
+from the original on 4 November 2014
+. Retrieved
+29 December
+2014
+.
+↑
+"Newly-built corvette Aldar Tsydenzhapov joins Russia's Pacific Fleet"
+.
+TASS
+. 25 December 2020.
+1
+2
+"В МО РФ сообщили о вхождении новейшего ракетного корвета "Меркурий" в состав ВМФ"
+[
+The MoD of the RF reported on the accepted newest missile corvette "Merkury" in the part of the Navy
+]
+.
+TASS
+(in Russian). 13 May 2023
+. Retrieved
+13 May
+2023
+.
+↑
+"Состав Тихоокеанского флота пополнил корвет "Резкий"
+"
+.
+flot.com
+. Retrieved
+16 December
+2024
+.
+↑
+"Отряд кораблей Балтфлота вернулся на базу после дальнего похода"
+[
+A detachment of Baltic Fleet ships returned to base after a long campaign
+]
+.
+Vzglyad
+(in Russian). 14 January 2018
+. Retrieved
+18 February
+2021
+.
+↑
+"Крепкая Балтика"
+[
+Strong Baltic
+]
+.
+bmpd
+(in Russian). 4 April 2020
+. Retrieved
+5 April
+2020
+.
+↑
+"Корвет "Стойкий" и БДК "Королев" вернулись из похода в Атлантику"
+[
+Corvette "Stoyky" and large landing craft "Korolev" returned from a cruise to the Atlantic
+]
+.
+Центральный Военно-Морской Портал
+(in Russian). 16 March 2020
+. Retrieved
+22 March
+2020
+.
+↑
+"AKADEMIK PASHIN, Oil Products Tanker – Details and current position"
+.
+VesselFinder.com
+. Retrieved
+1 April
+2020
+.
+↑
+"Маневры в Северном море провела корабельная группа Балтийского флота"
+[
+Maneuvers in the North Sea were carried out by the ships of the Baltic Fleet
+]
+.
+Korabel.ru
+(in Russian). 21 March 2020
+. Retrieved
+22 March
+2020
+.
+↑
+"Видео: корабли Балтфлота вышли на учения "Океанский щит"
+"
+[
+Video: Ships of the Baltic Fleet on the exercise "Ocean Shield"
+]
+.
+Rossiyskaya Gazeta
+(in Russian). 5 August 2019
+. Retrieved
+22 March
+2020
+.
+↑
+"Russian Black Sea Fleet frigates repel enemy missile strike in Mediterranean drills"
+.
+TASS
+. 27 March 2020
+. Retrieved
+1 April
+2020
+.
+↑
+Nikolov, Boyko (17 March 2020).
+"Russia conducts a special operation in the Atlantic against US Navy and France"
+.
+Bulgarian Military.com
+. Retrieved
+22 March
+2020
+.
+↑
+"ВМС Британии следили за отрядом российских кораблей"
+[
+British Navy followed a detachment of Russian ships
+]
+.
+Korabel.ru
+(in Russian). 26 March 2020.
+↑
+"Отряд кораблей Тихоокеанского флота вышел из Владивостока в дальний поход"
+[
+A detachment of ships from the Pacific Fleet leave Vladivostok on a long voyage
+]
+.
+Korabel.ru
+(in Russian). 1 April 2020
+. Retrieved
+1 April
+2020
+.
+↑
+"Группа ледоколов осуществила проводку отрядов кораблей ТОФ через ледовые поля в районе пролива Лаперуза"
+[
+A group of icebreakers escorted detachments of Pacific Fleet ships through ice fields in the La Perouse Strait area
+]
+.
+Korabel.ru
+(in Russian)
+. Retrieved
+1 April
+2020
+.
+↑
+"Сбор-поход Приморской ФлРС"
+.
+Navy Korabel
+. 27 March 2020
+. Retrieved
+28 March
+2020
+.
+↑
+"Три корабельные тактические группы Тихоокеанского флота отрабатывают задачи в дальней морской зоне"
+[
+Three naval tactical groups of the Pacific Fleet practice tasks in the far sea zone
+]
+.
+Korabel
+(in Russian)
+. Retrieved
+28 March
+2020
+.
+↑
+"Russian Baltic Fleet corvettes eliminate enemy aircraft and warships in drills"
+.
+Tass
+. 8 April 2020
+. Retrieved
+8 April
+2020
+.
+↑
+"Russian Navy latest frigate transits Norwegian Sea after state trials"
+.
+TASS
+. 7 April 2020
+. Retrieved
+8 April
+2020
+.
+↑
+"Головная подлодка типа "Лада" отправилась на модернизацию"
+[
+The lead submarine of the "Lada" class went for modernization
+]
+.
+ФлотПром
+(in Russian). 7 April 2020
+. Retrieved
+8 April
+2020
+.
+[
+permanent dead link
+]
+↑
+"Russian missile boats eliminate enemy naval force in Pacific drills"
+.
+Tass
+. 17 April 2020
+. Retrieved
+17 April
+2020
+.
+↑
+"Russian Northern Fleet warships hold artillery drills in stormy Barents Sea"
+.
+Tass
+. 17 April 2020
+. Retrieved
+17 April
+2020
+.
+↑
+"Малые противолодочные корабли Северного флота проведут учение по поиску подводной лодки"
+[
+Small anti-submarine ships of the Northern Fleet will conduct an exercise to find a submarine
+]
+.
+Korabel
+(in Russian). 21 April 2020
+. Retrieved
+22 April
+2020
+.
+↑
+Giannangeli, Marco (19 April 2020).
+"The new Cold War: British forces scramble to track down Moscow's killer super-sub"
+.
+Sunday Express
+. Retrieved
+22 April
+2020
+.
+↑
+"Десантные корабли Балтийского флота отразили налет авиации условного противника"
+[
+Landing ships of the Baltic Fleet repelled a simulated enemy air raid
+]
+.
+Korabel
+(in Russian). 21 April 2020
+. Retrieved
+22 April
+2020
+.
+↑
+"Russian Baltic Fleet ships eliminate enemy air targets in drills"
+.
+Tass
+. 22 April 2020
+. Retrieved
+22 April
+2020
+.
+↑
+"Russian Baltic Fleet ships eliminate enemy submarine during drills"
+.
+TASS
+. 22 April 2020
+. Retrieved
+22 April
+2020
+.
+↑
+"Royal Navy shadows Russian warship through the English Channel"
+.
+Royal Navy
+. 30 April 2020
+. Retrieved
+2 May
+2020
+.
+↑
+"Корветы "Бойкий" и "Стерегущий" вернулись в базу Балтийского флота"
+[
+Corvettes "Boykiy" and "Steregushchiy" return to the base of the Baltic Fleet
+]
+.
+topspb.tv
+(in Russian). 10 December 2020
+. Retrieved
+18 February
+2021
+.
+↑
+"Корвет "Бойкий" Балтийского флота пополнил запасы топлива и воды в море"
+[
+Corvette "Boikiy" of the Baltic Fleet replenishes fuel and water supplies at sea
+]
+.
+Ministry of Defense of Russia
+. 24 November 2020
+. Retrieved
+18 February
+2021
+.
+↑
+"U.S. Sixth Fleet enters the Barents Sea with missile defense destroyer"
+.
+The Barents Observer
+. 4 May 2020
+. Retrieved
+18 February
+2021
+.
+↑
+"Russian warship operating in Moray Firth"
+.
+UK Defence Journal
+. 5 November 2020
+. Retrieved
+18 February
+2021
+.
+↑
+Cameron, Lucinda (20 November 2020).
+"Royal Navy monitors four Russian ships in Moray Firth"
+.
+Yahoo! News UK
+. Retrieved
+18 February
+2021
+.
+↑
+"Major oil spill from tanker heads towards British Isles"
+.
+The Guardian
+. 18 February 2009
+. Retrieved
+18 February
+2021
+.
+↑
+"Russian Naval Vessel Makes Courtesy Call to Cork"
+.
+Naval Today.com
+. 31 August 2012
+. Retrieved
+24 March
+2021
+.
+↑
+"Royal Navy monitored Russian ships around UK waters"
+.
+Naval Technology
+. 7 December 2020
+. Retrieved
+18 February
+2021
+.
+↑
+"Корабли Балтийского флота провели стрельбы в морских полигонах"
+[
+Ships of the Baltic Fleet fired at sea ranges
+]
+.
+Ministry of Defense of Russia
+(in Russian). 26 March 2021
+. Retrieved
+30 March
+2021
+.
+↑
+"Сторожевой корабль Балтийского флота "Ярослав Мудрый" провел артиллерийские стрельбы в море"
+[
+The patrol ship of the Baltic Fleet "Yaroslav Mudryy" conducted artillery fire at sea
+]
+.
+Ministry of Defense of Russia
+(in Russian). 13 March 2021
+. Retrieved
+16 March
+2021
+.
+↑
+"Ракетные корабли Балтийского флота уничтожили условные береговые и морские цели крылатыми ракетами "Калибр"
+"
+[
+Missile ships of the Baltic Fleet destroyed conventional coastal and sea targets with Kalibr cruise missiles
+]
+.
+Ministry of Defense of Russia
+(in Russian). 12 March 2021
+. Retrieved
+16 March
+2021
+.
+↑
+"Ракетные катера Балтийского флота провели комплекс артиллерийских стрельб"
+[
+Missile boats of the Baltic Fleet conducted an artillery fire exercise
+]
+.
+Ministry of Defense of Russia
+(in Russian). 9 March 2021
+. Retrieved
+10 March
+2021
+.
+↑
+"Корабли Балтийского флота отработали задачи по уничтожению подводной лодки условного противника"
+[
+The ships of the Baltic Fleet completed the tasks of destroying a simulated enemy submarine
+]
+.
+Ministry of Defense of Russia
+. 17 March 2021
+. Retrieved
+20 March
+2021
+.
+↑
+"Ships of the Baltic Fleet complete tactical missions in the Baltic Sea"
+.
+Ministry of Defense of Russia
+. 16 February 2021
+. Retrieved
+18 February
+2021
+.
+↑
+"Экипажи кораблей БФ выполнили стрельбы в морских полигонах флота"
+[
+The crews of Baltic Fleet ships fired at the naval ranges of the fleet
+]
+.
+Ministry of Defense of Russia
+. 19 February 2021. Archived from
+the original
+on 24 January 2022
+. Retrieved
+24 February
+2021
+.
+↑
+"Baltic Fleet Deployments – Wk 07/2021"
+.
+Russian Fleet Analysis.blogspot.com
+. 21 February 2021
+. Retrieved
+24 February
+2021
+.
+↑
+"Прошедшая ремонт "Варшавянка" вернулась в Средиземное море"
+[
+Repaired "Varshavyanka" returns to the Mediterranean Sea
+]
+.
+flot
+. 9 March 2021
+. Retrieved
+10 March
+2021
+.
+↑
+"На Балтийском флоте состоялось учение по переброске боевой техники на десантных катерах"
+[
+An exercise transferring military equipment on landing boats was held in the Baltic Fleet
+]
+.
+Ministry of Defense of Russia
+. 24 February 2021
+. Retrieved
+10 March
+2021
+.
+↑
+"Малый десантный корабль "Мордовия" Балтийского флота выполнил минные постановки в морском полигоне"
+[
+Small landing ship "Mordovia" of the Baltic Fleet carried out mine laying in the sea range
+]
+.
+Ministry of Defense of Russia
+(in Russian). 16 March 2021
+. Retrieved
+16 March
+2021
+.
+↑
+"В главной базе Балтийского флота прошли учения дивизиона быстроходных десантных катеров"
+[
+The main base of the Baltic Fleet held exercises for the division of high-speed landing boats
+]
+.
+Ministry of Defense of Russia
+(in Russian). 9 March 2021
+. Retrieved
+10 March
+2021
+.
+↑
+Defense
+, Tass
+↑
+"Some 20 Russian Pacific Fleet ships begin exercise in Sea of Japan, Sea of Okhotsk"
+. Tass.
+↑
+"Russian, Chinese warships kick off Joint Sea 2022 naval maneuvers"
+. Tass.
+↑
+Dermawan, Audrey (15 October 2024).
+"Russian navy ships in Penang waters"
+.
+New Straits Times
+. Retrieved
+17 October
+2024
+.
+↑
+Trisha, N. (15 October 2024).
+"Russian Navy attends WWI memorial in Penang for first time in 20 years"
+.
+The Star
+. Retrieved
+17 October
+2024
+.
+↑
+"Indian and Russian navies set for the 14th edition of maritime bilateral exercise – Indra 2025"
+.
+Press Information Bureau
+. 28 March 2025
+. Retrieved
+2 April
+2024
+.
+↑
+414 Magyar's Birds [@414magyarbirds] (3 June 2026).
+"Kronstadt (St. Petersburg), June 3. Birds of the @1usc_army, @usf_army hunted down and set ablaze the corvette Boikiy, a guided missile weapons carrier. 06:35, 03.06.26. Veleshchynskyi Dry Dock, Kronstadt (St. Petersburg) – the cradle of the russian Navy. Tired after it..."
+(
+Tweet
+)
+. Retrieved
+4 September
+2026
+–
+via
+X (formerly Twitter)
+.
+{{
+cite web
+}}
+:  CS1 maint: numeric names: authors list (
+link
+)
+[
+better
+source
+needed
+]
+↑
+"Russian warship destroyed in huge explosion in Libya"
+,
+Naval news
+, 2026
+↑
+https://www.twz.com/sea/ukraines-campaign-against-russian-naval-assets-far-beyond-the-black-sea-enters-a-new-phase
+↑
+"Корвет Стерегущий пройдет глубокую модернизацию на Кронштадтском морском заводе"
+.
+sudostroenie.info
+. 7 March 2023
+. Retrieved
+22 November
+2026
+.
+↑
+"Corvette Soobrazitelnyy Joined Russian Navy"
+.
+Rusnavy.com
+. 17 October 2011. Archived from
+the original
+on 5 May 2012
+. Retrieved
+29 December
+2011
+.
+↑
+"20380 Stereguschiy
+|
+Russian Military Analysis"
+.
+Warfare.ru
+. Retrieved
+29 December
+2014
+.
+↑
+"HMS Mersey tracks successive Russian warship transits through the Channel"
+.
+Navy Lookout
+. 19 March 2026
+. Retrieved
+19 March
+2026
+.
+↑
+"Russian forces in the Mediterranean – Wk20/2025"
+.
+Russian Fleet Analysis
+. 16 May 2025
+. Retrieved
+21 September
+2025
+.
+↑
+"Ukraine claims strike on Russian Navy Steregushchiy-class corvette at Kronstadt naval base"
+.
+Zona Militar
+. 3 June 2026
+. Retrieved
+4 June
+2026
+.
+↑
+Van Lokeren, Frederik (6 January 2026).
+"Russian Naval Operations – Weekly Situation Report"
+.
+Russian Fleet Analysis
+. Retrieved
+10 January
+2026
+.
+↑
+"Russian forces in the Mediterranean – Wk20/2025"
+.
+Russian Fleet Analysis
+. 16 May 2025
+. Retrieved
+21 September
+2025
+.
+↑
+"Корвет "Совершенный" вошел в состав Тихоокеанского флота"
+[
+Corvette "Sovershennyy" enters the Pacific Fleet
+]
+(Press release) (in Russian). Ministry of Defense of Russia. 20 July 2017.
+Archived
+from the original on 25 July 2017
+. Retrieved
+20 July
+2017
+.
+↑
+Mahadzir, Dzirhan (12 March 2025).
+"Russia, China and Iranian Warships Drilling Together in Gulf of Oman"
+.
+USNI News
+. Retrieved
+8 September
+2025
+.
+↑
+"Severnaya Verf Shipyard Put Corvette Stoikiy Afloat"
+.
+Rusnavy.com
+. 30 May 2012. Archived from
+the original
+on 30 December 2014
+. Retrieved
+29 December
+2014
+.
+↑
+"ВМФ принял "Стойкий" спустя почти два месяца"
+[
+The Navy took over the "Stoikiy" after almost two months
+]
+.
+flot.com
+.
+Archived
+from the original on 2 August 2017
+. Retrieved
+2 August
+2017
+.
+↑
+Mahadzir, Dzirhan (9 January 2026).
+"Chinese, Russian, Iranian Warships Gather Near South Africa for Multilateral Drill"
+.
+USNI News
+. Retrieved
+9 January
+2026
+.
+↑
+"Royal Navy shadows another Russian warship in busy fortnight of activity around UK waters"
+.
+Navy Lookout
+. 23 November 2025
+. Retrieved
+23 November
+2025
+.
+↑
+"Royal Navy and RAF shadow Russian ships and intercept Russian aircraft to protect UK national security"
+.
+UK Government
+. 12 September 2024
+. Retrieved
+21 September
+2025
+.
+↑
+"На Амурском судостроительном заводе состоялась церемония начала строительства корвета "Громкий"
+"
+[
+The ceremony of the beginning of construction of the corvette "Gromkiy" was held at the Amur shipyard
+]
+.
+Flotprom.ru
+(in Russian). 17 February 2012.
+Archived
+from the original on 30 December 2014
+. Retrieved
+29 December
+2014
+.
+↑
+"В Комсомольске-на-Амуре вывели из цеха второй корвет для Тихоокеанского флота"
+[
+In Komsomolsk-on-Amur, the second corvette for the Pacific Fleet leaves the workshop
+]
+.
+Flotprom.ru
+. 28 July 2017.
+Archived
+from the original on 28 July 2017
+. Retrieved
+28 July
+2017
+.
+↑
+"Корвет "Громкий" проекта 20380 вошел в состав ВМФ России"
+[
+Project 20380 corvette "Gromkiy" enters the Russian Navy
+]
+.
+bmpd.livejournal.com
+. 26 December 2018
+. Retrieved
+26 December
+2018
+.
+↑
+Teslova, Elena (29 March 2026).
+"Detachment of Russian navy ships arrives at Jakarta port for joint drills with Indonesia"
+.
+aa.com.tr
+.
+↑
+"US Ally Intercepts Russian Navy Missile Cruiser Near Territory"
+.
+Newsweek
+. 9 September 2025
+. Retrieved
+10 September
+2025
+.
+↑
+"Guard Ships – Project 20380, 20385"
+.
+↑
+"В Петербурге судостроители спустили на воду корвет "Ретивый"
+"
+[
+In St. Petersburg shipbuilders launch the corvette "Retivyy"
+]
+.
+TASS
+(in Russian). 12 March 2020
+. Retrieved
+12 March
+2020
+.
+↑
+"Russian warship destroyed in huge explosion in Libya"
+.
+Naval News
+. 22 November 2026
+. Retrieved
+22 November
+2026
+.
+↑
+"Severnaya Verf shipyard lays down two corvettes of project 20380 for RF Navy"
+.
+EngineeringRussia.wordpress.com
+. 20 February 2015.
+Archived
+from the original on 21 February 2015
+. Retrieved
+21 February
+2015
+.
+↑
+"Строительство боевых кораблей океанской и дальней морской зоны для ВМФ РФ на 01.08.2019"
+[
+Construction of warships of the ocean and far sea zone for the Russian Navy on 08/01/2019
+]
+.
+Navy-Korabel.livejournal.com
+. 1 August 2019
+. Retrieved
+31 August
+2019
+.
+1
+2
+3
+4
+"Строительство боевых кораблей основных классов для ВМФ России на 01.01.2022"
+.
+navy-korabel
+(in Russian). 1 January 2022.
+↑
+Manaranche, Martin (21 May 2020).
+"Russia's Black Sea Fleet Completes the First Stage of its Modernization"
+.
+Naval News
+.
+↑
+"New corvette for Russian Pacific Fleet laid down on Amur"
+.
+Defence Russia
+. 22 July 2015.
+Archived
+from the original on 22 July 2015
+. Retrieved
+27 July
+2015
+.
+↑
+"Корвет "Герой Российской Федерации Алдар Цыденжапов" проекта 20380 спущен на воду"
+[
+Project 20380 corvette "Hero of the Russian Federation Aldar Tsydenzhapov" launched
+]
+(Press release) (in Russian). United Shipbuilding Corporation. 12 September 2019. Archived from
+the original
+on 22 April 2021
+. Retrieved
+12 September
+2019
+.
+↑
+"Новейший корвет "Герой Российской Федерации Алдар Цыденжапов" вошел в состав Тихоокеанского флота"
+[
+The newest corvette "Hero of the Russian Federation Aldar Tsydenzhapov" joins the Pacific Fleet
+]
+(Press release) (in Russian). Ministry of Defense of Russia. 25 December 2020.
+Archived
+from the original on 25 December 2020
+. Retrieved
+25 December
+2020
+.
+↑
+Mahadzir, Dzirhan (12 March 2025).
+"Russia, China and Iranian Warships Drilling Together in Gulf of Oman"
+.
+USNI News
+. Retrieved
+8 September
+2025
+.
+↑
+@GrangerE04117 (10 June 2021).
+"Project 20380-class corvette Rezkiy (343) is now being prepared to be launched at Amur Shipbuilding Plant. It wou..."
+(
+Tweet
+)
+–
+via
+Twitter
+.
+↑
+"На Амурском судостроительном заводе заложили корвет "Резкий"
+"
+[
+Corvette "Rezkiy" laid down at the Amur shipyard
+]
+.
+sdelanounas.ru
+(in Russian). July 2016.
+Archived
+from the original on 4 July 2016
+. Retrieved
+1 July
+2016
+.
+↑
+Вести-Хабаровск.
+"Строительство четвертого корвета на Амурском судостроительном заводе"
+[
+Construction of the fourth corvette at the Amur shipyard
+]
+.
+vestidv.ru
+(in Russian).
+Archived
+from the original on 12 October 2016
+. Retrieved
+24 May
+2016
+.
+↑
+"Новейший корвет для ТОФ "Резкий" вывели со стапеля в Комсомольске-на-Амуре"
+[
+Newest Pacific Fleet corvette "Rezkiy" rolled out in Komsomolssk-on-Amur
+]
+.
+tass.ru
+(in Russian).
+↑
+"Состав Тихоокеанского флота пополнил корвет "Резкий"
+"
+.
+flotprom.ru
+(in Russian). 14 September 2023.
+↑
+Mahadzir, Dzirhan (12 March 2025).
+"Russia, China and Iranian Warships Drilling Together in Gulf of Oman"
+.
+USNI News
+. Retrieved
+8 September
+2025
+.
+↑
+"Russia's top brass inks deal on six corvettes for Pacific Fleet"
+.
+TASS
+. 15 December 2020.
+↑
+"Putin launches construction of six warships for Russian Navy"
+.
+↑
+"Russian shipbuilders to lay keel of six warships and submarines on August 9–10 — source"
+.
+↑
+"Russia to lay out six warships and submarines on occasion of WWII Victory Day"
+.
+TASS
+. 27 April 2021.
+↑
+"В России намерены в ближайшее время заложить два корвета проекта 20380 и 20385"
+[
+Russia intends to lay down two corvettes of Projects 20380 and 20385 in the near future
+]
+.
+TASS
+(in Russian). 20 May 2021.
+↑
+"На АСЗ спустили на воду корвет «Грозный»"
+. 24 October 2026.
+↑
+"Russia's Pacific Fleet set to receive another Steregushchiy-class corvette as Groznyy nears launch"
+.
+Zona Militar
+. 10 August 2026
+. Retrieved
+22 October
+2026
+.
+↑
+Malyasov, Dylan (25 October 2026).
+"Russia launches new stealth corvette Grozny"
+.
+Defence Blog
+. Retrieved
+25 October
+2026
+.
+↑
+"Russian Shipyard Lays Keel of Steregushchiy-class corvette Bravy"
+.
+Naval News
+. 30 September 2021.
+External links
+[
+edit
+]
+Project 20380 Steregushchy Class Corvettes
+"Project 20380/20382/20385 Steregushchiy/Tigr class Corvette"
+.
+navyrecognition.com
+. Archived from the original on 28 September 2011.
+Project 20380/20385 – Complete Ship List
+v
+t
+e
+Steregushchiy
+-class corvettes
+Steregushchiy
+Soobrazitelny
+Boikiy
+Sovershennyy
+Stoikiy
+Gromkiy
+Retiviy
+/
+Merkury
+Strogiy
+Hero of the Russian Federation Aldar Tsydenzhapov
+Rezkiy
+Grozniy
+Braviy
+List of corvettes of the Russian Navy
+v
+t
+e
+Soviet
+and
+Russian
+ship classes after 1945
+Aircraft carriers
+Moskva
+Project 1160
+P X
+OREL
+P X
+Kiev
+Kuznetsov
+Ulyanovsk
+X
+Project 23000
+P
+Project LMA
+P
+Battlecruisers
+Stalingrad
+X
+Kirov
+Cruisers
+Sverdlov
+Kynda
+Kresta I
+Kresta II
+Kara
+Slava
+Project 22350MK
+P
+Project 21956MK
+P
+Project 23560
+Skval
+P
+Destroyers
+Skory
+Neustrashimy
+Kotlin
+Kildin
+Kanin
+Kashin
+Sovremenny
+Udaloy
+Project 22350M
+Project 21956
+P
+Frigates
+Kola
+Riga
+Petya
+Mirka
+Koni
+Burevestnik
+Gepard
+Neustrashimy
+Novik
+P X
+Admiral Grigorovich
+Admiral Gorshkov
+Corvettes
+Poti
+Pauk
+Parchim
+Nanuchka
+Tarantul
+Bora
+Grisha
+Babochka
+Mukha
+Buyan
+Buyan-M
+Steregushchiy
+Gremyashchiy
+Karakurt
+Derzky
+P
+/
+M
+/
+T boats
+Kronshtadt
+P 6
+P 4
+Komar
+Osa
+Shershen
+Stenka
+BG
+Turya
+Zhuk
+Bogomol
+Matka
+Muravey
+BG
+Sarancha
+Svetlyak
+BG
+Rubin
+BG
+Project 22160
+Project 23550
+Raptor
+Okean
+BG
+Shmel
+Grachonok
+Pr 12260 Yastreb
+BG
+Sobol
+BG
+Mirage
+BG
+Komandor
+BG
+Mangust
+BG
+Pr 02800 DShL
+BG
+Sokzhoy
+BG
+River patrol ships
+Vosh
+BG
+Piyavka
+BG
+Ogonek
+BG
+Yaz
+BG
+Minesweepers
+T43
+T58
+Yurka
+Natya
+Gorya
+Sasha
+Vanya
+Zhenya
+Sonya
+Yevgenya
+Alexandrit
+Lida
+Amphibious ships
+Nosorog
+Tapir
+Ropucha
+Polnocny
+Dyugon
+Ondatra
+Serna
+Project 10200
+Khalzan
+P X
+Project 11780
+Kherson
+P X
+Ivan Gren
+° Andreev ° Kajman
+Project 23900
+Intelligence ships
+Moma
+Primor'ye
+Balzam
+Vishnya
+Yury Ivanov
+Air-cushioned landing craft
+Gus
+Lebed
+Tsaplya
+Aist
+Zubr
+Czilim
+BG
+Icebreaking
+patrol ships
+Ivan Susanin
+BG
+Purga
+BG
+Project 23550
+Tracking ships
+SSV-33
+Marshal Krylov
+Kosmonavt Vladimir Komarov
+Akademik Sergey Korolyov
+Kosmonavt Yuriy Gagarin
+Other ships
+Sorum
+BG
+Don
+Ugra
+Smolnyy
+Dunay
+Lun
+X
+Cancelled
+BG
+Border Guard service
+P
+Project
+P X
+Project, Cancelled
+Retrieved from "
+https://en.wikipedia.org/w/index.php?title=Steregushchiy-class_corvette&oldid=1387299879
+"
+Categories
+:
+Steregushchiy-class corvettes
+Corvettes of the Russian Navy
+Corvette classes
+Hidden categories:
+Articles with short description
+Short description is different from Wikidata
+Use dmy dates from November 2026
+CS1 Russian-language sources (ru)
+Articles containing Russian-language text
+CS1: unfit URL
+Wikipedia articles needing clarification from April 2015
+All articles with unsourced statements
+Articles with unsourced statements from November 2020
+All articles with dead external links
+Articles with dead external links from December 2014
+CS1 uses Russian-language script (ru)
+CS1 French-language sources (fr)
+CS1 maint: deprecated archival service
+Articles with dead external links from December 2024
+Articles with permanently dead external links
+CS1 maint: numeric names: authors list
+All articles lacking reliable references
+Articles lacking reliable references from November 2026
+Articles with unsourced statements from April 2023
+This page was last edited on 23 November 2026, at 09:28
+(UTC)
+.
+Page was rendered with
+Parsoid
+.
+Text is available under the
+Creative Commons Attribution-ShareAlike 4.0 License
+;
+additional terms may apply. By using this site, you agree to the
+Terms of Use
+and
+Privacy Policy
+. Wikipedia® is a registered trademark of the
+Wikimedia Foundation, Inc.
+, a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Steregushchiy
+-class corvette
+18 languages
+Add topic

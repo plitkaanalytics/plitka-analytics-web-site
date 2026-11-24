@@ -1,0 +1,193 @@
+URL:         https://www.usni.org/magazines/proceedings/2023/january/russias-steregushchiy-class-frigates
+Кінцевий:    https://web.archive.org/web/20250614235401id_/https://www.usni.org/magazines/proceedings/2023/january/russias-steregushchiy-class-frigates
+Заголовок:   Russia’s Steregushchiy-class Frigates
+Дата публ.:  2023-01-01
+Завантажено: 2026-11-24 08:23 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 70606
+Оригінал:    raw/08-usni.org-russias-steregushchiy-class-frigates.html
+sha256:      c3f1838c418ea3af52ebd71d510376c26f20fdead5fc271c051d0cb72d243348
+Витяг:       trafilatura
+Примітка:    оригінал недоступний (403), узято з Wayback
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 16
+==============================================================================
+Russia’s Steregushchiy-class Frigates | Proceedings - January 2023 Vol. 149/1/1,439
+Russia’s Steregushchiy-class frigates
+Russia’s Steregushchiy-class Frigates
+Mr. Wertheim, a defense consultant in the Washington, D.C., area, is the author of the 16th edition of
+The Naval Institute Guide to Combat Fleets of the World
+from the Naval Institute Press.
+Japan’s Advanced Lithium-Ion Submarines
+Japan’s new Taigei class of diesel-electric submarines is anything but conventional.
+India’s Indigenous Aircraft Carrier
+The Vikrant is the nation’s first domestically produced aircraft carrier and the largest warship ever constructed in India.
+Hamina Class: Finland’s Modernized Missile Craft Enhance Baltic Defense
+As Finland readies for NATO membership, its fleet is preparing for the next generation of maritime defense in the Baltic.
+Sign up to get updates about new releases and event invitations.
+Copyright © 2025 U.S. Naval Institute
+You've read 1 out of 5 free articles of Proceedings this month.
+Non-members can read five free Proceedings articles per month.
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russia’s Steregushchiy-class Frigates | Proceedings - January 2023 Vol. 149/1/1,439
+Skip to main content
+Collapse
+Donate
+Cart
+Join or Log In
+Search
+Main navigation
+About Us
+Membership
+Books & Press
+USNI News
+Proceedings
+Naval History
+Archives
+Events
+Donate
+Collapse
+Donate
+Cart
+Join or Log In
+Search
+Main navigation (Sticky)
+About Us
+Membership
+Books & Press
+USNI News
+Proceedings
+Naval History
+Archives
+Events
+Donate
+Sub Menu
+Essay Contests
+About Essay Contests
+Innovation for Sea Power
+Marine Corps
+Naval Intelligence
+Current Issue
+The Proceedings Podcast
+American Sea Power Project
+Contact Proceedings
+Submission Guidelines
+Media Inquiries
+All Issues
+Russia’s Steregushchiy-class frigates
+Sub Menu
+Essay Contests
+About Essay Contests
+Innovation for Sea Power
+Marine Corps
+Naval Intelligence
+Current Issue
+The Proceedings Podcast
+American Sea Power Project
+Contact Proceedings
+Submission Guidelines
+Media Inquiries
+All Issues
+Russia’s Steregushchiy-class Frigates
+By Eric Wertheim
+January 2023
+Proceedings
+Vol. 149/1/1,439
+Combat Fleets
+View Issue
+Comments
+Body
+The
+Steregushchiy
+-class (Project 20380) family of frigates has served with Russia’s Baltic Sea and Pacific fleets for more than a decade, but new variants are coming online as the class is adapted for the future. The Almaz Central Naval Design Bureau in St. Petersburg designed these frigates to replace aging Grisha-class corvettes on coastal and offshore operations.
+The initial prototype, the
+Steregushchiy
+, was laid down in December 2001 at Severnaya Verf in St. Petersburg and commissioned 27 February 2008. She operates with a crew of around 100, displaces 2,220 tons fully loaded, and measures 343 feet long with a 43-foot beam and 12-foot draft. The design incorporates stealthy characteristics, and includes a steel hull, a hangar and landing deck for one Ka-27 antisubmarine warfare helicopter, and a composite superstructure.
+Project 20380 frigates are powered by CODAD (combined diesel and diesel) propulsion with four diesel engines and two propellers, providing a top speed of 27 knots and range of around 4,000 nautical miles (nm) at 14 knots. The warships are fitted with a 100-mm gun forward and two quadruple launchers amidships for Kh-35/3M-24 Uran (Switchblade) antiship missiles, which have a range of 70 to 140 nautical miles, depending on the variant.
+Namesake
+Steregushchiy
+carries a Kortik/Kashtan (CADS-N-1) point-defense system combining short-range SA-N-11 surface-to-air missiles (SAMs) and 30-mm guns for self-defense. The second frigate
+Soobrazitelnyy
+(pictured) commissioned in 2011. The
+Soobrazitelnyy
+and subsequent sisters carry a 12-cell Redut air-defense vertical launch system (VLS) instead of the CADS-N-1 for point defense and are sometimes dubbed the
+Steregushchiy
+II class, or Project 20381.
+Production of this second batch of frigates has taken place at the original shipyard as well as at Amur Shipyard in Komsomolsk in eastern Russia. By late 2022 a total of at least seven
+Steregushchiy
+I- and II-class frigates were in service with the Pacific and Baltic fleets. More than a dozen are planned. An export variant, the Project 20382 Tigr frigate, has been offered to several foreign navies.
+A further advancement of the design, the
+Gremyashchiy
+class (Project 20385), was introduced in 2019 and is sometimes called the
+Steregushchiy
+III class. At 348 feet, this class is slightly longer, with an integrated mast and other stealthy enhancements. Previous missile systems have been replaced with an expanded 16-cell Redut SAM system and an 8-cell VLS capable of firing long-range Kalibr 3M-14 land-attack missiles and 3M-55 Oniks antiship missiles. In the future, the hypersonic Tsirkon missile is expected to be carried as well.
+At least three additional
+Gremyashchiy
+-class frigates are being built. A heavily modified and even larger gas turbine variant of the class, Project 20386, has been under construction since 2016 and is expected to enter service as early as 2023. Additional units and design variants of the
+Steregushchiy
+will likely follow.
+Credit: Ivan Zajac
+Eric Wertheim
+Mr. Wertheim, a defense consultant in the Washington, D.C., area, is the author of the 16th edition of
+The Naval Institute Guide to Combat Fleets of the World
+from the Naval Institute Press.
+More Stories From This Author
+View Biography
+Related Articles
+P
+Combat Fleets
+Japan’s Advanced Lithium-Ion Submarines
+By Eric Wertheim
+December 2022
+Japan’s new Taigei class of diesel-electric submarines is anything but conventional.
+P
+Combat Fleets
+India’s Indigenous Aircraft Carrier
+By Eric Wertheim
+November 2022
+The Vikrant is the nation’s first domestically produced aircraft carrier and the largest warship ever constructed in India.
+P
+Combat Fleets
+Hamina Class: Finland’s Modernized Missile Craft Enhance Baltic Defense
+By Eric Wertheim
+October 2022
+As Finland readies for NATO membership, its fleet is preparing for the next generation of maritime defense in the Baltic.
+Quicklinks
+Footer menu
+About the Naval Institute
+Books & Press
+Naval History
+USNI News
+Proceedings
+Oral Histories
+Events
+Naval Institute Foundation
+Photos & Historical Prints
+Advertise With Us
+Naval Institute Archives
+Receive the Newsletter
+Sign up to get updates about new releases and event invitations.
+Sign Up Now
+Example Newsletter
+Privacy Policy
+Copyright © 2025 U.S. Naval Institute
+Privacy Policy
+Terms of Use
+Contact Us
+Advertise With Us
+FAQ
+Content License
+Media Inquiries
+Facebook
+Twitter
+LinkedIn
+Instagram
+×
+You've read 1 out of 5 free articles of Proceedings this month.
+Non-members can read five free Proceedings articles per month.
+Join now
+and never hit a limit.

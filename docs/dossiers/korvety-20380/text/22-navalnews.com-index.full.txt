@@ -1,0 +1,158 @@
+URL:         https://www.navalnews.com/?p=46784
+Кінцевий:    https://www.navalnews.com/naval-news/2023/07/russia-cancels-its-own-lcs-program-project-20386-corvettes/
+Заголовок:   Russia Cancels its Own LCS Program: Project 20386 Corvettes - Naval News
+Дата публ.:  2023-07-07
+Завантажено: 2026-11-24 08:24 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 383365
+Оригінал:    raw/22-navalnews.com-index.html
+sha256:      19c78308d7016140d5d1e392d4b21bef3093744c5bd4a6767d498b919e544a82
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 12
+==============================================================================
+Russia Cancels its Own LCS Program: Project 20386 Corvettes - Naval News
+Russia Cancels its Own LCS Program: Project 20386 Corvettes
+Illustration of Derzky-class corvettes (Russian MoD image)
+The Russian Ministry of Defence (MoD) is cancelling the production of the Project 20386 stealth corvettes. This project is often referred as as Russia's own Littoral Combat Ship (LCS).
+Computer rendering of the stern section of Russia’s Project 20386 corvette. It features a modular mission bay capable to receive a number of containers, similar in concept to the U.S. Navy’s LCS mission modules.
+Tayfun Ozberk is a former naval officer who is expert in Above Water Warfare especially in Littoral Waters. He has a Bachelor Degree in Computer Science. After serving the Turkish Navy for 16 years, he started writing articles for several media. Tayfun also offers analysis services on global naval strategies. He's based in Mersin, Turkey.
+Israeli Navy reveals Reshef corvette plans
+HHI Completes Concept Design of  ROK Navy’s Next-Generation OPV
+Royal Thai Navy Forced to Retender Frigate Programme
+ASELSAN’s GÖKDENIZ Destroys High-Speed Jet Drone in Live-Fire Sea Trial
+brings you news coverage of the latest naval defense shows & events. We are also reporting on naval technology from all over the world.
+Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russia Cancels its Own LCS Program: Project 20386 Corvettes - Naval News
+News
+Event News
+Euronaval 2026
+CNE 2026
+Sea Air Space 2026
+DIMDEX 2026
+Indo Pacific 2025
+Interviews
+Features
+Videos
+Advertising
+About Us
+News
+Event News
+Euronaval 2026
+CNE 2026
+Sea Air Space 2026
+DIMDEX 2026
+Indo Pacific 2025
+Interviews
+Features
+Videos
+Advertising
+About Us
+Search
+Search
+Home
+»
+Russia Cancels its Own LCS Program: Project 20386 Corvettes
+Russia Cancels its Own LCS Program: Project 20386 Corvettes
+Published on
+07/07/2023
+By
+Tayfun Ozberk
+In
+News
+Illustration of Derzky-class corvettes (Russian MoD image)
+The Russian Ministry of Defence (MoD) is cancelling the production of the Project 20386 stealth corvettes. This project is often referred as as Russia's own Littoral Combat Ship (LCS).
+Share
+The claim is based on a defense industry source who spoke with
+local news agency
+TASS
+and stated that there are no plans to produce additional Project 20386 ships in their current form.
+“Severnaya Verf and the Amur Shipbuilding Plant will continue serial production of ships from Project 20380 and Project 20385,”
+the source said.
+In this case, the
+Derzky
+, the lead ship of the Project 20386 class, will remain the sole vessel of its class.
+On May 31, Russian media outlet
+RIA Novosti
+reported that the ship’s design would be changed.
+RIA Novosti
+claimed that the Project 20386 corvette would be redesigned to further develop the innovative solutions implemented on that ship. The main purpose of the redesign, he said, is to introduce a modular armament principle and the possibility of using drones, similar to the U.S. Navy’s Littoral Combat Ships.
+The source of Ria Novosty stressed that the project is not stopped: “
+The project is underway, but it shifts to the right for the period necessary for the redesign. The additional elaboration of a number of adopted innovative solutions that will be implemented on this ship was necessary.
+“
+Just a couple months later,
+TASS
+reported the cancellation of the project contrary to
+Ria Novosti
+.
+Project 20386
+Computer rendering of the stern section of Russia’s Project 20386 corvette. It features a modular mission bay capable to receive a number of containers, similar in concept to the U.S. Navy’s LCS mission modules.
+The Project 20386 corvette, also known as the Derzky-class corvette, is a new class of corvettes being developed for the Russian Navy. The project aims to create a modern and versatile warship that can operate effectively in various roles thanks to their high level of modularity. Like the American LCS, it features modular mission bays.
+The corvette incorporates stealth technology, including reduced radar cross-section and infrared signatures, to enhance its survivability and reduce detectability. The corvette is designed to perform multiple roles, such as engaging surface targets with guided missiles, detecting and engaging submarines with torpedoes and anti-submarine warfare systems, and conducting patrol and surveillance missions.
+The corvettes has a displacement of 3400 tons and a length of 109 meters and will be armed with a 100-mm A-190-01 artillery system, two 30-mm CIWS AK 630M and the Redut air defense system. The corvettes will also have two launchers for the NK Anti-Submarine Warfare package and be capable of launching Kalibr cruise missiles. The Ka-27 or Ka-29 helicopter can also be deployed on the corvette.
+Project 20386 multipurpose corvettes were developed at the Almaz Central Design Office. They are designed for conducting combat operations in coastal waters and open seas, protecting sea lanes and objects of maritime interests.
+Tags
+LCS
+,
+Project 20386
+,
+Russian Navy
+Tayfun Ozberk
+Tayfun Ozberk is a former naval officer who is expert in Above Water Warfare especially in Littoral Waters. He has a Bachelor Degree in Computer Science. After serving the Turkish Navy for 16 years, he started writing articles for several media. Tayfun also offers analysis services on global naval strategies. He's based in Mersin, Turkey.
+Prev
+Article précédent
+Israeli Navy reveals Reshef corvette plans
+Article suivant
+HHI Completes Concept Design of  ROK Navy’s Next-Generation OPV
+Next
+Back to home
+Advertisement
+Advertisement
+Advertisement
+Advertisement
+Advertisement
+Advertisement
+Read more
+Royal Thai Navy Forced to Retender Frigate Programme
+ASELSAN’s GÖKDENIZ Destroys High-Speed Jet Drone in Live-Fire Sea Trial
+Do you like our content ?
+Naval News
+brings you news coverage of the latest naval defense shows & events. We are also reporting on naval technology from all over the world.
+Name
+Email
+Subscribe now
+All news
+Event news
+Interviews
+Videos
+Cavasships
+Follow us
+Facebook-f
+Twitter
+Rss
+Linkedin-in
+Youtube
+Instagram
+News
+All news
+Event news
+Interviews
+Videos
+Cavasships
+Advertising
+Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+Read more
+Legal
+Privacy policy
+About Naval News
+Contact us
+Follow us
+Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+Facebook-f
+Instagram
+Linkedin-in

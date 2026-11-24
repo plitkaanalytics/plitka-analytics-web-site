@@ -1,0 +1,765 @@
+URL:         https://www.navylookout.com/no-safe-harbour-ukrainian-drones-strike-russian-warship-in-the-baltic-for-the-first-time/
+Кінцевий:    https://www.navylookout.com/no-safe-harbour-ukrainian-drones-strike-russian-warship-in-the-baltic-for-the-first-time/
+Заголовок:   No safe harbour: Ukrainian drones strike Russian warship in the Baltic for the first time - Navy Lookout
+Дата публ.:  2026-06-05
+Завантажено: 2026-11-24 08:25 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 649244
+Оригінал:    raw/35-navylookout.com-no-safe-harbour-ukrainian-drones-strike-russian-warshi.html
+sha256:      0a2732a04f7ce2239c675caa5ddcd51f85041b9f32e5b4d42f61841126692aec
+Витяг:       trafilatura
+
+==============================================================================
+This week, Ukrainian one-way attack drones struck the Russian corvette RFS Boiky in Kronstadt naval base, more than 1,100 km from the Ukrainian border. The attack signals another extension of Ukraine’s long-range strike campaign and carries implications well beyond the conflict itself.
+
+### Strike on Kronstadt
+
+At 06:35 local time on 3 June 2026, drones operated by the 1st Separate Centre of Ukraine’s Unmanned Systems Forces struck the corvette Boiky in the Veleshchynsky dry dock at Kronstadt. The historic naval base is situated on Kotlin Island, roughly 20 km west of Saint Petersburg at the eastern end of the Gulf of Finland. The attack formed part of a wider set of strikes in the region that morning.
+
+Footage and subsequent satellite imagery confirmed fire aboard the vessel. The corvette was struck amidships, taking down the large integrated mainmast that carries the primary radar and EW systems. Targeting of the sensor and command spaces was deliberate and the attack likely also destroyed the operations room/CIC and severely damaged the bridge.
+
+Drone strikes frequently cause more damage aboard a warship than the initial blast effect, a fire spreads rapidly through cable runs, ventilation ducts, and deck spaces. Warships in dry dock have additional vulnerability as the crew is not closed up, watertight doors are open and fire-fighting capacity is limited. Ukrainian drone crews attacking Russian vessels have consistently aimed at the centre of the ship, where taking out the concentration of electronic and control systems there renders a vessel combat-ineffective without necessarily sinking her outright. Many of the sensors and communications arrays aboard vessels of this generation incorporate Western-sourced components that Russian industry finds increasingly difficult to replace under sanctions, making repair timelines considerably longer than they would otherwise be.
+
+Boiky was not completely destroyed, but returning her to full operational service will require an extensive programme of repair and system replacement. Russia’s defence industrial base is already under severe strain after more than four years of conflict, and there is a realistic prospect that the damage could be assessed as beyond economic repair, effectively writing off one of Russia’s few modern warships.
+
+### Ukraine’s expanding naval campaign
+
+Since the end of March 2026, Ukrainian UAVs have been striking targets in the Baltic region, including the oil export terminals at Ust Luga and Primorsk. This degrades the infrastructure through which Russia earns the foreign currency funding its war effort, while simultaneously demonstrating to Moscow that no corner of Russian territory is beyond reach.
+
+Ukraine’s campaign against Russian naval assets has been sustained and methodical almost since the start of the war. Beginning with the systematic attrition of the Black Sea Fleet, it has expanded to include vessels of the Caspian Flotilla and has now reached the Baltic. Russia’s air defence networks have so far been unable to prevent sufficient numbers of drones from reaching their targets to prevent them from inflicting catastrophic damage. Despite an ongoing campaign of appalling Russian strikes on civilian targets, Ukraine’s response has been to focus its growing drone and missile power on hitting legitimate military, logistics and infrastructure targets only.
+
+The Russian Baltic Fleet made some token efforts to address the drone threat in recent weeks, with imagery confirming that several vessels were fitted with protective netting around their superstructures. Despite these precautions, Boiky had no such protection while in dry dock, and there was a conspicuous absence of anti-aircraft fire over the shipyard during the attack, suggesting that Kronstadt’s air defences were either caught unprepared or are nonexistent.
+
+### Modern corvette
+
+RFS Boiky is the third vessel of the Project 20380 Steregushchy-class, one of 8 guided-missile corvettes built for both the Baltic and Pacific fleets. Displacing approximately 2,200 tonnes, the class carries a credible mix of weapons for a vessel of its size.
+
+Boiky was launched in 2011 and entered service with the Baltic Fleet in 2013, accumulating an active operational history that included deployments along NATO borders and involvement in escorting vessels of Russia’s shadow oil fleet. Importantly, unlike later Russian surface combatants, Boiky does not carry the UKSK vertical launch system and therefore cannot fire Kalibr land-attack cruise missiles or Zircon anti-ship missiles. Her loss, while significant, does not directly remove a Kalibr delivery platform from the Baltic Fleet’s order of battle, one of the main reasons Ukraine has been so keen to eliminate Russian warships.
+
+### Wider implications
+
+The strike carries significance beyond the material damage to a single warship. Kronstadt is one of the two principal bases of Russia’s Baltic Fleet and a key naval repair hub, with substantial concentrations of military assets on the island. That a coordinated attack could be executed against a warship with apparent impunity and in daylight is a damaging indicator of the state of Russian force preparedness in the region.
+
+The timing amplified the embarrassment considerably. The strike was timed to take place during the St. Petersburg International Economic Forum, with foreign delegates in the city able to observe the consequences of Ukraine demonstrating the reach of its long-range UAV force. The Ukrainians got a great return on investment in this attack, crippling a modern Russian warship, helping European allies and humiliating Putin in front of prospective economic partners.
+
+For the Royal Navy and European NATO allies, any degradation of the Baltic Fleet carries some practical benefit. Russian surface units from the Baltic Fleet have regularly been escorted through the English Channel and North Sea as they transit between Russian home waters and deployments further afield, a routine task that imposes demands on limited RN and allied patrol assets. They have also provided a degree of protection and political cover for shadow fleet tankers circumventing sanctions. A Baltic Fleet operating under sustained pressure, with vessels kept in port or limited in their freedom of movement. Russian naval assets could be moved to the greater safety of Kaliningrad, somewhat ironically, it is shielded from Ukrainian aerial attack by the surrounding NATO territory, which makes overflight permissions politically complicated.
+
+While every action that degrades Russian combat power should be applauded, the Kronstadt attack carries another reminder that demands honest reflection closer to home. A warship in dry dock, undergoing routine maintenance, was struck and set ablaze using widely available drone technology guided by operators more than a thousand kilometres away. This vulnerability is not unique to Russia’s Baltic Fleet. The actions of Ukraine (and Iran) illustrate that a high-value asset in a fixed, known location, exposed to drone attack that evades point defences, can be taken out by determined adversaries without employing high-end missiles. HM Naval Base Portsmouth, Devonport, and Clyde are not Kronstadt, but there is little sign of a funded and coherent approach to hardening UK naval bases (or wider critical national infrastructure) against this type of threat.
+
+Certainly with modern warships, hitting the operations room/CIC is going to be far more difficult to repair than a simple hole punched in the side. So these drones were under human-control right up to impact. (In contrast to many drones such as most Shaheds that seem to just target a predetermined area – little better than Nazi V1s.)
+
+If presumably flown from Ukraine that’s quite some distance without being impacted by Russian jamming of data-comms and GPS spoofing.
+
+Modules are the present and the future.
+
+Big simple and cheap hulls are the present and the future.
+
+If Russia hasn’t worked that out then they soon will.
+
+Drone attack — Russia has issues with its sensors and airspace control.
+
+I wonder if the drone came in under a Russian mobile phone link?
+
+Lost in the clutter of local phone traffic.
+
+The drone was sent out with a set pattern with a Russian mobile number trying to make contact when it reached a way point.
+
+War makes you learn fast.
+
+These Drones May have a Pre Set Program to get them to Target Area and Only Use Human Input In the Final Phase of Attack…!
+
+Mobile Phone link an Intresting Idea…! Satellite feed link..?? More Worrying for Russians a Local Guidance Operator…??
+
+Your final sentence is an interesting thought Nig e
+
+During the Cold war there was a recognition that sleeper spetsnaz, or some other form of fifth columnists, could be present in the UK.
+
+Today the Russians can, reportedly, use Ireland as an easy route into the UK.
+
+When you consider the percentage of ethnic Russians living in the Baltic states and as EU citizens able to travel across Europe at will..it’s a real security threat NATO will need to consider.
+
+End homing AI optical pattern recognition
+
+Drone on a Russian phone link — the controller would not need to be in Russia.
+
+Just a case of making the call and getting a connection through third parties to the person in the loop and coming in under FPV direction.
+
+Plenty of filters / patterns / meta data would be needed for the Russian’s to pick it out from the general mobile traffic.
+
+I think Iran damaged the ships in the Kuwait harbour a couple of months ago using a similar “punt in the general direction and wait for the call” strategy.
+
+Connected world offers up quite a few opps and risks.
+
+I am not sure Tim Nice-but-Dim is on the case.
+
+GCHQ probably invented it / RN still to wire the plug.
+
+“Drone on a Russian phone link ” will not work.
+
+Russia has countered this by imposing a 24-hour quarantine whenever a new SIM is connected to the network.
+
+Not quite — either the SIMS are stolen to order in Russia for onward export to “China”.
+
+Some leak out and make their way to Drone Central Ukraine.
+
+Or they are used in Russia and then passed over the border.
+
+The engineer in me would call it “weathering”.
+
+Matured to usefulness.
+
+Mr engineer, any SIMs from any country are blocked, and all services are denied for 24 hours by the server when registered to the network.
+
+It’s network server blocking. Kapish?
+
+When was the last time you were in Russia?
+
+Weather a bit more might help you to understand.
+
+If the SIM was already in general use before it is attached to a Ukrainian drone how would the Russia Mobile Central know to block it especially if the call was incoming?
+
+Starlink is in play if there is a white list for Russian locations.
+
+Punt and mobile FPV would be the sneaky way.
+
+No matter my ramblings the ship took a sore one.
+
+Star link, star ship got hit or the Sea is still wet,… what has that got to do with the phone network?
+
+So the engineer in you is incapable of understanding how the GSM network works?
+
+Are you too weathered to Google yourself about Russia GSM network? Keep on rambling to yourself might change the facts.
+
+Skinny Bloke — New name / Interesting name / Niche viewpoint.
+
+I fear I am living in someone’s head rent free.
+
+Phone link angle — I will type slower.
+
+To help thin people to keep up.
+
+GSM networks — Russia has nationwide 4G / 5G.
+
+Interesting if they hobble it compared to the RoW.
+
+Drone photo above — no matter where the drone was heading something was coming back the other way.
+
+Local operator — intriguing and unsettling.
+
+My thoughts are external but you never know.
+
+Naval warfare — 1943 all over again.
+
+Littoral combat just got so much harder.
+
+I wonder if Iran is fully on the case?
+
+Offers a panoply of opportunities.
+
+Including in the UK …
+
+RuBBiSH !!
+
+Module-based weapon system equipments are not immune to severe damage, as the ship services [electrical, communications, water, air & hydraulic] located outside the module [e.g. container] which can and will be damaged just the same as any module.
+
+.
+
+.
+
+– I’ve worked with both and they each have their pros and cons. Personally I wasn’t a fan of the plug plate arrangements for modular systems, which were a point of failure and made fault-finding a nightmare signal tracing; and the utility to facilitate upgrades is not always utilised [e.g. Kiwi ANZACs had them on build, and went structural in the mid-life refit].
+
+.
+
+.
+
+War can make you learn fast, yes, though I’d rather not have the memorials which accompanies such lessons.
+
+Hull modules — dumb steel.
+
+System Modules — better to install it in chunks than individual components.
+
+Fault finding — test it in a reference system that works or use.
+
+Plug and play — not really the same as modules as you highlight the impact of the common carrier / board in the game.
+
+Modules would be system in a box — carry on carry off / lift on lift off / walk on walk off.
+
+Modules — not making the most of the potential.
+
+Peacetime is not the MOD / RN at its best.
+
+Low energy / low ambition seeps everywhere.
+
+Ukraine shows the results of feet to the fire.
+
+Iran 2025 to 26 shows the results of a very sore one to a complacent force and how they can respond if the will / desire / drive is there.
+
+Another single drone story. There are no end of them.
+
+Wrong, video footage shows at least two successful strikes on the ship by drones.
+
+Link please.
+
+This one is a clever mash up of actual explosions at an oil storage facility fronted by ukrainian “drone footage” where the single drone ‘attacks’ the Russian vessel and foitage of a second drone as it overflies the burning ship.
+
+No phone footage of the site of burning ship just the burning oil site.
+
+https://vimeo.com/1197983695?fl=pl&fe=vl
+
+Sources, such as they are, are Ukrainian.
+
+https://charter97.org/en/news/2026/6/3/686382/
+
+“but there is little sign of a funded and coherent approach to hardening UK naval bases, (or wider critical national infrastructure) against this type of threat.”
+
+This is all the more reason why we need to see the DIP release immediately and for it to contain provisions not just for the protection of fixed military assets like HMS Nelson or RNAS Yeovilton but also for the recreation of Civil Defence.
+
+I reckon 18bn is 1/4 of what we need. That’s just defence. We need to invest in the businesses.
+
+Guess the MOD considers the Increased Protection of Vital Assets as Cost Prohibitive.!..£££££££
+
+The RN needs to invest significant resources to defend the 3 main naval bases from drone and missile attack. These measures should include missile defence, AA guns, electronic jamming, anti-drone drones, and passive measures like booms and nets. Relying on a frigate or destroyer being present, crewed, armed and sufficiently alert when needed is not sufficient.
+
+Of course this is difficult at a time of financial stringency, but the Ukrainian war has shown the easiest place to downgrade an enemy’s fleet is when it’s tied up in harbour.
+
+The RAF has a similar need to protect UK airbases, but that’s another story.
+
+Peter
+
+The crabs are still upgrading their bases to defend against pedestrians carrying spray cans
+
+😎😎
+
+Peter (Irate Taxpayer)
+
+Shows how badly run the Russian military are, they are in a war and no air defence of its naval basis.
+
+I would hope the RN would in a war situation secure the air defense of Its naval basis. I accept in peace that is an issue, I guess any one at the moment could fly one of those cheap quadracopter things over Portsmouth today with out it being stopped.
+
+HOW. exactly is the RN to ‘secure the air defence of its naval bases?” seeing as the UK has barely enough air defences to partially defend one deployed battle group?
+
+The usual answer from some people on this site is to “hide in millions of square miles of ocean.”
+
+Thinking this will be enough.
+
+RN ships aren’t that good at finding the Ocean…!
+
+Truer words have never been spoken
+
+Yes that is actually the best way.. waving your Willy around screaming shoot here means losing ships pretty quickly.. hiding behind the ocean is call “ not being fucking stupid”.
+
+There Has been Some Civil Work Done I Understand Regarding Tracking Drones At Airports..!
+
+Solid effort from the Ukrainians, got to give it to them.
+
+Makes you think about what defenses our own naval bases (and civvie ports like Felixstowe and Southampton) have…
+
+For sure, they accidentally damaged the port, and it was that easy. Ours and any naval forces have no protection essentially from sea drones, and probably submersible drones soon. Large carriers will soon make no sense.
+
+That’s been ignored for ever. X Boats attacked Tirpitz and effectively crippled her while the Italians attacked and sank HMS York which was a w/off and sank or very badly damaged Queen Elizabeth and Valiant. Gibraltar attacked by the Italians and Germans.
+
+Whilst the significance of airborne attack drones is indeed considerable we must be careful that we don’t focus on those to the exclusion of any potential threats from surface and sub-surface unmanned vehicles.
+
+The mine threat is, quite rightly, currently receiving a considerable amount of attention but it is the under-way underwater and surface threats that I refer to here. Ukraine has enjoyed success with some versions of these and historically submersibles achieved notable successes in WW2 – the Italians even got small fast attack craft over the boom in Souda Bay, Crete, taking a RN cruiser and a tanker out of service!
+
+In my opinion the only way to prevent these is by physical barriers – a technique that was once referred to as Boom Defence, and, although modern materials might change some of the nature of such protective devices, there will always be the requirement for firm sea-bed moorings, particularly in strong tide-ways; there is also a requirement for some means of passing friendly vessels through these boom arrangements..
+
+Ideas about doing away with fixed ‘booms’ in favour of AI controlled reactive devices lying on the sea bed should be treated with caution – regular passengers on the IOW ferry and Tamar ferry etc. might feel a tad nervous about any AI induced blue-on-blue incidents. Having worked in the early military AI industry I would strongly recommend keeping a human in any such firing decision process, particularly if we do not have the underwater signatures of all inbound vessels in the AI libraries.
+
+Commercial shipping insurance companies could well also seek reassurance, and even guarantees, for their covered vessels and the cargoes they carry. We have no mercantile marine to speak of, therefore we will be almost entirely dependent upon foreign-flagged vessels – and they could be quick to back-out if we cannot guarantee their safe passage into our ports.
+
+There are many ports, anchorages, gas/oil terminals, armament depots, significant infrastructure etc. etc. around the coast of the UK. Therefore, given that underwater devices can be launched by submarines, it’s probably a component of our defence infrastructure which should warrant some consideration.
+
+Let’s hope that it is getting some attention.
+
+Probably Next Stop Some form of Submarine launched Airborne Drones…??
+
+Like Blackwing?
+
+?quality=85
+
+The Japanese were to Use Aircraft from Submarines to Attack Panama Canal during WWII…!
+
+Drones the Next Step..?
+
+Keep at it. The EU will get there in the end.And Russia will dro
+
+The way war is fought now is changing at a rapid pace.
+
+“The Navy previously deployed four unmanned ships — including a Seahawk and a Sea Hunter — to the Western Pacific in 2023. But the announced upcoming deployment with the Theodore Roosevelt shows the Navy wants unmanned systems to supplement primary forces as the Navy develops new tailored force packages for specific mission sets and geographies, according to Bryan Clark, a retired submarine officer and a senior fellow at the Hudson Institute.
+
+
+“This is a regularly scheduled deployment by a full carrier strike group that shows MUSVs have progressed from a science project to become part of the operational fleet,” Clark said.
+
+Pettyjohn said the Navy will likely evaluate during this deployment how the Seahawk could fare administering countermine warfare missions, especially given recent operations in the Middle East where naval forces conducted mine clearance missions in the Strait of Hormuz.”
+
+
+LINK
+
+Have they Begun Mine Clearance ops Yet in the Gulf…??
+
+And are there Any Mines..??
+
+No, as for sea mines? Hence the reason for deploying RFA Lyme Bay to check.
+
+“Iran possesses an estimated 2,000 to 6,000 naval mines. Its arsenal includes modern influence mines (like the bottom-resting Maham-7 and moored Maham-3) that use acoustic and magnetic sensors, as well as rudimentary drifting or moored contact mines. These can be rapidly deployed by the Islamic Revolutionary Guard Corps Navy (IRGCN) using small, stealthy speedboats.”
+
+Not Sure the IRANIANS Would be to Happy for Us to Sweep Any Mines they’d Laid..!..
+
+Unless they New,There Weren’t Any There…!!?
+
+Why is the current military and its retired brains trust so caught up in techno babble?
+
+Plus what job are these franken corvettes actually tasked to do?
+
+Plus how long will they be able to stay with the carrier before they need to be refueled?
+
+They look like war canoes with some comms and absolutely no sign of a useful warload or an ability to add anything to the fleet.
+
+Mine stuff — using what tech exactly?
+
+Hopefully the carrier is not coming along for the ride.
+
+The USN really is going through the motions at the moment.
+
+Third rate performance against second rate opposition.
+
+Unfortunately we are most probably worse.
+
+The laundry fire story says it all.
+
+Problem maybe Media Expecting Immediate Success..!
+
+It Was Never Going to be That Easy..!
+
+Question..?
+
+How long Can the IRANIAN Goverment keep its People Under Control…???
+
+Thinks Are far from Easy Inside IRAN…!
+
+The parable of the wind and the sun.
+
+The US has been acting like the wind for 47 years and the Iranians just keep putting on an extra layer.
+
+Any society that loved the Hillman Hunter can’t be all that bad.
+
+They are just looking for a Clement Attlee type figure to win the peace.
+
+Iran is a very sophisticated society that has been down on its luck for 60 / 120 / 240 years.
+
+They will get their mojo back in time.
+
+Plus a few of their old outstations.
+
+As for the USN — the Sea Hunter / Seahawk is pure frontier gibberish.
+
+They don’t have a clue apart from the headline.
+
+12 knots cruising to be integrated with a CVN.
+
+Bonkers mental and then some.
+
+Learnt to drive and passed my Test in a 1500 Hillman Hunter…!
+
+Right hand Hand Brake ???
+
+1725 Engine I was told was better.. friends of mine had a very Reliable Avengers and Minxs..!
+
+It’s worth reading the second and third paragraphs from the link above to get some idea of how they might operate these in the future.
+
+Went down the rabbit hole plus a few others.
+
+Still far too much technobabble and little common sense.
+
+Plus Caudle looks like he should have a show in Vegas.
+
+Cos play warrior with far too much emphasis on personal grooming.
+
+Plus he loves a good conference / loves a good convention.
+
+Yet still he asks basic questions …
+
+Plus the carrier blindness that means they can do little else.
+
+Future operations is a dog’s breakfast — they just don’t get the basics.
+
+What is the point of trans Pacific range if the transit speed is 12 knots?
+
+Plus the Sea Hunter vessel architecture is very limited.
+
+140T full load with 42T of fuel + 25T of payload is a war canoe and little else.
+
+Other MUSV offering look a bit better but the basics remain.
+
+Is it a full time asset in the water with the manned squadron or is it a camp follower who gets deployed closer to the specific mission area?
+
+If the MUSV is 41m long / 140T full load — would it not be better to be transported on a carrier vessel that can keep up with the main squadron and be deployed when things get hot? Rather than cross the Indian / Atlantic / Pacific Oceans earing clubcard points as it visits the tanker on a half weekly basis?
+
+If a carrier vessel is needed could I offer the Bay Mk2 Patrol frigate as the cheap system to do the job and provide some batting packing to the gun line from its sharp end?
+
+Welldeck — 72M x 16M x 11M’ish would be able to carry a lot of kit.
+
+4 x Sea Hunter at least with appropriate use of vaseline and logistics nous.
+
+VP / 4.5″ / 40mm / 48 VLS / Mushroom plot at the pointy end.
+
+Basic point — I struggle to understand why a carrier would need a set of MUSVs to do its day job.
+
+As noted in the articles on that site — the USN needs to break away from its carrier blindness. As in if it is not a CVN task group then they don’t want to know and even if they were to get involved they don’t know what to do.
+
+At the end of the day these 20-40meter vessels are not blue water combatants..
+
+they may be great in:
+
+1) the littoral.. as you say cart them along with you then drop them into the littoral along the threat axis when you get where you are going. Let them take the risks.
+
+2) as a semi persistent ISTAR asset across a set of sea lanes and choke points..( but be ready for them to be grey warfared into the deep.. sorry this random tanker accidentally ran it over)
+
+3) a one way attack
+
+As a companion to an escort or battle group as it’s charging around the mid ocean..you probably want something in the 90-100 meter range.. with a heli pad for maintainers to visit as needed.
+
+Some lateral thinking needed here, as they used to say at NATO HQ where I worked as part of a USN team. Yes, investment in defensive measures by the UK is essential but let us not make the mistake that our naval bases are the main target. If you really want to mess us up, then hit the supply chain.
+
+The majority of our consumer goods are imported through a few large ports in giant container ships and an incident at one of these mega-hubs would soon cause shortages in the shops because everything is ‘just-in-time’. The threat of sea mines would be enough to close key ports because of the insurance aspect.
+
+Until the late 1990s we had a dozen River Class minesweepers operated by RNR units around the UK which, although obsolete as minesweepers, did make excellent all-weather patrol vessels for home waters and provided valuable experience to RNR personnel and very cost effective too. We need to find some modern replacements and ‘at pace’ – give these to the RNR, spread them around the UK and start solving our RN recruitment crisis. We also need a new class of corvettes to supplement our handful of frigates and destroyers but they need offensive weapons
+
+fittedPugwash
+
+On very similar chain of thought
+
+I have previously suggested here on NL building 70m long new-build cioatsal patrol boats,
+
+of a design very similar to the 1990’s era RN Hong Kong Squadron’s Peacock class
+
+Good seaboat, good range, good turn of speed, very economical diesel engine
+
+Gun only armament (40mm or 57mm)
+
+And the ability to carry a dozen or so bootnecks and big rib for dealing with grey zone threats and/or boarding any suspect vessels.
+
+Ideally we need a dozen for patrolling all UK EEZ and especially patrolling our CNI in the North Sea – however we could start with building quickly half a dozen mimimum
+
+these fist six could easily be based at a small establsiment at each one our big commercial sea ports: so one each at Dover; Thames: Felixstowe & Harwich; Hull & Immigham; Teeside & Tyneside; Forth & Aberdeen etc
+
+next batch could be at Aberdeen; Falsalne & Belfast: Portmouth & Southampton; Plymouth & Falmouth; Bristol & Cardiff & Milford Haven
+
+Also the ability to replace all the archer class for at RN sea training
+
+This would give the RN a strong regional and local prescence, which great for “profile” and recruiting, the patrol boats crews would gather lots of local knowledge (HM caostguard, fishermen, yachties etc) and intelligence and ecellemt sea time 9and runs ashore) for newbies……
+
+Peter (Irate Taxpayer)
+
+I agree with that, You could add 1 each for Bermuda and Gibraltar unless the latter is better served by a T31.
+
+This demonstrated to every navy & military the world over that the days of conventional military bases are obsolete in their current form and operations.
+
+It’s just a matter of time that missile defenses are overwhelmed and the enemy get your goodies if there’s no further defense against drones. Whether it’s nets, machine guns, 30-40 mm flack cannons and a shield of cheaper interceptor drones protecting your assets for when or after the missile magazines are empty. Now let Ukraine destroy Russias northern fleet like they did to the black sea fleet, See Russias fleet at the bottom! SLAVA UKRAINE!
+
+As I understand it the Bridge of the Type 31’s is alleged to also hold HQ1 (Damage Control) and the Ops Room (CIC for the Americans). If this is really so, just imagine what a shambles a single well-placed drone would achieve.
+
+Reminds me more of,
+
+https://i.prcdn.co/img?regionKey=jBTIaxap2OM0crXUx%2BbJcg%3D%3D
+
+than a war winning act. Our bases are wide open to air attack and mining………..
+
+In more interesting and RN relevant news, The RN lands the latest RM assault vehicle…….
+
+>,,, there is little sign of a funded and coherent approach to hardening UK naval bases …
+
+A key point, although true even during the Cold War. AA and anti-drone defences are surely a potentially very cost effective role for new reserve units. The RNR is embarrassingly under utilised at the moment.
+
+BZ Ukraine. I do wonder how the Ukrainians managed to fly UAVs over 1000km through Russian air defence and strike a ship in harbour. Either the Russians were sleeping or the Ukrainians have found a weak spot. It also shows if a nation is not prepared your in trouble no ship or aircraft is safe.
+
+As for UK air defence, we really need to look at it and do something about it.One of the first things I learnt from military history and service was to carry out an attack you must make your base of ops secure, point 1. Point 2, the best attack is a surprise attack. Point 3, be ready for the surprise.
+
+At the moment two Russian SSGNs could take out most of the UK key bases within a few minutes of a start of a war just by prepositioning them beforehand 250 miles of our Atlantic coast.
+
+So I spent some time in trying to work out a cost effective national air defence. So I came up with the following; for point defence only 4 locations would be logical RN bases Clyde, and Plymouth, RAF Lossie and possibly Barrow. For this I would use the Skynex system of 4 Skyranger 35mm systems and 2 MLUs of 60 SkyKnight missiles ( 4 batteries) at each location. This means anything within 10km would be destroyed. Upto 20 targets at a time could be engaged.
+
+Then for local area defence, 10 fire batteries of Sky Sabre (possible mix of CAMM and CAMM-ER) would be needed.Six of which to be located in the regions of the SAMP-T sites, the other 4 would be London, Pembroke, Whitby and Derby.
+
+Finally 6 (7)-12 (13) fire batteries of SAMP-T NG. Six (7) is for mainland UK, two in Scotland Lossie and Glasgow; in England, Preston, Boston and Okehampton would be logical, the final one is more difficult. If we trust Europe then London is not a real target with that being the case then one on the Welsh English border say Oswestry would be logical as a defence for the Midlands. If we could afford a seventh SAMP-t NG system then somewhere between Harrogate and Whitby to protect Fylingdales and Menwith Hill.
+
+The other six would be for a air defence barrier Norway-Shetlands-Faroe-Iceland E coast-Iceland W coast-Greenland E coast, starting at Bergen in Norway. This defence line could be paid for by NATO or the European NATO nations.
+
+So is this costly, yes, however, missile defence would be 150km north of the Shetlands, this could save the RAF Typhoons on QRA. It could also free up the limited RAF numbers for their real job the defence of Europe whilst giving the UK a real area defence out to 150km from our coast.
+
+How to man this system, reserve forces and home guard (older men and women who have served but are no longer fit for front line duties). Or even people who want to work and do something for their country but can’t. This would give the young troops be that land sea or air to do what they are trained for; front line tasking.
+
+Here is the advantage of this proposal the systems are not fixed but mobile. So once the threat of SSGNs have gone or ballistic missile threats then these systems can move out to defend forward battlefield locations.
+
+Also the main tasks of the Royal Navies and Royal Air Forces P8s of Canada, Norway and the UK is to kill Oscars and Yasens any other sub is just a plus point.,(my words).
+
+With that on tasking comment I now HAVE a major issue with the UK government the T26. We or HMG wants three T26s to escort a QE carrier, ok still dont understand this but ok. We want the T26 to work in the GIUK Gap, makes sense. We need three T26s in the GIUK Gap, we Need three T26s to work with a carrier. We have only eight, HOW?
+
+Then again for the defence of important UK sites and the population of the UK is £5billion to much? Or £8 billion for a UK air defence plus a Bregan-Shetland-Greenland barrier defence.
+
+Question, is it or could it be possible to use the type 2087 sonar as a fixed deep array. If so then install that between Bergan-Shetlands-Faroes-Iceland-Greenland as a sonar barrier.
+
+According to some estimates it looks like a 2087 cost about £150 million per ship installation.
+
+So, can the 2087 be designed to be floating at 300m in depth and stay there of 6 months? If yes then a further £2.5 billion would give cover from Bergan to Greenland with 100% cover every six months. These costs do no cover manpower, maintenance etc but pure equipment costs.
+
+So here is the issue I sat down looked at need, looked at current equipment and looked outside the box and for about £10 billion the UK and Europe could build a air defence and Atlantic barrier, 3/5s paid by the UK the rest by the European NATO.
+
+By the way if I wanted fantasy fleets or air force then I would ask for a modern long range Lightning, controlled by land based radar for intercept then six meteors to take down enemy bombers. Then again I wish we had the funds for 48 front line aircraft that could have a 2000 mile range, 500 miles at 100 ft low level and carry 8 cruise missiles in a rotary internal bay. A modern Bucc if you think about it!
+
+Before people start screaming cost money etc, it is very simple if you want peace prep for war. How many wars have started because others thought you are not able.
+
+It’s ALL About ££££ and Priorities..!!
+
+Ron, interesting strategy but a non-starter with Liebour in power regardless of who takes over from Starmite as PM. Maybe a pipedream even if Bojo had kept his job and avoided regicide.
+
+Necessity is the mother of invention; adapt or die.
+
+SOSUS And its Successor…!
+
+Ultimately the Way forward Surely fixed Sea floor Sensors Capable of Giving First Contact With Hostile Submarine and Relaying Position to Allied Subs and ASW P-8 And ASW Surface Vessels…!
+
+Sea floor sensors in the mid Atlantic — as in 12K feet down?
+
+Is this what we are talking about?
+
+I’m NOT sure Wheather You Need a Sting of Deep Sensors or if Sensors just off Shore Are Sufficient….!
+
+However A Number of Cross Referenced Fixed Listening Devices..Could Give a good Working Area for A Positive Contact to be Prosecuted…!
+
+Ron
+
+Three of four years back, I suggested here on NL using the steel tall masts usually used for windfarms (Just foundationsand mast, no blades)
+
+and putting a long line of them running down north to south down middle of the shallow North Sea – to the east of our critical antional infrastucture (CNI) and say 150-200miles from our coastline
+
+and mounting simple air search radars and sea search radars and sonars on each mast, with a comms link from each mast back to the UK
+
+Each mast would, at a few hundred metres high, be able to scan sea and air areas of over one hundred miles around
+
+Sonar coverage in the north sea is actually fairly simple, aminly because it is so shallow (i.e. no need fur 2087)
+
+that would give us a excellent coverage not only of low flying drones, but also the ability to sport smaller ships and yacht etc doing “naughty stuff”
+
+With a threat direction fom the east, surprisingly few masts would be necessary for comprehensive defence “net”Peter (Irate Taxpayer)
+
+Ukraine I thought uses effectively microphone network across the landscape to understand direction and location of incoming drones.
+
+The problem is the “Russia will shot first” situation.. what can we do about an SSGN sitting 400-500km in the middle of the Ogin..
+
+that SSGN will get to shot its war load before anyone can update the ROE and then send something to kill it.. at that point the UK may have 100+ cruise missiles and other nasties heading to it’s sensitive bits.
+
+The Uk seriously needs those sensitive bits defended with air defences that can take the sting from any Russian Sunday punch.
+
+let’s say in a state of high tension the UK has a QRA that can get 8 typhoons in the air.. so maybe that can manage 20-50 of those cruise missiles.. thats still say 10+ cruise missiles heading to each of the key bases..
+
+An American writes.
+
+Russian Stage, Status, and European Delusional AttitudeThe simple fact is that the Europeans (including the UK and remotely the Canadians) have been sucking their own exhaust so long (after smoking up all their own “supply”…) that they live in a fantasy world. It is obvious from how the “leadership” talks.After destroying their own energy supplies, rendering their economy non-competitive and plunging into de-industrialization and recession: Somehow Germany thinks they can manufacture all the ‘kit’ needed for an army big enough to take on Russia? While their major basic industries are all headed to bankruptcy or China.The UK has a fantasy of being a naval power, with a half dozen old worn out ships in dry dock. They can’t even keep rubber dinghies from invading their own coast.France fantasizes about providing a “Nuclear Umbrella” to replace the USA, with a handful of nukes in old subs that the Russians can take out easily. All while their society is in free fall and rioters own the streets of Paris.Then the Baltic States are just sure they can stop Russia by mustering up a few Platoons of soldiers… enough to last a good 10 minutes against a Russian battle hardened force. (Note: that’s about the length of time it takes to bleed out…)Sigh.It is all intended to “keep America in”; but they screwed that pooch when they denied use of bases and airspace.I, for one, as a USA Voter: Will NOT AT ALL be in favor of risking even ONE American life to defend Europe (at this point… maybe after a decade or ‘turn around’…) I’m pretty sure I’m not the only one.https://chiefio.wordpress.com/2026/06/04/a-look-forward-on-the-nato-ukraine-war-on-russia/
+
+That about sums it up. It is the depth of the delusion that gets me. It reminds me of how say the GDR operated. Those at the top knew the system was broken but because they were at the top and had good lives they let the lie continue on. There is still a base level of support in society for system that it still just about carries the day. Or more it is large enough to cause disruption to the whole of society that the rest have to take notice.
+
+Billy….UKRAINE has kept the Mighty Russian Military at Bay for Several Years…! Expecting the Russian Military to Bowl over The West in Some Sort of BLITZKRIEG ain’t going to Happen…!
+
+HOWEVER… it’s Fair to Say we Are NOT As well Prepared as We should be and Don’t Project as Big a Deterrence as we Should..!
+
+Leaving Us Vulnerable Without American Assistance in NATO !
+
+We However have Dithering Politicians like our PM, Who Don’t Help the Cause…!
+
+Western countries have been flooding Ukraine with cash, weapons, tech, intelligence, know how for years to be precise. The fighting would be long over if it really was Ukraine vs Russia.
+
+Both ‘sides’ will come to an accomodation at some point.
+
+As regards here there is no preparedness for anything. Its literally off HMG’s menu and has been for some considerable time. More chance of a civil ‘war’ breaking out than the Russians or the Ukrainians doing anything nefarious on these islands.
+
+HMG has to go. Its too big an organisation and totally out of control.
+
+And still HMG appointees spout HMG rhetoric about “how bad it is” whilst doing sweet fanny adams about fixing any of the current issues.
+
+Notice the phrase “traditional military defences”. More hybrid cyber automata coming down the road, at pace. Mark my words
+
+https://www.telegraph.co.uk/news/2026/06/05/armed-forces-chief-these-are-most-dangerous-times-ive-known/
+
+And its not just HMG riding the rhetoric bandwagon. Its a couple of Norwegians as well
+
+Atlantic Bastion is the “right on” name for the RN’s defence project but”Bastion Defence” is a “so called” Russian project.
+
+Playground stuff. Its pathetic. Instead of propaganda how about investigating why most things RN are so dire, what can be done about them to quickly and effectively sort them and more crucially quickly develop and implement a methodology that means it doesn’t get this bad ever again. Yes I am smoking “hopium” but there it is.
+
+Not saying you’re wrong about uk & Europe. However maga is presiding over the decline of the American empire potentially. It will have no friends in the Middle East and proven usa to be impotent and reinforce the Iran regime. The relationship with Israel is a dead end. America allies have been insulted and will reflect on the alliance. Agree uk & Europe should have done more to defend itself. For one day we denied the use of uk runway to usa bombers, never thought we would see a day like that, agreeing with the decision was a surprise to myself having a pro west outlook.
+
+Simon. I am not the chiefio.
+
+Although I do feel the same as whale island zookeeper does. There is little to disagree with in chiefios article.
+
+Think there is common purpose in the Baltic countries, Uk government needs to wake up. Kier will hopefully be embarrassed at next European summit.
+
+Bugger the “europeans” the EU and its messing is theirs to sort. Bugger politicians whilst we are at it. The latter are all cut from the same cloth no matter what club they belong to or language they speak. Embarrassment comes with the paying job so its not an issue.
+
+Sorting the United Kingdom has to be the priority. That it isn’t is blindingly obvious.
+
+Whichever ‘American’ wrote this drivel would be better off worrying about their own rapidly declining country…… the Trump cultists are more focused on stoking culture wars than with dealing with their own broken societies.
+
+Biblical levels of corruption, moves towards autocracy, limits on free speech, ICE goons lifting people off the street without any checks, and a clearly declining Trump who is more focused on demanding that his morally vacuous sycophants remain on bended knees….
+
+In comparison to that I’d suggest Europe Is in a considerably better place.
+
+Really.
+
+The past two and current US presidents antics are mirrored in governments across the european countries and here in the UK we have suffered under government beyond the pale for decdes. The chiefios assessment of the United Kingdoms state of play is bang on the money. If little froggy is about he might give us a french perspective.
+
+In purely naval terms the Royal Navy is in the shade of the French Navy and the Italian Navy.
+
+Billy
+
+Sorry I don’t understand your point. What are you expecting from me?
+
+Is the French navy in a better state in your estimation than the Royal Navy?
+
+Billy
+
+I am not qualified to “estimate” things like this.
+
+There is only one good test for a Navy: it’s war…
+
+So your question is: which Navy will be able to make war in… let’s say… two months?
+
+And then the next question is: what kind of war?
+
+Access denial? Ocean control? Blokade?
+
+What I think is the RN has been (re)built to replay the Falkland’s war: the QEs are the same kind of ship that those which were sent to the Falklands, but bigger.
+
+F35b are the same kind of planes than the Harrier, but better and sthealth, well fit to defend the fleet against Argie planes arriving at their range limit, and able to give airsupport to a landing force in a contested environment (which are exactly the way the USMC are tasking them, by the way).
+
+Of course, today the RN is a bit short of escorts, that’s a problem.
+
+So your question is rather: could the RN do another war that the Falkland’war.2?
+
+And the question exists for the MN, too: what are the wars the MN could do within two months?
+
+We have the experience of a nice MN in 1940 (which threatened enough the Brits to put them to try to destroy it…), a nice navy which was absolutely useless when the Germans attacked, except to protect the Dunkirk retreat…
+
+Having the “best navy” is not a goal in itself. It is knowing why we need a Navy, you in the UK, us in France?
+
+And when we know this, we are able to have an “estimation”: is our navy fit for its duty?
+
+Thank you.
+
+We Americans have a tendency to be blind to irony. If one were to consider which side of the Atlantic is most deserving of the current Delusional Cup it’s hard to imagine it’s even a competition at present.
+
+I think it’s a symptom of the willful ignorance demanded historically in our education system that post WWII swallowed whole the idea that God himself, or at least our most prominent founding voices as prophets, set us apart as more than just exceptional but as chosen. Our behemoth, but rapidly fading boomer generation largely decided pretending they’re a mix of Grant, Stewart and Murphy (or Gable, Temple Hepburn) is easier than opening up to a changing world. They and their successors who’ve signed on to pretend Golden Age Hollywood is the only “real” history and that bending over and taking the wholesale dismissal of the rule of law in favor of a WASP totalitarian is the only way to save their nation from the apparent approximately 175 million Stalinist terrorists trying to destroy their country by either voting for liberals (anyone who values critical thinking or is open to a changing world) or being godless coloreds (anyone not a WASP or at least willing to support WASP supremacy) intent on supplanting them; is the way to save America and rule the world as God intended.
+
+Obviously I’m providing quite a suite in my head for free at this point but if anyone took the time to slog through my rambling hyperbolic generalisations I hope it is at least apparent that while I may struggle to form a thought I can at least see the irony of an American dismissing our long term allies, friends and neighbors across the Atlantic (soon to be the “Trumpic”) as the ones who are delusional.
+
+Just to add to my rambling this is from a WASP who happens to have without placing any particular importance on it, ancestry solely from the WASPiest few hundred miles diameter little circle at the far northwest of the continent and those little islands off the coast.
+
+Billy
+
+I am afraid that American is living a delusional fantasy.. why let’s just compare enemies
+
+Europeans NATOs key threat is Russia.. a land of 150 million people.. vs E NATOs 500, A bankrupt economy less than 10% the size of Europe. It has around 500 fast jets vs E NATOs 1700. It has about 20 major surface combatants vs E NATOs 130ish, Russia has around 20 combat focused submarines vs 60 in ENATO, E NATO has about 10 time more AFVs than Russia,
+
+The main enemy of the US is china.. a nation with 5 times the population of the US.. the chinas Ecconomy when adjusted is actually larger than the US.. the Chinese navy now has more major surface combanants than the USN..the PLAN builds 10 times more major surface combatants than the USN, it has around 70 attack submarines ( mixed types ) vs the U.S. 53 the U.S. has.. its moving to a point where it’s out building the US in SSNs by about 400%.. the SSN is smaller than the PLAN and is getting smaller all the time.. the PLAN is grown by about 15 vessels a year,
+
+yes Russia is a risk to the three Baltic states.. due to there geography and populations.. but if Russia ever went head to head with the core E NATO nations it would be eaten alive as long as European NATO stuck together.
+
+The US on the other hand it’s fair to say that china is now it place it could overwhelm the USN in the eastern pacific and within a decade it will dominate the USN.. at present trajectories if the U.S. and china went to war in 2035 the PLAN would have a 2-3 advantage in everything other than carriers.. and in carriers it will almost match.
+
+Children in old bodies, this world is run by children in old bodies
+
+The World is Very Much a Ticking Time Bomb on So Many Fronts With No Obvious Leadership from Anyone…!
+
+Very Scary…!!!
+
+The West is very much a ticking time. You have done what many do here. Think the West is the world.
+
+For once, you said something without being bombastic
+
+And you are exactly?
+
+Try to think less and shag more
+
+I think you’ll find the Bits Not on the Map aren’t in any Better Shape…!
+
+Zookeeper
+
+Shame these counties are not still coloured in Red on the map of the world
+
+😉😊😋😍
+
+Peter (Irate Taxpayer)
+
+PS Has anybody got a tounge-in cheek emjoi I can, very-quickly, borrow?
+
+There are some Americans who think the City of London and our Monarchy still rule America………..
+
+I think you mean they wish they did.
+
+Perhaps………
+
+The UK better get some Air Defence assets PDQ. Yes we are desperately short of Frigates & Destroyers so protecting the ones we already have is now become a National Imperative.
+
+I hope the Starmer-Reeves-Healey triumvirate are awake and paying attention.
+
+They have been asleep on watch so far!!!
+
+The three of them were never ‘on watch’ – they have been on extended paid leave since being elected.
+
+Local air defences would presumably have received some warning from the areas that the drones had overflown. An attack on ships in a UK dock would likely be launched from within the UK and the warning would be far less.
+
+Youngster Some years Ago flew through Russian Airspace and landed in Moscow..!
+
+That depends on , if you have a system organised to do so. secondly the drone may well have been launched from inside Russia.
+
+Or Estonia. I think Estonia is the one nearest Baltic republic to the dock yard…….I should look it up……..Nah can’t be bothered……. 😉
+
+Interesting idea of fitting cope cages to warship.
+
+Unlikely to work due to weight both of the cages and antiship weapons
+
+The Stealthy Qualities of Modern Warships Would Be Seriously Compromised With Cages…!
+
+Suggest Modern Light Weight Armour or Active Amour..!
+
+Nope, it is a right faff on lean-manned ships trying to chip ice off cages in the GIUK Gap.
+
+It’s just a matter of time before warships are well equiped with specific anti drone weapons that make attacks like these much less likely to be successful. Lasers and EW or even very small interceptors.
+
+The best “antidrone warship weapon” is to be a submarine.
+
+Worth reading in full.
+
+“The PAC report also raised concerns about the MoD not providing “sufficient transparency over its ever-increasing nuclear expenditure”.
+
+The MoD spent 18% (£10.9 billion) of its defence budget on the UK’s nuclear deterrent, which is expected to rise as high as 25% of the budget in the coming years, it found.
+
+The UK is currently constructing new Dreadnought-class submarines to carry Trident nuclear missiles at an estimated cost of £31bn – though recent tests of the US-made missiles have failed.”
+
+V Bombers 2.0 Similar to B21..?
+
+Also worth reading!
+
+“Spending on nuclear programmes across the whole Defence Equipment Plan to 2033 is currently forecast at £128 billion. That represents a £10 billion increase on the original forecasts in the 2023-2033 equipment plan.”
+
+The Global Combat Air Programme (GCAP / Tempest)“The Concept: A joint 6th-generation stealth aircraft being developed by the UK, Japan, and Italy.
+
+Design Features: A concept model unveiled by the Royal Air Force features a significantly large delta-wing platform. This large airframe allows for internal weapons bays and carries heavy fuel loads for extended intercontinental range.
+
+The Role: Rather than a traditional lumbering bomber, it functions as a long-range “missile truck” that can operate as a mothership to swarms of drones and penetrate heavily defended airspace.
+
+Timeline: Expected to enter operational service by 2035, with a prototype flight targeting the 2026-2027 window at BAE Systems near Preston.”
+
+The question is: will it be nuclear-capable, and if so, could we delay the Dreadnought programme until then and spend the money elsewhere???
+
+We would of course still need to rely on a US munition (B61-12 gravity bomb) or build our own version of it.
+
+It all adds up in the end!
+
+
+You do know the reason for the at sea deterrent still applies which is why vulnerable bombers were dropped in the first place. The V boats are getting on now I know built the first one so need Replacing and any messing with the build rate slows the AUKUS program which I’m sure you agree we need.
+
+As long as it remains affordable, yes.
+
+D5 tests are a joint evolution carried out by both Navies which share the data the latest test was I believe a multi weapon launch carried out on the Pacific range partly to confirm some changes post the failed flights.

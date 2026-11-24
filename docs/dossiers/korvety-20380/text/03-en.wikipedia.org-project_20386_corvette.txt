@@ -1,0 +1,113 @@
+URL:         https://en.wikipedia.org/wiki/Project_20386_corvette
+Кінцевий:    https://en.wikipedia.org/wiki/Project_20386_corvette
+Заголовок:   Russian corvette Derzky - Wikipedia
+Дата публ.:  2016-10-30
+Завантажено: 2026-11-24 08:23 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 153913
+Оригінал:    raw/03-en.wikipedia.org-project_20386_corvette.html
+sha256:      33ba0d0603dfca49a1c9fbdd0199af7e08f493af2fe49a023a6811d9144dbe8e
+Витяг:       trafilatura
+
+==============================================================================
+# Russian corvette *Derzky*
+
+			
+[Project 20386 corvette](/w/index.php?title=Project_20386_corvette&redirect=no))
+
+| Class overview | |
+|---|---|
+| Name | Project 20386 | 
+| Builders | [Severnaya Verf](https://en.wikipedia.org/wiki/Severnaya_Verf) | 
+| Operators | [Russian Navy](https://en.wikipedia.org/wiki/Russian_Navy) | 
+| Preceded by | Gremyashchiyclass | 
+| Built | 2016–present | 
+| Planned | 10 | 
+| Building | 1 | 
+| Canceled | 9 | 
+| General characteristics | |
+| Type | [Guided missile corvette](https://en.wikipedia.org/wiki/Corvette) | 
+| Displacement | 3,400 tons | 
+| Length | 109 m (357.6 ft) | 
+| Beam | 13 m (42.7 ft) | 
+| Propulsion | 2x [Saturn](https://en.wikipedia.org/wiki/UEC_Saturn)[M90FR](https://en.wikipedia.org/wiki/M90FR?action=edit&redlink=1)gas turbine engine (27000hp) 20.58 MW with 2x electroengine each 2200 hp (or secondary can be M70FRU or M70FRU2 E80D7 M85RU/FR for cruise , diesel ([Kolomna Plant](https://en.wikipedia.org/wiki/Kolomna_Locomotive_Works),[Penzadieselmash](https://en.wikipedia.org/wiki/Penzadieselmash)or[RUMO](https://en.wikipedia.org/wiki/RUMO_Plant), else) or other GT from different builder) | 
+| Speed | 30 knots (56 km/h; 35 mph) | 
+| Range | 5,000 nmi (9,300 km; 5,800 mi) | 
+| Armament | **Guns**1 × 100 mm [A-190 Arsenal](https://en.wikipedia.org/wiki/AK-100_(naval_gun)#A190)2 × 30 mm [AK-630](https://en.wikipedia.org/wiki/AK-630)M CIWS2 × 14.5 mm [MTPU machine guns](https://en.wikipedia.org/wiki/MTPU_machine_gun)**Missiles**8 (2 × 4) [VLS cells](https://en.wikipedia.org/wiki/Vertical_launching_system)for[Kalibr](https://en.wikipedia.org/wiki/3M-54_Klub)or[Oniks](https://en.wikipedia.org/wiki/P-800_Oniks)anti-ship/cruise missiles16 (2 × 8) [Redut](https://en.wikipedia.org/wiki/Vityaz_missile_system)VLS cells for surface-to-air missiles**Torpedoes**8 (2 × 4) launchers for [Paket-NK](https://en.wikipedia.org/wiki/Paket-NK)anti-torpedo/anti-submarine torpedoes
+ | 
+| Aviation facilities | Helipad and hangar for [Kamov Ka-27](https://en.wikipedia.org/wiki/Kamov_Ka-27)helicopter | 
+
+* Derzky* is the sole member of the Russia's 
+
+**Project 20386**class
+
+[corvette](https://en.wikipedia.org/wiki/Corvette). All ships of Project 20386 except Derzki have been canceled.
+
+The ship is being constructed by
+
+[[1]](#cite_note-NN23_Cancelled-1)[Severnaya Verf](https://en.wikipedia.org/wiki/Severnaya_Verf)for the
+
+[Russian Navy](https://en.wikipedia.org/wiki/Russian_Navy). The ship is larger than
+
+[and](https://en.wikipedia.org/wiki/Steregushchiy-class_corvette)
+
+*Steregushchiy*[classes, incorporating a more](https://en.wikipedia.org/wiki/Gremyashchiy-class_corvette)
+
+*Gremyashchiy*[stealthy](https://en.wikipedia.org/wiki/Stealth_ship)design. As originally conceived, there were plans to build a series of at least ten such corvettes.
+
+
+[[2]](#cite_note-10_ships_planned-2)## History
+
+[[edit](/w/index.php?title=Russian_corvette_Derzky&action=edit§ion=1)]
+
+The ship was [laid down](https://en.wikipedia.org/wiki/Keel_laying) on 28 October 2016 and is expected to enter service after 2020.[[3]](#cite_note-3) [4] In February 2019, the technical readiness of the vessel reached 12%.
+
+On 9 April 2019, Russian Defence Minister
+
+[[5]](#cite_note-5)[Sergey Shoygu](https://en.wikipedia.org/wiki/Sergey_Shoygu)announced, the ship will be named
+
+*Merkuriy*(
+
+[Mercury](https://en.wikipedia.org/wiki/Russian_brig_Mercury)).
+
+
+[[6]](#cite_note-6)However, the name may have been again changed to
+
+[[7]](#cite_note-7)*Derzky*.
+
+
+[[8]](#cite_note-navykorabel2022b-8)In July 2021, the superstructure of *Derzky* was delivered to [Severnaya Verf](https://en.wikipedia.org/wiki/Severnaya_Verf).[[9]](#cite_note-9)
+
+On 31 May 2023, it was reported that the corvette would be redesigned for further development of innovative solutions.[[10]](#cite_note-10)
+
+On 7 July 2023, however, [TASS](https://en.wikipedia.org/wiki/TASS) quoted a source in the Russian defense industry that reported there would be no further construction of corvettes under the Project 20386 in its current form, with the program effectively being closed. The main reasons for this is due to the high cost and new technologies of the corvettes. Instead, more [ Steregushchiy-class](https://en.wikipedia.org/wiki/Steregushchiy-class_corvette) and 
+
+[corvettes will be built by](https://en.wikipedia.org/wiki/Gremyashchiy-class_corvette)
+
+*Gremyashchiy-class*[Severnaya Verf](https://en.wikipedia.org/wiki/Severnaya_Verf)and the
+
+[Amur Shipbuilding Plant](https://en.wikipedia.org/wiki/Amur_Shipbuilding_Plant).
+
+
+[[11]](#cite_note-11)## Ships
+
+[[edit](/w/index.php?title=Russian_corvette_Derzky&action=edit§ion=2)]
+
+| Name | Builders | Laid down | Launched | Commissioned | Fleet | Status | 
+|---|---|---|---|---|---|---|
+| Derzky [[8]](#cite_note-navykorabel2022b-8) | [Severnaya Verf](https://en.wikipedia.org/wiki/Severnaya_Verf),[Saint Petersburg](https://en.wikipedia.org/wiki/Saint_Petersburg) | 28 October 2016 | March 2021 [[12]](#cite_note-12) | Fitting out | 
+
+## References
+
+[[edit](/w/index.php?title=Russian_corvette_Derzky&action=edit§ion=3)]
+
+- [↑](#cite_ref-NN23_Cancelled_1-0)Ozberk, Tayfun (2023-07-07).- ["Russia Cancels its Own LCS Program: Project 20386 Corvettes"](https://www.navalnews.com/naval-news/2023/07/russia-cancels-its-own-lcs-program-project-20386-corvettes/).- *Naval News*.- [Archived](https://web.archive.org/web/20230707103716/https://www.navalnews.com/naval-news/2023/07/russia-cancels-its-own-lcs-program-project-20386-corvettes/)from the original on 2023-07-07. Retrieved 2026-05-23.
+- [↑](#cite_ref-10_ships_planned_2-0)- ["Construction of second project 20386 corvette to start in 2018"](http://tass.com/defense/953705).- [TASS](https://en.wikipedia.org/wiki/TASS)
+- [↑](#cite_ref-3)- ["Severnaya Verf shipyard lays down Derzky corvette of Project 20386 for RF Navy (photo)"](http://en.portnews.ru/news/228734/).- *En.portnews.ru*. 28 October 2016. Retrieved 2016-12-26.
+- [↑](#cite_ref-4)- ["Keel Laying of Russia's First Project 20386 Corvette "Derzky", the Russian LCS"](https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2016/keel-laying-of-russia-s-first-project-20386-corvette-derzky-the-russian-lcs).- *Navyrecognition.com*(in French). Retrieved 2016-12-26.
+- [↑](#cite_ref-5)- ["Техническая готовность корвета "Дерзкий" достигла 12%"](https://flotprom.ru/2019/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F%D0%92%D0%B5%D1%80%D1%84%D1%8C4/).- *flotprom.ru*. 18 February 2019. Retrieved 21 February 2019.
+- [↑](#cite_ref-6)- ["Two frigates, two amphibious ships to be laid down April 23"](http://tass.com/defense/1052802). TASS. 9 April 2019. Retrieved 13 April 2019.
+- [↑](#cite_ref-7)- ["23 апреля будут заложены еще два фрегата проекта 22350 и два больших десантных корабля проекта 11711"](https://bmpd.livejournal.com/3603133.html).- *bmpd.livejournal.com*. 10 April 2019. Retrieved 23 April 2019.
+- [↑](#cite_ref-9)- ["Надстройку для корвета "Меркурий" доставили на "Северную верфь""](https://flotprom.ru/2021/380278/).- *flotprom.ru*(in Russian). 20 July 2021. Retrieved 31 May 2023.
+- [↑](#cite_ref-10)- ["СМИ узнали о перепроектировании головного корвета проекта 20386"](https://flotprom.ru/2023/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F%D0%92%D0%B5%D1%80%D1%84%D1%8C11/).- *flotprom.ru*(in Russian). 31 May 2023.
+- [↑](#cite_ref-11)- ["Russia to close its advanced stealth corvette project — source"](https://tass.com/defense/1643715). TASS. 7 July 2023. Retrieved 7 July 2023.
+- [↑](#cite_ref-12)- ["Russian shipbuilders float out latest multi-purpose corvette"](https://tass.com/defense/1274179).

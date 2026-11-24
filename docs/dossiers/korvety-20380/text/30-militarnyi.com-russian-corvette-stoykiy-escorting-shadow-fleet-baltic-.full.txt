@@ -1,0 +1,276 @@
+URL:         https://militarnyi.com/en/news/russian-corvette-stoykiy-escorting-shadow-fleet-baltic-sea/
+Кінцевий:    https://militarnyi.com/en/news/russian-corvette-stoykiy-escorting-shadow-fleet-baltic-sea/
+Заголовок:   Russian Corvette Stoykiy Began Escorting Shadow Fleet Convoys from the Baltic Sea
+Дата публ.:  2026-11-09
+Завантажено: 2026-11-24 08:24 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 244903
+Оригінал:    raw/30-militarnyi.com-russian-corvette-stoykiy-escorting-shadow-fleet-baltic-.html
+sha256:      0b9492f46a477a4430c659320f2e1ae6dcef342fc511ac2c265e224c262b874d
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 34
+==============================================================================
+Russian Corvette Stoykiy Began Escorting Shadow Fleet Convoys from the Baltic Sea
+The Project 20380 corvette Stoykiy in the Baltic Sea. November 2026. Photo credits: Russian Forces Spotter
+Pete Hegseth Delays Transfer of Around 60 Patriot Missiles to Ukraine – FT
+Russian Aircraft Mistaken for North Korean Planes, Triggering Evacuation in South Korea
+U.S. Navy’s Key Sigonella Air Base in Italy Shut Down After Unidentified Drone Sightings
+Russia used Polish airspace to attack Ukraine
+Europe in Talks with Pentagon to Transfer U.S. National Guard F-16s to Ukraine
+A satellite radar image showing the Russian cargo ships MAIA-1, LADY R, and LADY D, the suspected corvette Stoykiy (D), and the Danish patrol ship HDMS Rota (E) in the Kattegat Strait. November 8, 2026. Image: Copernicus Sentinel-1C / Russian Forces Spotter
+The Russian cargo ship ANASTASIIA in the Baltic Sea. November 1, 2026. Photo credits: Henrik B. Knudsen / Massimo Frantarelli
+bc1qg0z99m95fte7kj8faa7h2kvnq92wvc53exe8gm
+0x8676644fA7B6d328310283cAC1065Ae01d97CEe7
+0xfD02863D3289416fcF50975c9DFda13623f97758
+US Strikes Iran’s Qeshm Island
+Jamming that even satellites can hear
+Iran, Saudi Arabia, Turkey, and Pakistan Agree to Further Talks
+Baghdad Suspects Israel of Striking Warehouses Storing Air Defense Systems
+Saudi Arabia Expands Ballistic Missile Production
+Finland Leaving NATO, Troops Pulling Out of Baltics: Bild Reveals Russia’s Demands in Abu Dhabi Talks
+To end the war in Ukraine, Russia is demanding that Finland withdraw from NATO and that the Alliance refrain from establishing bases in the Baltic ...
+Propulsion Lost, Casualties Reported: Estonia Details Consequences of Ukrainian Drone Strike on Russian Missile Ship in Gulf of Finland
+The Russian warship struck by Ukrainian drones in the Gulf of Finland on November 11 sustained extensive damage. Fatalities and injuries among its ...
+Russia Deployed Support Vessels to Crimean Bridge After Its Arch Collapsed
+Following the collapse of the Crimean Bridge’s road arch, which fell into the navigable channel, Russian support vessels were spotted in the Kerch ...
+Bulgaria Will No Longer Supply Weapons to Ukraine From Its Military Stockpiles
+Bulgaria will no longer supply weapons to Ukraine from its military stockpiles or fund military aid, but at the same time will not prevent other EU...
+US Withdraws USS George Washington Aircraft Carrier From Arabian Sea After Iran Operation
+The US aircraft carrier USS George Washington, which was involved in enforcing the maritime blockade of Iran, has left the Arabian Sea.
+Three U.S. Aircraft Carriers Now Operating in the Middle East Amid War With Iran
+Three U.S. aircraft carrier strike groups are now operating simultaneously within the U.S. Central Command (CENTCOM) area of responsibility, follow...
+Submit news or press releases:
+Publications may be cited under condition of source indication
+Web resources are required to provide a direct hyperlink available for search engines for the original publication
+Offline media should provide MILITARNYI.COM website address. Materials of "Special Projects" are published as advertising.
+© 2026              Militarnyi All rights reserved.
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russian Corvette Stoykiy Began Escorting Shadow Fleet Convoys from the Baltic Sea
+Tue, 24 November 2026
+Ukr
+Eng
+Donate
+Ukr
+Eng
+News
+Articles
+Blogs
+Videocontent
+Partners
+About Us
+Advertising
+Special projects
+Donate
+Russian Corvette Stoykiy Began Escorting Shadow Fleet Convoys from the Baltic Sea
+#Baltic States
+#Corvette
+#Europe
+#Navy
+#Russian Navy
+#World
+Oleksiy Leonov
+November 9, 2026
+16:55
+The Project 20380 corvette Stoykiy in the Baltic Sea. November 2026. Photo credits: Russian Forces Spotter
+News
+Pete Hegseth Delays Transfer of Around 60 Patriot Missiles to Ukraine – FT
+November 24, 2026
+10:19
+Russian Aircraft Mistaken for North Korean Planes, Triggering Evacuation in South Korea
+November 24, 2026
+10:14
+U.S. Navy’s Key Sigonella Air Base in Italy Shut Down After Unidentified Drone Sightings
+November 24, 2026
+10:08
+Russia used Polish airspace to attack Ukraine
+November 24, 2026
+09:07
+Europe in Talks with Pentagon to Transfer U.S. National Guard F-16s to Ukraine
+November 24, 2026
+08:48
+All news
+The Project 20380 corvette Stoykiy of the Russian Federation’s Baltic Fleet was deployed to escort several consecutive convoys of Russian cargo ships leaving the Baltic Sea.
+OSINT analysts
+Russian Forces Spotter
+and
+Massimo Frantarelli
+reported this.
+On November 1, the corvette with hull number 545 was spotted passing through the Danish straits alongside the cargo ships ANASTASIIA and ASCALON, as well as the Project 160 medium ocean-going tanker Elnya.
+This group departed from the Russian naval base in Baltiysk, Kaliningrad region, where military equipment had previously been observed being loaded onto civilian vessels.
+After the first convoy passed through, the Stoykiy returned to the Baltic Sea. Specifically, on November 3, the ship was spotted traveling eastward through the Fehmarn Belt.
+A satellite radar image showing the Russian cargo ships MAIA-1, LADY R, and LADY D, the suspected corvette Stoykiy (D), and the Danish patrol ship HDMS Rota (E) in the Kattegat Strait. November 8, 2026. Image: Copernicus Sentinel-1C / Russian Forces Spotter
+As early as November 7, the corvette was spotted again while passing through the Great Belt, accompanied by the cargo ship LADY D.
+According to OSINT researchers, the second convoy also included the ships LADY R and MAIA-1, which were traveling from the Baltic Sea toward the Danish straits.
+In Sentinel-1 satellite images from November 8, researchers identified a group of three cargo ships and another vessel that was traveling without its AIS transponder activated. This was likely the corvette Stoykiy.
+At the same time, the Danish patrol ship HDMS Rota (P525) was in the area where the Russian vessels were passing and was monitoring their movements.
+The Russian cargo ship ANASTASIIA in the Baltic Sea. November 1, 2026. Photo credits: Henrik B. Knudsen / Massimo Frantarelli
+As of November 6, the first convoy—consisting of the ANASTASIIA and the ASCALON—was already approaching the western exit of the English Channel, heading toward the Atlantic Ocean.
+The final destinations of both convoys are currently unknown. Analysts speculate that the ships may be transporting cargo to supply Russian military units in Libya or other African countries.
+On October 28, Militarnyi
+reported
+on preparations for a large convoy carrying military equipment at the Baltiysk naval base. In satellite images from October 15 to 23, researchers observed armored vehicles and logistics trucks being loaded onto the ships ASCALON, LADY D, ANASTASIIA, and LADY R.
+These vessels have previously transported Russian military cargo abroad. In particular, in September, a Russian convoy carrying military equipment—which included the ANASTASIIA—
+arrived
+in Libya.
+Share this post:
+SUPPORT MILITARNYI
+PrivatBank ( Bank card )
+5169 3351 0164 7408
+copied
+Bank Account in UAH (IBAN)
+UA043052990000026007015028783
+copied
+Patreon
+PayPal
+Crypto
+BTC
+bc1qg0z99m95fte7kj8faa7h2kvnq92wvc53exe8gm
+copied
+USDT
+0x8676644fA7B6d328310283cAC1065Ae01d97CEe7
+copied
+ETH
+0xfD02863D3289416fcF50975c9DFda13623f97758
+copied
+Blogs
+US Strikes Iran’s Qeshm Island
+Urich
+November 3, 2026
+12:02
+Jamming that even satellites can hear
+Volodymyr Stepanets
+October 31, 2026
+15:45
+Iran, Saudi Arabia, Turkey, and Pakistan Agree to Further Talks
+Urich
+October 26, 2026
+20:41
+Baghdad Suspects Israel of Striking Warehouses Storing Air Defense Systems
+Urich
+October 25, 2026
+22:13
+Saudi Arabia Expands Ballistic Missile Production
+Urich
+October 23, 2026
+19:46
+All blogs
+Popular
+Finland Leaving NATO, Troops Pulling Out of Baltics: Bild Reveals Russia’s Demands in Abu Dhabi Talks
+To end the war in Ukraine, Russia is demanding that Finland withdraw from NATO and that the Alliance refrain from establishing bases in the Baltic ...
+#Baltic States
+#Europe
+#Finland
+#Russia
+#Ukraine
+#War with Russia
+#World
+November 13, 2026
+22:52
+Propulsion Lost, Casualties Reported: Estonia Details Consequences of Ukrainian Drone Strike on Russian Missile Ship in Gulf of Finland
+The Russian warship struck by Ukrainian drones in the Gulf of Finland on November 11 sustained extensive damage. Fatalities and injuries among its ...
+#Baltic States
+#Estonia
+#Navy
+#Russia
+#Russian Navy
+#UAV
+#Ukraine
+#War with Russia
+November 14, 2026
+11:51
+Russia Deployed Support Vessels to Crimean Bridge After Its Arch Collapsed
+Following the collapse of the Crimean Bridge’s road arch, which fell into the navigable channel, Russian support vessels were spotted in the Kerch ...
+#Crimea
+#Russia
+#Ukraine
+#War with Russia
+November 17, 2026
+22:20
+Bulgaria Will No Longer Supply Weapons to Ukraine From Its Military Stockpiles
+Bulgaria will no longer supply weapons to Ukraine from its military stockpiles or fund military aid, but at the same time will not prevent other EU...
+#Bulgaria
+#Military AID
+#Military assistance
+#Ukraine
+#War with Russia
+#World
+November 14, 2026
+18:51
+US Withdraws USS George Washington Aircraft Carrier From Arabian Sea After Iran Operation
+The US aircraft carrier USS George Washington, which was involved in enforcing the maritime blockade of Iran, has left the Arabian Sea.
+
+USNI New...
+#Iran
+#Middle East
+#US Navy
+#USA
+#World
+November 19, 2026
+09:50
+Three U.S. Aircraft Carriers Now Operating in the Middle East Amid War With Iran
+Three U.S. aircraft carrier strike groups are now operating simultaneously within the U.S. Central Command (CENTCOM) area of responsibility, follow...
+#Navy
+#US Navy
+#USA
+#World
+November 16, 2026
+11:42
+Button Text
+NGO "MILITARNYI"
+Donate
+Submit news or press releases:
+[email protected]
+| Advertising inquiries:
+[email protected]
+Publications may be cited under condition of source indication
+Web resources are required to provide a direct hyperlink available for search engines for the original publication
+Offline media should provide MILITARNYI.COM website address. Materials of "Special Projects" are published as advertising.
+Content
+News
+Articles
+Blogs
+Special projects
+Videocontent
+About Militarnyi
+Advertisement
+Contact us
+Popular tags
+#Defense industry
+#Ukraine
+#World
+#War with Russia
+#Europe
+#Russia
+#UAV
+#USA
+Follow us
+X
+Facebook
+LinkedIn
+Youtube
+Instagram
+Telegram
+Threads
+BlueSky
+© 2026              Militarnyi All rights reserved.
+Developed by:
+Privacy Policy
+Terms of Service
+Підтримати нас можна через:
+Приват:
+5169 3351 0164 7408
+PayPal -
+[email protected]
+Стати нашим патроном за лінком ⬇
+Patreon
+Subscribe to our newsletter
+Subscribe
+or on ours
+Telegram
+Thank you!!
+You are subscribed to our newsletter

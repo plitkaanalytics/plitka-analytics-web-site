@@ -1,0 +1,66 @@
+URL:         https://www.nbcnews.com/world/ukraine/ukraine-sinks-russian-warship-merkury-libya-naval-drones-war-rcna610822
+Кінцевий:    https://www.nbcnews.com/world/ukraine/ukraine-sinks-russian-warship-merkury-libya-naval-drones-war-rcna610822
+Заголовок:   Ukraine sinks Russian warship off Libya in latest expansion of the war
+Дата публ.:  2026-11-23
+Завантажено: 2026-11-24 08:35 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 541087
+Оригінал:    raw/58-nbcnews.com-ukraine-sinks-russian-warship-merkury-libya-naval-drones-w.html
+sha256:      90f92dc1f0d454058e2e94d85f370cc5764d90942d8dc46c2bbee8ab659e28ca
+Витяг:       trafilatura
+
+==============================================================================
+[Ukraine](https://www.nbcnews.com/world/russia-ukraine-news) has taken its fight against Russia to the shores of North Africa, claiming to have sunk a warship off the coast of [Libya](https://www.nbcnews.com/world/africa/libyas-military-chief-4-others-are-killed-plane-crash-takeoff-turkey-rcna250722) in its latest expansion of the war. 
+
+President Volodymyr Zelenskyy said Monday that Ukrainian naval drones had been used in the attack in the Mediterranean a day earlier, which came after Moscow said another of its ships was [struck by drones in the Baltic Sea](https://www.nbcnews.com/world/russia/cargo-ship-bound-russias-kaliningrad-hit-drones-finland-tightens-secur-rcna610567).
+
+Zelenskyy shared footage of the attacks in a post on X, showing drones approaching several vessels followed by massive fireballs.
+
+He said his forces deployed seven Ukrainian-made naval drones to sink the Russian corvette, Merkury, and hit a transport ship, the Angara, in an “exemplary Ukrainian operation.”
+
+Later, in a separate post on the social media site, he said Ukraine responded “to Russia’s strikes the way it should be done, the way that is effective,” adding: “It is also important that without these ships in those waters, it will be harder for Russia to fuel conflicts and instability in that region as well.”
+
+Ukraine’s Security Service, SBU, said the attacks took place near the Libyan port of Benghazi, some 1,500 miles from the established front lines of the conflict.
+
+It said the corvette “regularly escorted enemy naval convoys” and in particular guarded the Angara cargo ship that was used to move weapons. “Both vessels were legitimate military targets for Ukraine, as they worked directly for Russia’s military capabilities,” the SBU said in a statement on Telegram.
+
+Ukrainian uncrewed boats were delivered to a designated location and launched into the water from a so-called “mother ship,” the SBU said, reaching their targets despite “enemy’s attempts to destroy the Ukrainian drones from the air.” It said the Ka-27 multi-purpose helicopter was on board the corvette and was also sunk.
+
+“The Defence Forces of Ukraine have once again shown that the Russian navy and its logistics have no safe routes, even far beyond the Black Sea,” the SBU added.
+
+Ukraine noted that the ship was one of Russia’s newest, commissioned only in 2023.
+
+Moscow has noted Zelenskyy’s “statement on this matter,” Kremlin spokesman Dmitry Peskov told reporters Monday when asked about the attacks. He deferred to the Russian Defense Ministry, which was yet to comment.
+
+It’s the latest example of Kyiv launching surprise attacks to hit back against the Kremlin.
+
+But the weekend attack caused fallout in Libya, where local authorities expressed outrage and the United Nations called for an independent probe.
+
+The eastern Libya-based government said Sunday that an explosion took place aboard a Russian vessel docked at the Benghazi naval base. It said the vessel was en route back to Russia and had stopped at the port to refuel and take on supplies.
+
+A comprehensive investigation into the attack will be launched, it said, in coordination with Russian authorities.
+
+“The Government views the targeting of a vessel within a Libyan port as a serious assault on national sovereignty and a blatant violation of port security and the safety of maritime navigation,” the statement added, without calling out Kyiv directly but adding that Libya was not a party to the war in Ukraine.
+
+Libya has been divided since an uprising toppled longtime dictator Moammar Gadhafi in 2011. A U.N.-supported government is based in Tripoli and a rival administration with ties to Russia is located in the east of the oil-rich nation.
+
+The eastern Libya-based government has cooperation agreements and maritime facility arrangements with Russia, but Ukrainian forces also operate in the country’s west under a deal believed to be endorsed by Kyiv’s global allies.
+
+The U.N. Support Mission in Libya called for “an immediate, independent and transparent investigation” into the ship attack.
+
+The western Libya government expressed concerns about “dragging Libyan ports and civilian facilities into external conflicts,” in an apparent reference to Russia’s war in Ukraine. “The government reaffirms its categorical rejection of turning Libya into an arena for international conflicts or a theater for external powers to settle scores,” it said in a statement.
+
+It’s not the first attack linked to the Ukraine war in the Mediterranean this year.
+
+Ukrainian forces operating in western Libya struck a Russian tanker in a suspected sea drone attack near Maltese waters, Libyan officials said in March.
+
+The latest attack off the coast of North Africa come just a day after [a Russian-owned cargo ship was struck by drones in the Baltic Sea.](https://www.nbcnews.com/world/russia/cargo-ship-bound-russias-kaliningrad-hit-drones-finland-tightens-secur-rcna610567) 
+
+The Finnish military said the strike on the Sparta II on Saturday was likely carried out by Ukraine and that the vessel later drifted into Finnish waters, raising fears that the conflict is [increasingly spilling over. ](https://www.nbcnews.com/world/europe/ship-strikes-assassination-plots-war-ukraine-increasingly-spilling-rcna610655)
+
+Kyiv has not claimed responsibility, and the Ukrainian Defense Ministry did not immediately respond to a request for comment from NBC News.
+
+Peskov called the attack on Sparta II “a very dangerous trend of expanding terrorist activity in the Baltic region” Monday.
+
+The escalation in international waters comes just days after the [three-way summit between the leaders of Russia, China and the U.S.](https://www.nbcnews.com/politics/trump-administration/live-blog/trump-xi-putin-nuclear-ukraine-congress-2026-live-updates-rcna610150), during which President Donald Trump called Russian President Vladimir Putin his “friend” and said Putin wanted to end his war in Ukraine.  
+
+Zelenskyy [told NBC News ahead of the Shenzhen summit](https://www.nbcnews.com/world/ukraine/trump-xi-pressure-putin-ending-ukraine-war-want-zelenskyy-rcna609960) that he saw no signs Putin was ready for peace.

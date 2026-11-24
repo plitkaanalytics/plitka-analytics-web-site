@@ -1,0 +1,51 @@
+URL:         https://news.usni.org/2026/01/26/royal-navy-shadows-russian-warship-oil-tanker-through-english-channel
+Кінцевий:    https://web.archive.org/web/20260129112330id_/https://news.usni.org/2026/01/26/royal-navy-shadows-russian-warship-oil-tanker-through-english-channel
+Заголовок:   Royal Navy Shadows Russian Warship, Oil Tanker Through English Channel - USNI News
+Дата публ.:  2026-01-26
+Завантажено: 2026-11-24 08:24 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 345123
+Оригінал:    raw/29-news.usni.org-royal-navy-shadows-russian-warship-oil-tanker-through-en.html
+sha256:      35f6dd904d28b8567f320e2638077868192dc7eeb6cc443a1ce23004883c90b1
+Витяг:       trafilatura
+Примітка:    оригінал недоступний (403), узято з Wayback
+
+==============================================================================
+The Royal Navy shadowed a Russian Navy corvette and an oil tanker through the English Channel in a two-day operation alongside NATO allies, the service said Friday.
+
+The Royal Navy dispatched offshore patrol vessels HMS *Mersey* (P283) and HMS *Severn* (P282), along with a Wildcat helicopter, to intercept corvette RFS *Boikiy* (532) and Russian flagged oil tanker MT *General* *Skobelev*.
+
+*Mersey* first intercepted the Russian ships on entry to the English Channel, taking over shadowing duties from NATO allies that monitored the ships through the Bay of Biscay. Near the Isle of Wight, *Severn* and *Mersey* combined with the Wildcat to monitor the group in close coordination.
+
+*Severn* continued to keep watch on the Russians as they sailed to the North Sea before handing over responsibility of the group to an unnamed NATO ally as the Russian ships continued their journey north.
+
+“With this operation, our sailors have once again sent a message to Putin – we know exactly what his navy is doing. Every time a Russian ship comes near the U.K., the Navy is ready to track, deter and defend,” Minister for the Armed Forces Al Carns said in the news release.
+
+The Royal Navy did not specify when it shadowed the Russian ships, but the Royal Netherlands Navy in a social media post on Wednesday stated its leased patrol vessel DSS *Galatea* was escorting *Boikiy* and *General Skobelev* through Dutch waters on the North Sea. The ships were to be monitored until they left the Dutch Exclusive Economic Zone.
+
+“We know that these Russian ships can be used to spy and to map vital infrastructure at sea. That is why we remain vigilant and stand ready to respond,” Netherlands Defense Minister Ruben Brekelmans said in a post on social media site X.
+
+The Russian vessels were returning from a Mediterranean deployment. The Russian Navy Baltic fleet, to which *Boikiy* is assigned to, issued a release Monday stating that *Boykiy* returned to the main naval base in Baltiysk after completing a naval voyage.
+
+“The ship’s crew was tasked with demonstrating the country’s flag and establishing a naval presence in the world’s oceans. The corvette’s crew spent nine months on the long-distance voyage, covering a total of over 43,000 nautical miles,” reads the Russian Navy release.
+
+The corvette was deployed for nine months and made port calls in Guinea, Algeria and Egypt, according to the Russian Navy.
+
+We will not tolerate any violation.
+
+This morning, the French Navy boarded an oil tanker coming from Russia, subject to international sanctions and suspected of flying a false flag.
+
+The operation was conducted on the high seas in the Mediterranean,…
+
+[pic.twitter.com/zhXVdzPx1r](https://t.co/zhXVdzPx1r)— Emmanuel Macron (@EmmanuelMacron)
+
+[January 22, 2026](https://twitter.com/EmmanuelMacron/status/2014341199507706242?ref_src=twsrc%5Etfw)
+
+The Royal Navy, in the same news release, noted a separate operation in the Mediterranean in which the Royal Navy aided French forces in tracking and boarding a suspected Russian “shadow fleet” oil tanker.
+
+Patrol boat HMS *Dagger* (P296), of the Royal Navy’s Gibraltar Squadron, monitored the movements of MT *Grinch*, one of 544 vessels which are subject to U.K. and European sanctions for their role in facilitating trade in sanctioned oil through the Gibraltar Strait.
+
+“Alongside our allies, we are stepping up our response to shadow vessels – to choke off the funds that fuel Putin’s illegal invasion of Ukraine,” U.K. Defense Secretary John Healey said in the Royal Navy release.
+
+The French Navy conducted a helicopter borne boarding operation on the Comoros Islands’ flagged tanker, a suspected false flag, French President Emmanuel Macron said in announcing the seizure. The boarding was carried out in compliance with the United Nations Convention on the Law of the Sea, he added.
+
+*Grinch* is now docked in Marseille while French prosecutors investigate the validity of the tanker’s flag.

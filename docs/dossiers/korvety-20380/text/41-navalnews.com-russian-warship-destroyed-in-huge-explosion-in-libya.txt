@@ -1,0 +1,32 @@
+URL:         https://www.navalnews.com/naval-news/2026/11/russian-warship-destroyed-in-huge-explosion-in-libya/
+Кінцевий:    https://www.navalnews.com/naval-news/2026/11/russian-warship-destroyed-in-huge-explosion-in-libya/
+Заголовок:   Russian Warship Explosion in Libya Destroys Corvette Merkury - Naval News
+Дата публ.:  2026-11-22
+Завантажено: 2026-11-24 08:25 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 386259
+Оригінал:    raw/41-navalnews.com-russian-warship-destroyed-in-huge-explosion-in-libya.html
+sha256:      3cb56542ce4f376f613551df291f35479f50e78025fe2ab5f3661843bf89f7df
+Витяг:       trafilatura
+
+==============================================================================
+**Breaking: A Russian warship explosion in Benghazi, Libya engulfed the Steregushchiy-class corvette  Merkury in flames, almost certainly destroying it.**
+
+A large explosion reported in the Libyan port of Benghazi indicates that a Russian missile corvette has almost certainly been destroyed. Flames engulfed the vessel although it is currently unclear whether it has sunk at its berth, ort merely been burnt out.
+
+The Russian warship, provisionally identified as the ** Project 20380 Steregushchiy-class corvette ** had been at the port for several days when the explosion occurred. The ship, nominally part of the Black Sea Fleet but currently operating out of the Northern Fleet bases in the Arctic due to the war in the Black Sea was escorting a convoy of ships. Those Russian government linked ships, similar to the Sparta II hit in the Baltic yesterday, are used for carrying arms exports.
+
+*Merkury*
+
+Several sources seen by *Naval News* confirm the incident. Merkury can been seen on fire in multiple satellite images and other collaborating sources shared with us.
+
+Merkury is the sistership of Boikiy which was, [ on 3rd June 2026](https://euromaidanpress.com/2026/06/03/russian-corvette-stationed-near-st-petersburg-for-repairs-now-needs-more-of-them-after-ukrainian-strike/) seriously damaged by Ukrainian aerial drones (UAVs) in Veleshinsky drydock of the Kronstadt, St. Petersburg. The attack resulted in a powerful explosion and a huge fire which heavily damaged the ship’s superstructure.
+
+The ship is almost certainly destroyed. Exactly how the explosion came about has not been reported, but Ukraine has been reported to be behind a number of successful attacks on Russian ships in the Mediterranean. On 23rd December 2024 the Russian government linked ship Ursa Major was sunk, likely by limpet mines. On 3rd March 2026 the LNG (liquified natural gas) tanker Arctic Metagaz was destroyed off the Libyan coast, [ likely by uncrewed surface vessels](https://www.bbc.com/news/articles/cr5ll27z52do).
+
+**Update November 23, 2026**
+
+It is now confirmed that Ukrainian surface drones successfully sank the Russian Navy’s Steregushchiy Class corvette Merkury at its berth in the Libyan port of Benghazi
+
+Ukrainian President Zelensky release an onboard video of the USV attacks
+
+[Check out our interview on the Seawulf / Sargan-3000 conducted at Euronaval 2026:](https://youtu.be/fft3JE4nXC4)
