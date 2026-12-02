@@ -1,0 +1,83 @@
+URL:         https://roe.ru/eng/catalog/naval-systems/shipborne-electronic-systems/zaslon-eng
+Кінцевий:    https://web.archive.org/web/20240815184547id_/https://roe.ru/eng/catalog/naval-systems/shipborne-electronic-systems/zaslon-eng/
+Заголовок:   Multipurpose radar Zaslon | Catalog Rosoboronexport
+Дата публ.:  2024-01-01
+Завантажено: 2026-11-25 08:33 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 59823
+Оригінал:    raw/95-roe.ru-zaslon-eng.html
+sha256:      2b896a3aedda8d9f6317b74c2052a255e22874c47dcfe37945cece4a22441b29
+Витяг:       trafilatura
+Примітка:    оригінал недоступний (0), узято з Wayback
+
+==============================================================================
+Naval systems
+
+					Download
+
+in pdf format
+
+								in pdf format
+
+					Share
+					
+                                                                        
+					
+				
+
+			Similar products
+
+				
+			Zaslon
+
+			Multipurpose radar 
+
+			## Innovations at the first frontier
+
+*New generation shipborne radar*
+
+ ►modular multipurpose system;
+
+►fast adaptation to different situations and priority tasks of a ship;
+
+►operation at several frequency bands simultaneously;
+
+►simultaneous control over ECM, air defence and striking systems;
+
+►full automation of combat activities and substantial jamming immunity.
+
+ 
+
+Zaslon radar system is designed for sea-surface and signal environment awareness in active and passive modes; generating active jamming and controlling over passive jamming systems; issuing target designation data to guided and anti-aircraft missile systems and providing fire control of SAMs and artillery.
+
+ 
+
+Zaslon includes main control system, X-band 3D radar with fixed phased antenna array, S-band 3D radar with steerable phased antenna array, radio surveillance station (operating at L, S, C, X, K bands), artillery fire control system and ECM system (operating at X and K bands).
+
+ 
+
+Modular design and way of operation allow for the possibility to modify the composition and functions of the system according to the requirements of the ship.
+
+ 
+
+Brand-new Zaslon multipurpose radar comprises small size, functionality and ability to carry out tasks of several radiotechnical systems simultaneously.
+
+ 
+
+
+ ►fast adaptation to different situations and priority tasks of a ship;
+
+►operation at several frequency bands simultaneously;
+
+►simultaneous control over ECM, air defence and striking systems;
+
+►full automation of combat activities and substantial jamming immunity.
+
+Zaslon radar system is designed for sea-surface and signal environment awareness in active and passive modes; generating active jamming and controlling over passive jamming systems; issuing target designation data to guided and anti-aircraft missile systems and providing fire control of SAMs and artillery.
+
+Zaslon includes main control system, X-band 3D radar with fixed phased antenna array, S-band 3D radar with steerable phased antenna array, radio surveillance station (operating at L, S, C, X, K bands), artillery fire control system and ECM system (operating at X and K bands).
+
+Modular design and way of operation allow for the possibility to modify the composition and functions of the system according to the requirements of the ship.
+
+Brand-new Zaslon multipurpose radar comprises small size, functionality and ability to carry out tasks of several radiotechnical systems simultaneously.
+
+Main characteristics

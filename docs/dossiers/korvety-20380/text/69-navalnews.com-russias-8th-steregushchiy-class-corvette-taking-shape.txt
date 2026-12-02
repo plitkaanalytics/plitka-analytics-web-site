@@ -1,0 +1,25 @@
+URL:         https://www.navalnews.com/naval-news/2020/05/russias-8th-steregushchiy-class-corvette-taking-shape/
+Кінцевий:    https://www.navalnews.com/naval-news/2020/05/russias-8th-steregushchiy-class-corvette-taking-shape/
+Заголовок:   Russia's 8th Steregushchiy-class Corvette Taking Shape - Naval News
+Дата публ.:  2020-05-12
+Завантажено: 2026-11-25 08:21 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 380998
+Оригінал:    raw/69-navalnews.com-russias-8th-steregushchiy-class-corvette-taking-shape.html
+sha256:      45349d076dd47ee2289c3c33eb4a945b9db59a5dd31d5cd3114eb3f85aaf8ab4
+Витяг:       trafilatura
+
+==============================================================================
+*By TASS Russian news agency*
+
+The corvette is currently being constructed by the Severnaya Verf Shipyard in St. Petersburg, the press office added.
+
+The Sredne-Nevsky Shipyard is a subsidiary of Russia’s United Shipbuilding Corporation (USC).
+
+In mid-May, the superstructure will be towed to the customer to be installed on the corvette, the press office said.
+
+“Advanced composite materials were used to make the superstructure. They and the design solutions used during the construction of the superstructure ensure optimal radar stealth, considerably reduce the weight of the hull and increase usable space,”
+
+
+Sredne-Nevsky Shipyard
+
+The Sredne-Nevsky Shipyard started to build superstructures with the use of composite materials for Russian Navy ships in 2003. As of today, the shipyard has delivered 11 superstructures made of polymer composite materials to the Severnaya Verf Shipyard and the Amur Shipyard in Russia’s Far East to be mounted on Project 20380 and Project 20385 corvettes.

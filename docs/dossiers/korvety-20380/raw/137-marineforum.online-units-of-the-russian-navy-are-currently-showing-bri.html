@@ -1,0 +1,1331 @@
+<!doctype html>
+<html lang="en-GB" prefix="og: https://ogp.me/ns#">
+<head>
+	<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<link rel="stylesheet" href="/wp-content/themes/hello-theme-child-master/assets/css/flickity.css" media="screen">
+	<script data-wpfc-render="false" src="/wp-content/themes/hello-theme-child-master/assets/min/js/flickity.pkgd.min.js" type="text/javascript" defer></script>
+	<script src="/wp-content/themes/hello-theme-child-master/assets/min/js/page.js" type="text/javascript" defer></script>
+	
+ <meta name="google-site-verification" content="k0J64KZ1wRT7WTyDQAEn1cxum8k-BPOV0rzddV1YPdA" />	
+
+<!-- Google Tag Manager -->
+	<script>
+		(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://tms.marineforum.online/tms.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-KSPB9FD');
+	</script>
+<!-- End Google Tag Manager -->
+	
+<!-- Google Tag Manager -->
+<script defer>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KSPB9FD');</script>
+<!-- End Google Tag Manager -->
+
+	
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+	 
+	 <script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-3131994779915744",
+    enable_page_level_ads: true,
+    overlays: {bottom: true}
+  });
+</script>
+
+
+
+
+<!-- AddToAny Social Sharing - ANFANG -->
+<script defer>
+var a2a_config = a2a_config || {};
+a2a_config.exclude_services = ["facebook", "twitter", "pinterest", "linkedin", "whatsapp", "email" ];
+	a2a_config.prioritize = ["telegram", "xing", "reddit", "threema"];
+a2a_config.num_services = 10;
+a2a_config.show_title = 1;
+a2a_config.icon_color = "#A2A9AD";
+a2a_config.onclick = 1;
+a2a_config.color_bg = "FFFFFF";
+a2a_config.color_main = "D7E5ED";
+a2a_config.color_border = "AECADB";
+a2a_config.color_link_text = "323e48";
+a2a_config.color_link_text_hover = "305f93";
+</script>
+
+<script type="text/javascript">
+		document.documentElement.className = 'js';
+	</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function(event) {    
+	// Digimember Paywall Passwort vergessen Link austauschen
+	if(document.querySelectorAll(".ncore_forgotton_password_link")){
+		let destination = document.querySelectorAll('.ncore_new_password_link')[0];
+		let child = document.querySelectorAll('.ncore_forgotton_password_link')[0];
+		if(destination){
+			destination.innerHTML = "<a href='/wp-login.php/?action=lostpassword'>Passwort vergessen?</a>";  
+		}
+	}
+	//Reload Page after button submit
+	if(document.getElementById('login_2_form')){
+		
+		document.getElementById('login_2_form').addEventListener('submit', (event) => {
+			console.log("testing");
+			setTimeout(function(){
+				location.reload();  
+			},2000);
+		})
+	}
+		
+	if(document.getElementsByClassName('lp_bought_notification')[0]){
+		document.getElementsByClassName("lp_bought_notification")[0].innerHTML="Login für Abonnenten";
+	}
+//Sprungmarken	
+	var hash = location.hash.substring(1);  
+	  if (hash.length > 0) {
+		document.getElementById(hash).scrollIntoView(); 
+	  }
+
+
+
+/************* NEWS BORDER ANFANG ****************/
+
+
+
+/* News Module Main Content Border Bottom*/	
+//Kategorie der News-Blöcke auslesen:
+var innerNodeList = document.querySelectorAll('.kategorie-name a');
+console.log(innerNodeList);
+//Bilder laden an denen ein Border-Bottom hinzugfügt werden soll
+var innerNodeListImg = document.querySelectorAll('.module_1_bild, .module_2_bild_sidebar');
+//For Schleife durch alle bilder um Border hinzuzufügen:
+if (innerNodeList.length > 0) {
+    for (let i = 0; i < innerNodeList.length; i++) {
+        var path = innerNodeList[i].pathname;
+        var pathParts = path.split("/");
+        var category = pathParts.length > 2 ? pathParts[2] : "";
+        var categoryChild = pathParts.length > 3 ? pathParts[3] : "";
+
+        // Border zum Bild hinzufügen an der Position i
+        
+		var moduleImage = innerNodeListImg[i];
+        if (moduleImage) {
+            moduleImage.classList.add(category + "-border");
+        }else{
+			console.log("keine Bilder gefunden");
+		}
+
+        // Falls categoryChild gesetzt ist und in den gewünschten Kategorien liegt
+        if (categoryChild && ["podcast", "webinar", "whitepaper"].includes(categoryChild)) {
+            var parentContainer = innerNodeList[i];
+            for (let j = 0; j < 4; j++) {
+                if (parentContainer.parentElement) {
+                    parentContainer = parentContainer.parentElement;
+                }
+            }
+            if (parentContainer.firstElementChild) {
+                parentContainer.firstElementChild.classList.add("nit-icon-" + categoryChild);
+            }
+        }
+    }
+}
+
+	  
+//Category Border News & NIT Icons - ANFANG	
+	document.body.style.display = "block"; 
+    /* JBlog Modul Hero 1 & 2 Border Bottom*/
+	if(document.querySelectorAll('.jblog_hero_2 .jeg_post_category, .jblog_hero_1 .jeg_post_category'))
+	{
+		var innerNodeList = document.querySelectorAll('.jblog_hero_2 .jeg_post_category, .jblog_hero_1 .jeg_post_category');
+		var length = innerNodeList.length;		
+		for(let i = 0; i<length; i++){
+			var path = innerNodeList[i].childNodes[0].pathname;
+			var category = path.split("/")[2];
+			var categoryChild = path.split("/")[3]; /*Beitragskategorie*/
+			
+			innerNodeList[i].parentElement.classList.add(category+"-border");
+			if((typeof categoryChild !== 'undefined') && (categoryChild == "podcast" || categoryChild == "webinar" || categoryChild == "whitepaper")){
+			innerNodeList[i].parentElement.classList.add("nit-icon-"+categoryChild);/*NIT ICON Class setzen*/
+			}
+		}
+	}
+	
+	/* JBlog Module Slider 2 Border Bottom*/
+	 if(document.querySelectorAll('.jblog_slider_2 .owl-stage .owl-item .jeg_post_category > a'))
+	{
+		var innerNodeList = document.querySelectorAll('.jblog_slider_2 .owl-stage .owl-item .jeg_post_category > a');
+		var length = innerNodeList.length;
+		for(let i = 0; i<length; i++){
+			var path = innerNodeList[i].pathname;
+			var category = path.split("/")[2];
+			var categoryChild = path.split("/")[3]; /*Beitragskategorie*/			
+			innerNodeList[i].parentElement.parentElement.parentElement.classList.add(category+"-border");
+			
+		}
+	}
+	/* JBlog Module 7 Border Bottom*/
+	 if(document.querySelectorAll('.jblog_postblock_7 .jeg_post_category > a'))
+	{
+		var innerNodeList = document.querySelectorAll('.jblog_postblock_7 .jeg_post_category > a');
+		var length = innerNodeList.length;
+		for(let i = 0; i<length; i++){
+			var path = innerNodeList[i].pathname;
+			var category = path.split("/")[2];			
+			innerNodeList[i].parentElement.parentElement.parentElement.firstElementChild.classList.add(category+"-border");			
+		}
+	}
+	
+	
+/************* NEWS BORDER ENDE  ****************/
+	
+	
+	
+	
+// Flickity Main Navigation - ANFANG
+    var mainMenu = document.getElementById('menu-1-dce4d29');
+    mainMenu.classList.add('main-gallery');
+    var mainMenuLis = document.getElementById('menu-1-dce4d29').getElementsByTagName('li');
+    
+    for (let i=0; i < mainMenuLis.length; i++) {
+        mainMenuLis[i].classList.add('gallery-cell');
+    }
+	
+	var currentUrlPath = window.location.pathname;
+	var menuInitialIndex = 0;
+	switch(currentUrlPath){
+		case "/themen/sicherheitspolitik/":
+			menuInitialIndex = 0;
+			break;
+		case "/themen/streitkraefte/":
+			menuInitialIndex = 1;
+			break;
+		case "/themen/technologie/":
+			menuInitialIndex = 2;
+			break;
+		case "/themen/marinen-aus-aller-welt/":
+			menuInitialIndex = 3;
+			break;
+		case "/themen/schifffahrt/":
+			menuInitialIndex = 4;
+			break;
+		case "/themen/schiffbau/":
+			menuInitialIndex = 5;
+			break;
+		case "/themen/buecher/":
+			menuInitialIndex = 6;
+			break;
+		case "/themen/multimedia/":
+			menuInitialIndex = 7;
+			break;
+		default:	
+	}
+   
+   var flkty = new Flickity( '.main-gallery', {
+        // options
+        cellAlign: 'left',
+        contain: true,
+        freeScroll: true,
+        pageDots: false,
+     	wrapAround: true,
+        cellAlign: 'center',
+        accessibility: true,
+        initialIndex: menuInitialIndex,
+	    
+        arrowShape: { 
+          x0: 10,
+          x1: 60, y1: 50,
+          x2: 60, y2: 40,
+          x3: 20
+        }
+    });
+
+// ?	
+	document.documentElement.className = 'js';
+});  
+</script>
+	
+		<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+<!-- Search Engine Optimization by Rank Math PRO - https://rankmath.com/ -->
+<title>Units of the Russian Navy are currently showing brisk activity - marineforum</title>
+
+<link crossorigin data-rocket-preconnect href="https://static.addtoany.com" rel="preconnect">
+<link crossorigin data-rocket-preconnect href="https://www.googletagmanager.com" rel="preconnect">
+<link crossorigin data-rocket-preconnect href="https://www.gstatic.com" rel="preconnect">
+<link crossorigin data-rocket-preconnect href="https://tms.marineforum.online" rel="preconnect">
+<link crossorigin data-rocket-preconnect href="https://pagead2.googlesyndication.com" rel="preconnect">
+<link crossorigin data-rocket-preconnect href="https://fonts.bunny.net" rel="preconnect">
+<link crossorigin data-rocket-preconnect href="https://fundingchoicesmessages.google.com" rel="preconnect">
+<link crossorigin data-rocket-preconnect href="https://defencecareer.de" rel="preconnect">
+<link crossorigin data-rocket-preconnect href="https://www.google.com" rel="preconnect"><link rel="preload" data-rocket-preload as="image" href="https://marineforum.online/wp-content/uploads/elementor/thumbs/MFO-Header-Beitrag_kritis_header-%E2%80%93-5-2-rch4t4meywr4t5n26177a5emfmetz40hida2s6t2rm.jpg" fetchpriority="high">
+<meta name="description" content="The Russian corvette RFS Merkuriy, originally intended for the Black Sea, unexpectedly operates in the Barents Sea."/>
+<meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
+<link rel="canonical" href="https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/" />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Units of the Russian Navy are currently showing brisk activity - marineforum" />
+<meta property="og:description" content="The Russian corvette RFS Merkuriy, originally intended for the Black Sea, unexpectedly operates in the Barents Sea." />
+<meta property="og:url" content="https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/" />
+<meta property="og:site_name" content="marine forum" />
+<meta property="article:publisher" content="https://www.facebook.com/marineforum.online/" />
+<meta property="article:tag" content="Baltic Fleet" />
+<meta property="article:tag" content="Federal Police Sea" />
+<meta property="article:tag" content="danish navy" />
+<meta property="article:tag" content="FGS Bad Bramstedt" />
+<meta property="article:tag" content="Naval Press Service" />
+<meta property="article:tag" content="Baltic Sea" />
+<meta property="article:tag" content="RFS Merkurij" />
+<meta property="article:tag" content="RFS Stoikij" />
+<meta property="article:tag" content="black sea fleet" />
+<meta property="article:tag" content="Severnaya shipyard in St.Petersburg" />
+<meta property="article:tag" content="Severomorsk" />
+<meta property="article:tag" content="Steregushichiy class" />
+<meta property="article:section" content="Security policy" />
+<meta property="og:updated_time" content="2025-09-29T20:53:24+02:00" />
+<meta property="og:image" content="https://marineforum.online/wp-content/uploads/2025/05/MFO-Header-Beitrag_kritis_header---5-2.jpg" />
+<meta property="og:image:secure_url" content="https://marineforum.online/wp-content/uploads/2025/05/MFO-Header-Beitrag_kritis_header---5-2.jpg" />
+<meta property="og:image:width" content="840" />
+<meta property="og:image:height" content="428" />
+<meta property="og:image:alt" content="Corvette RFS Merkuriy (734) Photo: Michael Nitz" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="article:published_time" content="2025-05-23T15:33:00+02:00" />
+<meta property="article:modified_time" content="2025-09-29T20:53:24+02:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Units of the Russian Navy are currently showing brisk activity - marineforum" />
+<meta name="twitter:description" content="The Russian corvette RFS Merkuriy, originally intended for the Black Sea, unexpectedly operates in the Barents Sea." />
+<meta name="twitter:site" content="@MarineforumOn" />
+<meta name="twitter:creator" content="@MarineforumOn" />
+<meta name="twitter:image" content="https://marineforum.online/wp-content/uploads/2025/05/MFO-Header-Beitrag_kritis_header---5-2.jpg" />
+<meta name="twitter:label1" content="Written by" />
+<meta name="twitter:data1" content="MarineForum" />
+<meta name="twitter:label2" content="Time to read" />
+<meta name="twitter:data2" content="2 minutes" />
+<script type="application/ld+json" class="rank-math-schema-pro">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://marineforum.online/en/#organization","name":"marineforum","url":"https://marineforum.online","sameAs":["https://www.facebook.com/marineforum.online/","https://twitter.com/MarineforumOn","https://www.instagram.com/marineforum.online/","https://www.linkedin.com/company/marineforumonline","https://www.youtube.com/channel/UCzs3ZuXtC4yQ34O04QdQyRQ"]},{"@type":"WebSite","@id":"https://marineforum.online/en/#website","url":"https://marineforum.online/en","name":"marineforum","publisher":{"@id":"https://marineforum.online/en/#organization"},"inLanguage":"en-GB"},{"@type":"ImageObject","@id":"/wp-content/uploads/2025/05/MFO-Header-Beitrag_kritis_header-\u2013-5-2.jpg","url":"/wp-content/uploads/2025/05/MFO-Header-Beitrag_kritis_header-\u2013-5-2.jpg","width":"840","height":"428","caption":"Korvette RFS Merkuriy (734) Foto: Michael Nitz","inLanguage":"en-GB"},{"@type":"BreadcrumbList","@id":"https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/#breadcrumb","itemListElement":[{"@type":"ListItem","position":"1","item":{"@id":"https://marineforum.online","name":"Startseite"}},{"@type":"ListItem","position":"2","item":{"@id":"https://marineforum.online/en/category/news/security-policy-news/","name":"Sicherheitspolitik"}},{"@type":"ListItem","position":"3","item":{"@id":"https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/","name":"Einheiten der russischen Marine zeigen zur Zeit rege Aktivit\u00e4t"}}]},{"@type":"WebPage","@id":"https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/#webpage","url":"https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/","name":"Einheiten der russischen Marine zeigen zur Zeit rege Aktivit\u00e4t - marineforum","datePublished":"2025-05-23T15:33:00+02:00","dateModified":"2025-09-29T20:53:24+02:00","isPartOf":{"@id":"https://marineforum.online/en/#website"},"primaryImageOfPage":{"@id":"/wp-content/uploads/2025/05/MFO-Header-Beitrag_kritis_header-\u2013-5-2.jpg"},"inLanguage":"en-GB","breadcrumb":{"@id":"https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/#breadcrumb"}},{"@type":"Person","@id":"https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/#author","name":"MarineForum","image":{"@type":"ImageObject","@id":"https://secure.gravatar.com/avatar/55039fa1c88334c925b90e5b19e40938aef5862c6f8431c742989722c93e2722?s=96&amp;r=g","url":"https://secure.gravatar.com/avatar/55039fa1c88334c925b90e5b19e40938aef5862c6f8431c742989722c93e2722?s=96&amp;r=g","caption":"MarineForum","inLanguage":"en-GB"},"sameAs":["https://marineforum.online"],"worksFor":{"@id":"https://marineforum.online/en/#organization"}},{"@type":"NewsArticle","headline":"Einheiten der russischen Marine zeigen zur Zeit rege Aktivit\u00e4t - marineforum","keywords":"Russische Korvette Merkuriy in der Barentssee","datePublished":"2025-05-23T15:33:00+02:00","dateModified":"2025-09-29T20:53:24+02:00","articleSection":"Headlines, Marinen aus aller Welt, News, Sicherheitspolitik","author":{"@id":"https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/#author","name":"MarineForum"},"publisher":{"@id":"https://marineforum.online/en/#organization"},"description":"Die russische Korvette RFS Merkuriy, eigentlich f\u00fcr das Schwarze Meer vorgesehen, operiert \u00fcberraschend in der Barentssee.","copyrightYear":"2025","copyrightHolder":{"@id":"https://marineforum.online/en/#organization"},"name":"Einheiten der russischen Marine zeigen zur Zeit rege Aktivit\u00e4t - marineforum","@id":"https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/#richSnippet","isPartOf":{"@id":"https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/#webpage"},"image":{"@id":"/wp-content/uploads/2025/05/MFO-Header-Beitrag_kritis_header-\u2013-5-2.jpg"},"inLanguage":"en-GB","mainEntityOfPage":{"@id":"https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/#webpage"}}]}</script>
+<!-- /Rank Math WordPress SEO plugin -->
+
+<link rel='dns-prefetch' href='//fonts.bunny.net' />
+
+<link rel="alternate" type="application/rss+xml" title="marineforum &raquo; Feed" href="https://marineforum.online/en/feed/" />
+<link rel="alternate" type="application/rss+xml" title="marineforum &raquo; Comments Feed" href="https://marineforum.online/en/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="marineforum &raquo; Einheiten der russischen Marine zeigen zur Zeit rege Aktivität Comments Feed" href="https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/feed/" />
+<style id='wp-emoji-styles-inline-css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel='stylesheet' id='ow-editorial-block-editor-css-css' href='/wp-content/plugins/ow-editorial-comments/assets/css/block-editor.css?ver=1734511587' media='all' />
+<link rel='stylesheet' id='digimember_css_0-css' href='/wp-content/plugins/digimember/webinc/css/../packages/dm-frontend-styles.c6a0678b6b81e5f06afe.css?ver=3.9.2' media='all' />
+<link rel='stylesheet' id='trp-floater-language-switcher-style-css' href='/wp-content/plugins/translatepress-multilingual/assets/css/trp-floater-language-switcher.css?ver=2.10.6' media='all' />
+<link rel='stylesheet' id='trp-language-switcher-style-css' href='/wp-content/plugins/translatepress-multilingual/assets/css/trp-language-switcher.css?ver=2.10.6' media='all' />
+<link rel='stylesheet' id='bsearch-style-css' href='/wp-content/plugins/better-search/includes/css/bsearch-styles.min.css?ver=4.2.0' media='all' />
+<link rel='stylesheet' id='hello-elementor-css' href='/wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.4.4' media='all' />
+<link rel='stylesheet' id='hello-elementor-theme-style-css' href='/wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.4.4' media='all' />
+<link rel='stylesheet' id='hello-elementor-header-footer-css' href='/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.4.4' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=3.32.4' media='all' />
+<link rel='stylesheet' id='elementor-post-42788-css' href='/wp-content/uploads/elementor/css/post-42788.css?ver=1766396029' media='all' />
+<link rel='stylesheet' id='widget-nav-menu-css' href='/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=3.32.2' media='all' />
+<link rel='stylesheet' id='widget-image-css' href='/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=3.32.4' media='all' />
+<link rel='stylesheet' id='e-animation-grow-css' href='/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-grow.min.css?ver=3.32.4' media='all' />
+<link rel='stylesheet' id='widget-social-icons-css' href='/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.32.4' media='all' />
+<link rel='stylesheet' id='e-apple-webkit-css' href='/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css?ver=3.32.4' media='all' />
+<link rel='stylesheet' id='widget-heading-css' href='/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=3.32.4' media='all' />
+<link rel='stylesheet' id='widget-post-info-css' href='/wp-content/plugins/elementor-pro/assets/css/widget-post-info.min.css?ver=3.32.2' media='all' />
+<link rel='stylesheet' id='widget-icon-list-css' href='/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=3.32.4' media='all' />
+<link rel='stylesheet' id='widget-loop-common-css' href='/wp-content/plugins/elementor-pro/assets/css/widget-loop-common.min.css?ver=3.32.2' media='all' />
+<link rel='stylesheet' id='widget-loop-grid-css' href='/wp-content/plugins/elementor-pro/assets/css/widget-loop-grid.min.css?ver=3.32.2' media='all' />
+<link rel='stylesheet' id='widget-divider-css' href='/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=3.32.4' media='all' />
+<link rel='stylesheet' id='elementor-post-43265-css' href='/wp-content/uploads/elementor/css/post-43265.css?ver=1766396029' media='all' />
+<link rel='stylesheet' id='elementor-post-42885-css' href='/wp-content/uploads/elementor/css/post-42885.css?ver=1766396029' media='all' />
+<link rel='stylesheet' id='elementor-post-42915-css' href='/wp-content/uploads/elementor/css/post-42915.css?ver=1766396029' media='all' />
+<link rel='stylesheet' id='sab-font-css' href='https://fonts.bunny.net/css?family=Roboto:400,700,400italic,700italic&#038;subset=latin' media='all' />
+<link rel='stylesheet' id='cf7cf-style-css' href='/wp-content/plugins/cf7-conditional-fields/style.css?ver=2.6.4' media='all' />
+<link rel='stylesheet' id='hello-elementor-child-style-css' href='/wp-content/themes/hello-theme-child-master/style.css?ver=1.0.0' media='all' />
+<link rel='stylesheet' id='cf7mls-css' href='/wp-content/plugins/cf7-multi-step/assets/frontend/css/cf7mls.css?ver=2.7.9' media='all' />
+<link rel='stylesheet' id='cf7mls_animate-css' href='/wp-content/plugins/cf7-multi-step/assets/frontend/animate/animate.min.css?ver=2.7.9' media='all' />
+<script src="https://marineforum.online/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script src="https://marineforum.online/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script src="https://marineforum.online/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6" id="wp-hooks-js"></script>
+<script src="https://marineforum.online/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6" id="wp-i18n-js"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+</script>
+<script src="/wp-content/plugins/adrotate-pro/library/jquery.groups.js" id="adrotate-groups-js"></script>
+<link rel="https://api.w.org/" href="https://marineforum.online/en/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://marineforum.online/en/wp-json/wp/v2/posts/45658" /><link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://marineforum.online/en/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmarineforum.online%2Fen%2Funits-of-the-russian-navy-are-currently-showing-brisk-activity%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://marineforum.online/en/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmarineforum.online%2Fen%2Funits-of-the-russian-navy-are-currently-showing-brisk-activity%2F&#038;format=xml" />
+
+<!-- This site is using AdRotate Professional v5.23.2 to display their advertisements - https://ajdg.solutions/ -->
+<!-- AdRotate CSS -->
+<style type="text/css" media="screen">
+	.g { margin:0px; padding:0px; overflow:hidden; line-height:1; zoom:1; }
+	.g img { height:auto; }
+	.g-col { position:relative; float:left; }
+	.g-col:first-child { margin-left: 0; }
+	.g-col:last-child { margin-right: 0; }
+	.g-wall { display:block; position:fixed; left:0; top:0; width:100%; height:100%; z-index:-1; }
+	.woocommerce-page .g, .bbpress-wrapper .g { margin: 20px auto; clear:both; }
+	.g-1 { margin:0px 0px 0px 0px; width:100%; max-width:728px; height:100%; max-height:150px; }
+	.g-2 { margin:0px 0px 0px 0px; width:100%; max-width:860px; height:auto; }
+	.g-3 { margin:0px 0px 0px 0px; width:100%; max-width:860px; height:auto; }
+	.g-4 { margin:0px 0px 0px 0px; width:100%; max-width:1270px; height:100%; max-height:238px; }
+	.g-5 { margin:0px 0px 0px 0px; width:100%; max-width:406px; height:100%; max-height:625px; }
+	.g-6 { margin:0px 0px 0px 0px; width:100%; max-width:406px; height:100%; max-height:338px; }
+	.g-7 { margin:0px 0px 0px 0px; width:100%; max-width:325px; height:100%; max-height:125px; }
+	.g-10 { margin:0px 0px 0px 0px; width:100%; max-width:406px; height:auto; }
+	.g-12 { margin:0px 0px 0px 0px; width:100%; max-width:400px; height:100%; max-height:125px; float:right; clear:right; }
+	.g-13 { margin:20px 0px 0px 0px; }
+	.g-14 { margin:0px 0px 0px 0px; width:100%; max-width:400px; height:100%; max-height:400px; }
+	.g-15 { margin:0px 0px 0px 0px; width:100%; max-width:400px; height:100%; max-height:300px; }
+	.g-16 { margin:0px 0px 0px 0px; width:100%; max-width:400px; height:100%; max-height:200px; float:right; clear:right; }
+	.g-17 { margin:0px 0px 0px 0px; width:100%; max-width:728px; height:100%; max-height:90px; }
+	@media only screen and (max-width: 480px) {
+		.g-col, .g-dyn, .g-single { width:100%; margin-left:0; margin-right:0; }
+		.woocommerce-page .g, .bbpress-wrapper .g { margin: 10px auto; }
+	}
+</style>
+<!-- /AdRotate CSS -->
+
+        <script type="text/javascript">
+            var ajaxurl = 'https://marineforum.online/wp-admin/admin-ajax.php';
+        </script>
+        <link rel="alternate" hreflang="de-DE" href="https://marineforum.online/einheiten-der-russischen-marine-zeigen-zur-zeit-rege-aktivitaet/"/>
+<link rel="alternate" hreflang="en-GB" href="https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/"/>
+<link rel="alternate" hreflang="de" href="https://marineforum.online/einheiten-der-russischen-marine-zeigen-zur-zeit-rege-aktivitaet/"/>
+<link rel="alternate" hreflang="en" href="https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/"/>
+<meta name="generator" content="Elementor 3.32.4; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap">
+<style>
+	.elementor-widget-container p a{
+		color:#316094!important;
+		font-weight: 500!important;
+	}
+	.post-template-default .gallery {
+	  display: grid;
+	  grid-template-columns: repeat(2, 1fr);
+	  gap: 30px;
+	}
+	
+	.gallery-item img{
+		width:100%;
+		height: 250px;
+    object-fit: cover;
+	}
+
+	.post-template-default .wp-caption-text {
+	    margin-top: 0; /* unset nicht nötig */
+	    position: static; /* Besser als unset, wenn du kein `relative`, `absolute`, etc. brauchst */
+	    margin-left: 0; /* unset nicht nötig */
+	    font-size: 14px;
+	    text-shadow: none; /* none ist klarer als unset */
+	    max-height: none; /* none ist klarer als unset */
+	    padding: 0 5px;
+	    line-height: 16px;
+	    color: #323e48;
+	    font-style: normal; /* falls du sicherstellen willst, dass es nicht kursiv ist */
+	}
+	
+	.eicon-chevron-left, .eicon-chevron-right {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+	
+	.elementor-swiper-button {
+    display: flex !important;  /* Sicherstellen, dass sie sichtbar sind */
+    opacity: 1 !important;     /* Falls sie unsichtbar sind */
+    visibility: visible !important; /* Falls sie versteckt sind */
+    align-items: center;
+    justify-content: center;
+    width: 50px; /* Größe anpassen */
+    height: 50px;
+    border-radius: 50%; /* Runde Form */
+    color: white; /* Farbe der Pfeile */
+    cursor: pointer;
+    z-index: 1000; /* Falls sie hinter anderen Elementen liegen */
+}
+
+	.elementor-swiper-button:hover {
+    opacity: 1 !important;
+}
+.elementor-swiper-button-prev {
+    left: 10px !important; /* Abstand von der linken Seite */
+}
+
+.elementor-swiper-button-next {
+    right: 10px !important; /* Abstand von der rechten Seite */
+}
+.elementor-swiper-button {
+    position: absolute !important;
+    top: 50%;
+    transform: translateY(-50%); /* Damit sie mittig ausgerichtet sind */
+}
+
+.elementor-swiper-button {
+    z-index: 1000 !important;
+}
+	
+	
+
+
+/* Beitrag image caption fix */
+.post-template-default .wp-caption-text{padding:0!important;margin-top:10px}
+.wp-caption img {display: unset;}
+		
+</style>
+<script>
+
+jQuery(document).ready(function($) {
+    $('.gallery a').attr('data-elementor-lightbox-slideshow', 'gallery');
+});
+	
+
+</script>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    // Funktion, um zwei Container gegeneinander zu prüfen
+    function toggleBlocks(adBlockClass, newsBlockClass) {
+        const adBlock = document.querySelector("." + adBlockClass);
+        const newsBlock = document.querySelector("." + newsBlockClass);
+
+        if (adBlock && newsBlock) {
+            const childWithG = adBlock.querySelector(".g");
+            if (childWithG) {
+                newsBlock.style.display = "none";
+                adBlock.style.display = "block";
+            } else {
+                adBlock.style.display = "none";
+                newsBlock.style.display = "block";
+            }
+        }
+    }
+
+    // Erste Variante (Sidebar)
+    toggleBlocks("ad-block-sidebar", "news-block-sidebar");
+
+    // Zweite Variante (Column)
+    toggleBlocks("ad-block-column", "news-block-column");
+});
+</script>
+
+<style>
+@media(max-width:767px){
+	.form-container div{
+		width:100%!important;
+	}
+}
+	
+/* Elementor Bild Caption */
+figcaption.widget-image-caption.wp-caption-text {
+    margin-top: 10px!important;
+    text-align: center!important;
+    font-style: normal!important;
+}
+	
+	.wp-caption-text{
+		margin:10px 0 0 0!important;
+		padding:0!important;
+	}
+	
+	.sc-text{
+		line-height:1.7em!important;
+	}
+	
+	@media(min-width:767px){
+		.sprachschalter-menu{
+			display:none!important;
+		}
+		
+	}
+	
+	.main-menu-toggle .elementor-menu-toggle{
+		margin-bottom:-20px;
+	}
+	
+	.menu-2-6b630d3{
+		padding:20px 0!important;
+	}
+	.wpcf7-list-item-label{
+		line-height:1.5em;
+	}
+
+	form input{
+		border: 1px solid #BEC4D1!important;
+    border-radius: 3px!important;
+    padding: 15px!important;
+    margin: 10px 0!important;
+	}
+	
+</style>
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			<!-- AdRotate JS -->
+<script type="text/javascript">
+jQuery(document).ready(function(){if(jQuery.fn.gslider) {
+	jQuery('.g-1').gslider({groupid:1,speed:6000,repeat_impressions:'Y'});
+	jQuery('.g-2').gslider({groupid:2,speed:6000,repeat_impressions:'Y'});
+	jQuery('.g-3').gslider({groupid:3,speed:6000,repeat_impressions:'Y'});
+	jQuery('.g-4').gslider({groupid:4,speed:10000,repeat_impressions:'Y'});
+	jQuery('.g-5').gslider({groupid:5,speed:6000,repeat_impressions:'Y'});
+	jQuery('.g-6').gslider({groupid:6,speed:6000,repeat_impressions:'Y'});
+	jQuery('.g-7').gslider({groupid:7,speed:6000,repeat_impressions:'Y'});
+	jQuery('.g-10').gslider({groupid:10,speed:6000,repeat_impressions:'Y'});
+	jQuery('.g-12').gslider({groupid:12,speed:6000,repeat_impressions:'Y'});
+	jQuery('.g-14').gslider({groupid:14,speed:10000,repeat_impressions:'Y'});
+	jQuery('.g-15').gslider({groupid:15,speed:6000,repeat_impressions:'Y'});
+	jQuery('.g-16').gslider({groupid:16,speed:6000,repeat_impressions:'Y'});
+	jQuery('.g-17').gslider({groupid:17,speed:6000,repeat_impressions:'Y'});
+}});
+</script>
+<!-- /AdRotate JS -->
+
+<style type="text/css">.saboxplugin-wrap{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;-ms-box-sizing:border-box;box-sizing:border-box;border:1px solid #eee;width:100%;clear:both;display:block;overflow:hidden;word-wrap:break-word;position:relative}.saboxplugin-wrap .saboxplugin-gravatar{float:left;padding:0 20px 20px 20px}.saboxplugin-wrap .saboxplugin-gravatar img{max-width:100px;height:auto;border-radius:0;}.saboxplugin-wrap .saboxplugin-authorname{font-size:18px;line-height:1;margin:20px 0 0 20px;display:block}.saboxplugin-wrap .saboxplugin-authorname a{text-decoration:none}.saboxplugin-wrap .saboxplugin-authorname a:focus{outline:0}.saboxplugin-wrap .saboxplugin-desc{display:block;margin:5px 20px}.saboxplugin-wrap .saboxplugin-desc a{text-decoration:underline}.saboxplugin-wrap .saboxplugin-desc p{margin:5px 0 12px}.saboxplugin-wrap .saboxplugin-web{margin:0 20px 15px;text-align:left}.saboxplugin-wrap .sab-web-position{text-align:right}.saboxplugin-wrap .saboxplugin-web a{color:#ccc;text-decoration:none}.saboxplugin-wrap .saboxplugin-socials{position:relative;display:block;background:#fcfcfc;padding:5px;border-top:1px solid #eee}.saboxplugin-wrap .saboxplugin-socials a svg{width:20px;height:20px}.saboxplugin-wrap .saboxplugin-socials a svg .st2{fill:#fff; transform-origin:center center;}.saboxplugin-wrap .saboxplugin-socials a svg .st1{fill:rgba(0,0,0,.3)}.saboxplugin-wrap .saboxplugin-socials a:hover{opacity:.8;-webkit-transition:opacity .4s;-moz-transition:opacity .4s;-o-transition:opacity .4s;transition:opacity .4s;box-shadow:none!important;-webkit-box-shadow:none!important}.saboxplugin-wrap .saboxplugin-socials .saboxplugin-icon-color{box-shadow:none;padding:0;border:0;-webkit-transition:opacity .4s;-moz-transition:opacity .4s;-o-transition:opacity .4s;transition:opacity .4s;display:inline-block;color:#fff;font-size:0;text-decoration:inherit;margin:5px;-webkit-border-radius:0;-moz-border-radius:0;-ms-border-radius:0;-o-border-radius:0;border-radius:0;overflow:hidden}.saboxplugin-wrap .saboxplugin-socials .saboxplugin-icon-grey{text-decoration:inherit;box-shadow:none;position:relative;display:-moz-inline-stack;display:inline-block;vertical-align:middle;zoom:1;margin:10px 5px;color:#444;fill:#444}.clearfix:after,.clearfix:before{content:' ';display:table;line-height:0;clear:both}.ie7 .clearfix{zoom:1}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-twitch{border-color:#38245c}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-behance{border-color:#003eb0}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-deviantart{border-color:#036824}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-digg{border-color:#00327c}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-dribbble{border-color:#ba1655}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-facebook{border-color:#1e2e4f}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-flickr{border-color:#003576}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-github{border-color:#264874}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-google{border-color:#0b51c5}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-html5{border-color:#902e13}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-instagram{border-color:#1630aa}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-linkedin{border-color:#00344f}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-pinterest{border-color:#5b040e}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-reddit{border-color:#992900}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-rss{border-color:#a43b0a}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-sharethis{border-color:#5d8420}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-soundcloud{border-color:#995200}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-spotify{border-color:#0f612c}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-stackoverflow{border-color:#a95009}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-steam{border-color:#006388}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-user_email{border-color:#b84e05}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-tumblr{border-color:#10151b}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-twitter{border-color:#0967a0}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-vimeo{border-color:#0d7091}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-windows{border-color:#003f71}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-whatsapp{border-color:#003f71}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-wordpress{border-color:#0f3647}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-yahoo{border-color:#14002d}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-youtube{border-color:#900}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-xing{border-color:#000202}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-mixcloud{border-color:#2475a0}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-vk{border-color:#243549}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-medium{border-color:#00452c}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-quora{border-color:#420e00}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-meetup{border-color:#9b181c}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-goodreads{border-color:#000}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-snapchat{border-color:#999700}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-500px{border-color:#00557f}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-mastodont{border-color:#185886}.sabox-plus-item{margin-bottom:20px}@media screen and (max-width:480px){.saboxplugin-wrap{text-align:center}.saboxplugin-wrap .saboxplugin-gravatar{float:none;padding:20px 0;text-align:center;margin:0 auto;display:block}.saboxplugin-wrap .saboxplugin-gravatar img{float:none;display:inline-block;display:-moz-inline-stack;vertical-align:middle;zoom:1}.saboxplugin-wrap .saboxplugin-desc{margin:0 10px 20px;text-align:center}.saboxplugin-wrap .saboxplugin-authorname{text-align:center;margin:10px 0 20px}}body .saboxplugin-authorname a,body .saboxplugin-authorname a:hover{box-shadow:none;-webkit-box-shadow:none}a.sab-profile-edit{font-size:16px!important;line-height:1!important}.sab-edit-settings a,a.sab-profile-edit{color:#0073aa!important;box-shadow:none!important;-webkit-box-shadow:none!important}.sab-edit-settings{margin-right:15px;position:absolute;right:0;z-index:2;bottom:10px;line-height:20px}.sab-edit-settings i{margin-left:5px}.saboxplugin-socials{line-height:1!important}.rtl .saboxplugin-wrap .saboxplugin-gravatar{float:right}.rtl .saboxplugin-wrap .saboxplugin-authorname{display:flex;align-items:center}.rtl .saboxplugin-wrap .saboxplugin-authorname .sab-profile-edit{margin-right:10px}.rtl .sab-edit-settings{right:auto;left:0}img.sab-custom-avatar{max-width:75px;}.saboxplugin-wrap .saboxplugin-gravatar img {-webkit-border-radius:50%;-moz-border-radius:50%;-ms-border-radius:50%;-o-border-radius:50%;border-radius:50%;}.saboxplugin-wrap .saboxplugin-gravatar img {-webkit-border-radius:50%;-moz-border-radius:50%;-ms-border-radius:50%;-o-border-radius:50%;border-radius:50%;}.saboxplugin-wrap .saboxplugin-socials .saboxplugin-icon-color .st1 {display: none;}.saboxplugin-wrap .saboxplugin-authorname {font-family:"Roboto";}.saboxplugin-wrap .saboxplugin-desc {font-family:Roboto;}.saboxplugin-wrap {margin-top:0px; margin-bottom:0px; padding: 0px 0px }.saboxplugin-wrap .saboxplugin-authorname {font-size:18px; line-height:25px;}.saboxplugin-wrap .saboxplugin-desc p, .saboxplugin-wrap .saboxplugin-desc {font-size:14px !important; line-height:21px !important;}.saboxplugin-wrap .saboxplugin-web {font-size:14px;}.saboxplugin-wrap .saboxplugin-socials a svg {width:36px;height:36px;}</style><link rel="icon" href="/wp-content/uploads/2020/12/MFO_Logo_400_400-90x90.png" sizes="32x32" />
+<link rel="icon" href="/wp-content/uploads/2020/12/MFO_Logo_400_400-300x300.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="/wp-content/uploads/2020/12/MFO_Logo_400_400-300x300.png" />
+<meta name="msapplication-TileImage" content="/wp-content/uploads/2020/12/MFO_Logo_400_400-300x300.png" />
+
+<script type='text/javascript'>
+    if (typeof jQuery == 'undefined') {
+        window.onload = function () {
+            if (typeof jQuery == 'undefined') {
+                console.log( 'DIGIMEMBER needs JQUERY, but could not detect it.' );
+            }
+            else {
+                ncoreJQ = jQuery;
+            }
+        };
+    }
+    else {
+        ncoreJQ = jQuery;
+    }
+</script>
+	
+	<!-- EIGENER CODE / In Child-Theme übernehmen -->
+
+
+	<!-- EIGENER CODE / In Child-Theme übernehmen -->
+<meta name="generator" content="WP Rocket 3.19.4" data-wpr-features="wpr_preconnect_external_domains wpr_oci wpr_preload_links wpr_desktop" /></head>
+<body data-rsssl="1" class="wp-singular post-template-default single single-post postid-45658 single-format-standard wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master translatepress-en_GB hello-elementor-default elementor-default elementor-kit-42788 elementor-page-42915">
+
+
+
+		<header  data-elementor-type="header" data-elementor-id="43265" class="elementor elementor-43265 elementor-location-header" data-elementor-post-type="elementor_library">
+			<div  class="elementor-element elementor-element-f7f36c3 elementor-hidden-mobile e-flex e-con-boxed e-con e-parent" data-id="f7f36c3" data-element_type="container">
+					<div  class="e-con-inner">
+				<div class="elementor-element elementor-element-b8b67b6 elementor-nav-menu__align-end elementor-nav-menu--dropdown-none elementor-widget elementor-widget-nav-menu" data-id="b8b67b6" data-element_type="widget" data-settings="{&quot;layout&quot;:&quot;horizontal&quot;,&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&lt;svg aria-hidden=\&quot;true\&quot; class=\&quot;e-font-icon-svg e-fas-caret-down\&quot; viewBox=\&quot;0 0 320 512\&quot; xmlns=\&quot;http:\/\/www.w3.org\/2000\/svg\&quot;&gt;&lt;path d=\&quot;M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\&quot;&gt;&lt;\/path&gt;&lt;\/svg&gt;&quot;,&quot;library&quot;:&quot;fa-solid&quot;}}" data-widget_type="nav-menu.default">
+								<nav aria-label="Menu" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-none">
+				<ul id="menu-1-b8b67b6" class="elementor-nav-menu"><li class="trp-language-switcher-container menu-item menu-item-type-post_type menu-item-object-language_switcher menu-item-40066"><a href="https://marineforum.online/einheiten-der-russischen-marine-zeigen-zur-zeit-rege-aktivitaet/" class="elementor-item elementor-item-anchor"><span data-no-translation><img loading="lazy" class="trp-flag-image" src="/wp-content/plugins/translatepress-multilingual/assets/images/flags/de_DE.png" width="18" height="12" alt="de_DE" title="German"><span class="trp-ls-language-name">German</span></span></a></li>
+<li class="dynamic-login-logout menu-item menu-item-type-custom menu-item-object-custom menu-item-6173"><a href="/wp-login.php" class="elementor-item">Login</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-89"><a href="https://marineforum.online/en/info-pages/about-us/" class="elementor-item">About us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-88"><a href="https://marineforum.online/en/info-pages/contact/" class="elementor-item">Contact us</a></li>
+</ul>			</nav>
+						<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
+				<ul id="menu-2-b8b67b6" class="elementor-nav-menu"><li class="trp-language-switcher-container menu-item menu-item-type-post_type menu-item-object-language_switcher menu-item-40066"><a href="https://marineforum.online/einheiten-der-russischen-marine-zeigen-zur-zeit-rege-aktivitaet/" class="elementor-item elementor-item-anchor" tabindex="-1"><span data-no-translation><img loading="lazy" class="trp-flag-image" src="/wp-content/plugins/translatepress-multilingual/assets/images/flags/de_DE.png" width="18" height="12" alt="de_DE" title="German"><span class="trp-ls-language-name">German</span></span></a></li>
+<li class="dynamic-login-logout menu-item menu-item-type-custom menu-item-object-custom menu-item-6173"><a href="/wp-login.php" class="elementor-item" tabindex="-1">Login</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-89"><a href="https://marineforum.online/en/info-pages/about-us/" class="elementor-item" tabindex="-1">About us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-88"><a href="https://marineforum.online/en/info-pages/contact/" class="elementor-item" tabindex="-1">Contact us</a></li>
+</ul>			</nav>
+						</div>
+					</div>
+				</div>
+		<div  class="elementor-element elementor-element-13522cf e-flex e-con-boxed e-con e-parent" data-id="13522cf" data-element_type="container">
+					<div  class="e-con-inner">
+		<div class="elementor-element elementor-element-22b5b1c e-con-full e-flex e-con e-child" data-id="22b5b1c" data-element_type="container">
+				<div class="elementor-element elementor-element-97b2df4 elementor-widget-mobile__width-initial elementor-widget elementor-widget-image" data-id="97b2df4" data-element_type="widget" data-widget_type="image.default">
+																<a href="/en/">
+							<img loading="lazy" width="241" height="103" src="/wp-content/uploads/2020/12/marineforum-online-logo-desktop.jpg" class="attachment-full size-full wp-image-10365" alt="marineforum-online-logo-desktop" />								</a>
+															</div>
+		<div class="elementor-element elementor-element-8fda78f e-con-full elementor-hidden-desktop elementor-hidden-tablet e-flex e-con e-child" data-id="8fda78f" data-element_type="container">
+				<div class="elementor-element elementor-element-e5674ea elementor-widget__width-inherit elementor-absolute elementor-nav-menu--stretch elementor-nav-menu__text-align-aside elementor-nav-menu--toggle elementor-nav-menu--burger elementor-widget elementor-widget-nav-menu" data-id="e5674ea" data-element_type="widget" data-settings="{&quot;layout&quot;:&quot;dropdown&quot;,&quot;_position&quot;:&quot;absolute&quot;,&quot;full_width&quot;:&quot;stretch&quot;,&quot;toggle_icon_hover_animation&quot;:&quot;grow&quot;,&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&lt;svg aria-hidden=\&quot;true\&quot; class=\&quot;e-font-icon-svg e-fas-caret-down\&quot; viewBox=\&quot;0 0 320 512\&quot; xmlns=\&quot;http:\/\/www.w3.org\/2000\/svg\&quot;&gt;&lt;path d=\&quot;M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\&quot;&gt;&lt;\/path&gt;&lt;\/svg&gt;&quot;,&quot;library&quot;:&quot;fa-solid&quot;},&quot;toggle&quot;:&quot;burger&quot;}" data-widget_type="nav-menu.default">
+							<div class="elementor-menu-toggle" role="button" tabindex="0" aria-label="Menü Umschalter" aria-expanded="false" data-no-translation-aria-label="">
+			<span class="elementor-menu-toggle__icon--open elementor-animation-grow"><svg xmlns="http://www.w3.org/2000/svg" width="800px" height="800px" viewbox="0 0 72 72" id="emoji"><g id="color"></g><g id="hair"></g><g id="skin"></g><g id="skin-shadow"></g><g id="line"><line x1="16" x2="56" y1="26" y2="26" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"></line><line x1="16" x2="56" y1="36" y2="36" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"></line><line x1="16" x2="56" y1="46" y2="46" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"></line></g></svg></span><span class="elementor-menu-toggle__icon--close elementor-animation-grow"><svg xmlns="http://www.w3.org/2000/svg" width="800px" height="800px" viewbox="0 0 72 72" id="emoji"><g id="color"></g><g id="hair"></g><g id="skin"></g><g id="skin-shadow"></g><g id="line"><line x1="17.5" x2="54.5" y1="17.5" y2="54.5" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"></line><line x1="54.5" x2="17.5" y1="17.5" y2="54.5" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"></line></g></svg></span>		</div>
+					<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
+				<ul id="menu-2-e5674ea" class="elementor-nav-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-33"><a href="/wp-login.php" class="elementor-item" tabindex="-1">Login</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6117"><a href="https://marineforum.online/en/topics/news/" class="elementor-item" tabindex="-1">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6116"><a href="https://marineforum.online/en/topics/magazine-2/" class="elementor-item" tabindex="-1">Magazine</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6118"><a href="https://marineforum.online/en/topics/blog/" class="elementor-item" tabindex="-1">Blog</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-12320"><a href="/en/info-pages/marineforum-magazine/#digital+" class="elementor-item elementor-item-anchor" tabindex="-1">Subscription</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-33656"><a href="https://marineforum.online/en/dmi/" class="elementor-item" tabindex="-1">DMI</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19710"><a href="https://marineforum.online/en/mov/" class="elementor-item" tabindex="-1">MOV</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-23072"><a href="https://marineforum.online/en/moh/" class="elementor-item" tabindex="-1">MOH</a></li>
+<li class="sprachschalter-menu trp-language-switcher-container menu-item menu-item-type-post_type menu-item-object-language_switcher menu-item-50256"><a href="https://marineforum.online/einheiten-der-russischen-marine-zeigen-zur-zeit-rege-aktivitaet/" class="elementor-item elementor-item-anchor" tabindex="-1"><span data-no-translation><img loading="lazy" class="trp-flag-image" src="/wp-content/plugins/translatepress-multilingual/assets/images/flags/de_DE.png" width="18" height="12" alt="de_DE" title="German"><span class="trp-ls-language-name">German</span></span></a></li>
+<li class="menu-small menu-item menu-item-type-post_type menu-item-object-page menu-item-6554"><a href="https://marineforum.online/en/info-pages/media-data/" class="elementor-item" tabindex="-1">Media data</a></li>
+<li class="menu-small menu-item menu-item-type-post_type menu-item-object-page menu-item-50255"><a href="https://marineforum.online/en/info-pages/about-us/" class="elementor-item" tabindex="-1">About us</a></li>
+<li class="menu-small menu-item menu-item-type-post_type menu-item-object-page menu-item-1483"><a href="https://marineforum.online/en/info-pages/imprint/" class="elementor-item" tabindex="-1">Imprint</a></li>
+<li class="menu-small menu-item menu-item-type-post_type menu-item-object-page menu-item-1484"><a href="https://marineforum.online/en/info-pages/data-protection/" class="elementor-item" tabindex="-1">Data protection</a></li>
+<li class="menu-small menu-item menu-item-type-post_type menu-item-object-page menu-item-1485"><a href="https://marineforum.online/en/info-pages/contact/" class="elementor-item" tabindex="-1">Contact us</a></li>
+</ul>			</nav>
+						</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-3d2a8e9 elementor-widget-tablet__width-inherit elementor-widget elementor-widget-shortcode" data-id="3d2a8e9" data-element_type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><!-- Either there are no banners, they are disabled or none qualified for this location! --><!-- Either there are no banners, they are disabled or none qualified for this location! --></div>
+						</div>
+					</div>
+				</div>
+		<div  class="elementor-element elementor-element-1209352 e-flex e-con-boxed e-con e-parent" data-id="1209352" data-element_type="container">
+					<div  class="e-con-inner">
+		<div class="elementor-element elementor-element-823b3a5 e-con-full e-flex e-con e-child" data-id="823b3a5" data-element_type="container">
+				<div class="elementor-element elementor-element-dce4d29 themen-menu elementor-nav-menu__align-justify elementor-nav-menu--dropdown-none elementor-widget__width-inherit elementor-widget elementor-widget-nav-menu" data-id="dce4d29" data-element_type="widget" data-settings="{&quot;layout&quot;:&quot;horizontal&quot;,&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&lt;svg aria-hidden=\&quot;true\&quot; class=\&quot;e-font-icon-svg e-fas-caret-down\&quot; viewBox=\&quot;0 0 320 512\&quot; xmlns=\&quot;http:\/\/www.w3.org\/2000\/svg\&quot;&gt;&lt;path d=\&quot;M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\&quot;&gt;&lt;\/path&gt;&lt;\/svg&gt;&quot;,&quot;library&quot;:&quot;fa-solid&quot;}}" data-widget_type="nav-menu.default">
+								<nav aria-label="Menu" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-underline e--animation-fade">
+				<ul id="menu-1-dce4d29" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1460"><a href="https://marineforum.online/en/topics/security-policy/" class="elementor-item">Security policy</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1461"><a href="https://marineforum.online/en/topics/disputants/" class="elementor-item">Armed Forces</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1462"><a href="https://marineforum.online/en/topics/technology/" class="elementor-item">Technology</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1455"><a href="https://marineforum.online/en/topics/marines-from-around-the-world/" class="elementor-item">Marines from all over the world</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1458"><a href="https://marineforum.online/en/topics/shipping/" class="elementor-item">Shipping</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1459"><a href="https://marineforum.online/en/topics/shipbuilding/" class="elementor-item">Shipbuilding</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1456"><a href="https://marineforum.online/en/topics/books/" class="elementor-item">Books</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3001"><a href="https://marineforum.online/en/topics/multimedia/" class="elementor-item">Multimedia</a></li>
+</ul>			</nav>
+						<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
+				<ul id="menu-2-dce4d29" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1460"><a href="https://marineforum.online/en/topics/security-policy/" class="elementor-item" tabindex="-1">Security policy</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1461"><a href="https://marineforum.online/en/topics/disputants/" class="elementor-item" tabindex="-1">Armed Forces</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1462"><a href="https://marineforum.online/en/topics/technology/" class="elementor-item" tabindex="-1">Technology</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1455"><a href="https://marineforum.online/en/topics/marines-from-around-the-world/" class="elementor-item" tabindex="-1">Marines from all over the world</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1458"><a href="https://marineforum.online/en/topics/shipping/" class="elementor-item" tabindex="-1">Shipping</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1459"><a href="https://marineforum.online/en/topics/shipbuilding/" class="elementor-item" tabindex="-1">Shipbuilding</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1456"><a href="https://marineforum.online/en/topics/books/" class="elementor-item" tabindex="-1">Books</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3001"><a href="https://marineforum.online/en/topics/multimedia/" class="elementor-item" tabindex="-1">Multimedia</a></li>
+</ul>			</nav>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-2df452e e-con-full elementor-hidden-mobile e-flex e-con e-child" data-id="2df452e" data-element_type="container">
+				<div class="elementor-element elementor-element-f0e3dd6 elementor-absolute elementor-widget elementor-widget-image" data-id="f0e3dd6" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="image.default">
+																<a href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjQyODY5IiwidG9nZ2xlIjpmYWxzZX0%3D">
+							<img loading="lazy" width="800" height="800" src="/wp-content/uploads/2025/02/search-1.svg" class="attachment-full size-full wp-image-43765" alt="" />								</a>
+															</div>
+				<div class="elementor-element elementor-element-6b630d3 elementor-widget__width-inherit elementor-absolute elementor-widget-tablet__width-inherit main-menu-toggle elementor-nav-menu__text-align-aside elementor-nav-menu--toggle elementor-nav-menu--burger elementor-widget elementor-widget-nav-menu" data-id="6b630d3" data-element_type="widget" data-settings="{&quot;layout&quot;:&quot;dropdown&quot;,&quot;_position&quot;:&quot;absolute&quot;,&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&lt;svg aria-hidden=\&quot;true\&quot; class=\&quot;e-font-icon-svg e-fas-caret-down\&quot; viewBox=\&quot;0 0 320 512\&quot; xmlns=\&quot;http:\/\/www.w3.org\/2000\/svg\&quot;&gt;&lt;path d=\&quot;M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\&quot;&gt;&lt;\/path&gt;&lt;\/svg&gt;&quot;,&quot;library&quot;:&quot;fa-solid&quot;},&quot;toggle&quot;:&quot;burger&quot;}" data-widget_type="nav-menu.default">
+							<div class="elementor-menu-toggle" role="button" tabindex="0" aria-label="Menü Umschalter" aria-expanded="false" data-no-translation-aria-label="">
+			<span class="elementor-menu-toggle__icon--open"><svg xmlns="http://www.w3.org/2000/svg" width="800px" height="800px" viewbox="0 0 72 72" id="emoji"><g id="color"></g><g id="hair"></g><g id="skin"></g><g id="skin-shadow"></g><g id="line"><line x1="16" x2="56" y1="26" y2="26" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"></line><line x1="16" x2="56" y1="36" y2="36" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"></line><line x1="16" x2="56" y1="46" y2="46" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"></line></g></svg></span><span class="elementor-menu-toggle__icon--close"><svg xmlns="http://www.w3.org/2000/svg" width="800px" height="800px" viewbox="0 0 72 72" id="emoji"><g id="color"></g><g id="hair"></g><g id="skin"></g><g id="skin-shadow"></g><g id="line"><line x1="17.5" x2="54.5" y1="17.5" y2="54.5" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"></line><line x1="54.5" x2="17.5" y1="17.5" y2="54.5" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"></line></g></svg></span>		</div>
+					<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
+				<ul id="menu-2-6b630d3" class="elementor-nav-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-33"><a href="/wp-login.php" class="elementor-item" tabindex="-1">Login</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6117"><a href="https://marineforum.online/en/topics/news/" class="elementor-item" tabindex="-1">News</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6116"><a href="https://marineforum.online/en/topics/magazine-2/" class="elementor-item" tabindex="-1">Magazine</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6118"><a href="https://marineforum.online/en/topics/blog/" class="elementor-item" tabindex="-1">Blog</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-12320"><a href="/en/info-pages/marineforum-magazine/#digital+" class="elementor-item elementor-item-anchor" tabindex="-1">Subscription</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-33656"><a href="https://marineforum.online/en/dmi/" class="elementor-item" tabindex="-1">DMI</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19710"><a href="https://marineforum.online/en/mov/" class="elementor-item" tabindex="-1">MOV</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-23072"><a href="https://marineforum.online/en/moh/" class="elementor-item" tabindex="-1">MOH</a></li>
+<li class="sprachschalter-menu trp-language-switcher-container menu-item menu-item-type-post_type menu-item-object-language_switcher menu-item-50256"><a href="https://marineforum.online/einheiten-der-russischen-marine-zeigen-zur-zeit-rege-aktivitaet/" class="elementor-item elementor-item-anchor" tabindex="-1"><span data-no-translation><img loading="lazy" class="trp-flag-image" src="/wp-content/plugins/translatepress-multilingual/assets/images/flags/de_DE.png" width="18" height="12" alt="de_DE" title="German"><span class="trp-ls-language-name">German</span></span></a></li>
+<li class="menu-small menu-item menu-item-type-post_type menu-item-object-page menu-item-6554"><a href="https://marineforum.online/en/info-pages/media-data/" class="elementor-item" tabindex="-1">Media data</a></li>
+<li class="menu-small menu-item menu-item-type-post_type menu-item-object-page menu-item-50255"><a href="https://marineforum.online/en/info-pages/about-us/" class="elementor-item" tabindex="-1">About us</a></li>
+<li class="menu-small menu-item menu-item-type-post_type menu-item-object-page menu-item-1483"><a href="https://marineforum.online/en/info-pages/imprint/" class="elementor-item" tabindex="-1">Imprint</a></li>
+<li class="menu-small menu-item menu-item-type-post_type menu-item-object-page menu-item-1484"><a href="https://marineforum.online/en/info-pages/data-protection/" class="elementor-item" tabindex="-1">Data protection</a></li>
+<li class="menu-small menu-item menu-item-type-post_type menu-item-object-page menu-item-1485"><a href="https://marineforum.online/en/info-pages/contact/" class="elementor-item" tabindex="-1">Contact us</a></li>
+</ul>			</nav>
+						</div>
+				</div>
+					</div>
+				</div>
+				</header>
+				<div  data-elementor-type="single-post" data-elementor-id="42915" class="elementor elementor-42915 elementor-location-single post-45658 post type-post status-publish format-standard has-post-thumbnail hentry category-sicherheitspolitik-news category-headlines category-marinen-aus-aller-welt-news category-news tag-baltischen-flotte tag-bundespolizei-see tag-daenische-marine tag-fgs-bad-bramstedt tag-naval-press-service tag-ostsee tag-rfs-merkurij tag-rfs-stoikij tag-schwarzmeerflotte tag-severnaya-werft-in-st-petersburg tag-severomorsk tag-steregushichiy-klasse" data-elementor-post-type="elementor_library">
+			<div  class="elementor-element elementor-element-9f7e4d9 e-flex e-con-boxed e-con e-parent" data-id="9f7e4d9" data-element_type="container">
+					<div  class="e-con-inner">
+		<div class="elementor-element elementor-element-729402e e-con-full e-flex e-con e-child" data-id="729402e" data-element_type="container">
+		<div class="elementor-element elementor-element-2dc92e0 e-con-full e-flex e-con e-child" data-id="2dc92e0" data-element_type="container">
+				<div class="elementor-element elementor-element-18ab56e elementor-widget elementor-widget-theme-post-featured-image elementor-widget-image" data-id="18ab56e" data-element_type="widget" data-widget_type="theme-post-featured-image.default">
+															<img src="/wp-content/uploads/elementor/thumbs/MFO-Header-Beitrag_kritis_header-–-5-2-rch4t4meywr4t5n26177a5emfmetz40hida2s6t2rm.jpg" title="MFO Header Beitrag_kritis_header - 5" alt="Corvette RFS Merkuriy (734) Photo: Michael Nitz" loading="lazy" />															</div>
+				<div class="elementor-element elementor-element-3269b4d elementor-absolute elementor-widget elementor-widget-heading" data-id="3269b4d" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Corvette RFS Merkuriy (734) Photo: Michael Nitz</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-8606d71 elementor-widget elementor-widget-heading" data-id="8606d71" data-element_type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Russian naval units are currently showing brisk activity</h2>				</div>
+		<div class="elementor-element elementor-element-b425834 e-con-full e-flex e-con e-child" data-id="b425834" data-element_type="container">
+				<div class="elementor-element elementor-element-16cd780 elementor-widget__width-initial elementor-widget elementor-widget-post-info" data-id="16cd780" data-element_type="widget" data-widget_type="post-info.default">
+							<ul class="elementor-inline-items elementor-icon-list-items elementor-post-info">
+								<li class="elementor-icon-list-item elementor-repeater-item-e6a9936 elementor-inline-item" itemprop="datePublished">
+						<a href="https://marineforum.online/en/2025/05/23/">
+														<span class="elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-date">
+										<time>23 May 2025</time>					</span>
+									</a>
+				</li>
+				<li class="elementor-icon-list-item elementor-repeater-item-1bda27f elementor-inline-item" itemprop="about">
+										<span class="elementor-icon-list-icon">
+								<svg aria-hidden="true" class="e-font-icon-svg e-fas-tags" viewbox="0 0 640 512" xmlns="http://www.w3.org/2000/svg"><path d="M497.941 225.941L286.059 14.059A48 48 0 0 0 252.118 0H48C21.49 0 0 21.49 0 48v204.118a48 48 0 0 0 14.059 33.941l211.882 211.882c18.744 18.745 49.136 18.746 67.882 0l204.118-204.118c18.745-18.745 18.745-49.137 0-67.882zM112 160c-26.51 0-48-21.49-48-48s21.49-48 48-48 48 21.49 48 48-21.49 48-48 48zm513.941 133.823L421.823 497.941c-18.745 18.745-49.137 18.745-67.882 0l-.36-.36L527.64 323.522c16.999-16.999 26.36-39.6 26.36-63.64s-9.362-46.641-26.36-63.64L331.397 0h48.721a48 48 0 0 1 33.941 14.059l211.882 211.882c18.745 18.745 18.745 49.137 0 67.882z"></path></svg>							</span>
+									<span class="elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-terms">
+										<span class="elementor-post-info__terms-list">
+				<a href="https://marineforum.online/en/category/headlines/" class="elementor-post-info__terms-list-item">Headlines</a>, <a href="https://marineforum.online/en/category/news/marine-news-from-around-the-world/" class="elementor-post-info__terms-list-item">Marines from all over the world</a>, <a href="https://marineforum.online/en/category/news/" class="elementor-post-info__terms-list-item">News</a>, <a href="https://marineforum.online/en/category/news/security-policy-news/" class="elementor-post-info__terms-list-item">Security policy</a>				</span>
+					</span>
+								</li>
+				<li class="elementor-icon-list-item elementor-repeater-item-a7af8a0 elementor-inline-item" itemprop="commentCount">
+						<a href="https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/#respond">
+											<span class="elementor-icon-list-icon">
+								<svg aria-hidden="true" class="e-font-icon-svg e-far-comment-dots" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M144 208c-17.7 0-32 14.3-32 32s14.3 32 32 32 32-14.3 32-32-14.3-32-32-32zm112 0c-17.7 0-32 14.3-32 32s14.3 32 32 32 32-14.3 32-32-14.3-32-32-32zm112 0c-17.7 0-32 14.3-32 32s14.3 32 32 32 32-14.3 32-32-14.3-32-32-32zM256 32C114.6 32 0 125.1 0 240c0 47.6 19.9 91.2 52.9 126.3C38 405.7 7 439.1 6.5 439.5c-6.6 7-8.4 17.2-4.6 26S14.4 480 24 480c61.5 0 110-25.7 139.1-46.3C192 442.8 223.2 448 256 448c141.4 0 256-93.1 256-208S397.4 32 256 32zm0 368c-26.7 0-53.1-4.1-78.4-12.1l-22.7-7.2-19.5 13.8c-14.3 10.1-33.9 21.4-57.5 29 7.3-12.1 14.4-25.7 19.9-40.2l10.6-28.1-20.6-21.8C69.7 314.1 48 282.2 48 240c0-88.2 93.3-160 208-160s208 71.8 208 160-93.3 160-208 160z"></path></svg>							</span>
+									<span class="elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-comments">
+										No Comments					</span>
+									</a>
+				</li>
+				</ul>
+						</div>
+				<div class="elementor-element elementor-element-2b177ba elementor-widget__width-initial elementor-widget elementor-widget-html" data-id="2b177ba" data-element_type="widget" data-widget_type="html.default">
+					<div class="et_pb_code_inner"><div class="a2a_kit a2a_default_style" a2a_config.icon_color="#0166ff" ;="" style="line-height: 16px;">  <a class="a2a_dd float-right" href="https://www.addtoany.com/share#url=https%3A%2F%2Fmarineforum.online%2Fder-marineforum-kalender-termine%2F&amp;title=Der%20marineforum%20Kalender%3A%20Termine!%20-%20marineforum" target="_blank" rel="noopener noreferrer nofollow">      <img decoding="async" src="/wp-content/uploads/2020/12/mehr-icon.svg" border="0" alt="Share">  </a>  <a class="a2a_button_email float-right" target="_blank" href="/en/#email" rel="nofollow noopener">        <img decoding="async" src="/wp-content/uploads/2020/12/mail-icon-1.svg" border="0" alt="email">    </a>   <a class="a2a_button_linkedin float-right" target="_blank" href="/en/#linkedin" rel="nofollow noopener">        <img decoding="async" src="/wp-content/uploads/2020/12/linkedin-icon-1.svg" border="0" alt="Pinterest">    </a>  	<a class="a2a_button_pinterest float-right" target="_blank" href="/en/#pinterest" rel="nofollow noopener">        <img decoding="async" src="/wp-content/uploads/2020/12/pinterrest-icon.svg" border="0" alt="Pinterest">    </a>   	<a class="a2a_button_twitter float-right" target="_blank" href="/en/#twitter" rel="nofollow noopener">        <img decoding="async" src="/wp-content/uploads/2020/12/twitter-icon-1.svg" border="0" alt="Twitter">    </a>    <a class="a2a_button_facebook float-right" target="_blank" href="/en/#facebook" rel="nofollow noopener">        <img loading="lazy" decoding="async" width="22" height="22" src="/wp-content/uploads/2020/12/facebook-icon-1.svg" border="0" alt="Facebook">    </a><div style="clear: both;"></div></div></div>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-fa5d9c2 e-con-full elementor-hidden-tablet elementor-hidden-mobile e-flex e-con e-child" data-id="fa5d9c2" data-element_type="container">
+				<div class="elementor-element elementor-element-fca127c elementor-grid-1 elementor-grid-tablet-2 elementor-grid-mobile-1 elementor-widget elementor-widget-loop-grid" data-id="fca127c" data-element_type="widget" data-settings="{&quot;template_id&quot;:42925,&quot;columns&quot;:1,&quot;row_gap&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:25,&quot;sizes&quot;:[]},&quot;_skin&quot;:&quot;post&quot;,&quot;columns_tablet&quot;:&quot;2&quot;,&quot;columns_mobile&quot;:&quot;1&quot;,&quot;edit_handle_selector&quot;:&quot;[data-elementor-type=\&quot;loop-item\&quot;]&quot;,&quot;row_gap_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;row_gap_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="loop-grid.post">
+				<div class="elementor-widget-container">
+							<div class="elementor-loop-container elementor-grid" role="list">
+		<style id="loop-42925">.elementor-42925 .elementor-element.elementor-element-8f7a3f6{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--justify-content:flex-start;--gap:20px 20px;--row-gap:20px;--column-gap:20px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-42925 .elementor-element.elementor-element-8c4fe94{--display:flex;--gap:20px 20px;--row-gap:20px;--column-gap:20px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-widget-image .widget-image-caption{color:var( --e-global-color-text );font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-weight:var( --e-global-typography-text-font-weight );line-height:var( --e-global-typography-text-line-height );}.elementor-42925 .elementor-element.elementor-element-2368ff7{width:var( --container-widget-width, 142px );max-width:142px;margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;padding:0px 0px 0px 0px;--container-widget-width:142px;--container-widget-flex-grow:0;text-align:left;}.elementor-42925 .elementor-element.elementor-element-0e49821{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:space-between;--gap:20px 20px;--row-gap:20px;--column-gap:20px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-widget-theme-post-title .elementor-heading-title{font-family:var( --e-global-typography-primary-font-family ), Sans-serif;font-weight:var( --e-global-typography-primary-font-weight );color:var( --e-global-color-primary );}.elementor-42925 .elementor-element.elementor-element-b6fb0a3 .elementor-heading-title{font-family:"Roboto", Sans-serif;font-size:16px;font-weight:700;line-height:24px;color:#323E48;}.elementor-widget-post-info .elementor-icon-list-item:not(:last-child):after{border-color:var( --e-global-color-text );}.elementor-widget-post-info .elementor-icon-list-icon i{color:var( --e-global-color-primary );}.elementor-widget-post-info .elementor-icon-list-icon svg{fill:var( --e-global-color-primary );}.elementor-widget-post-info .elementor-icon-list-text, .elementor-widget-post-info .elementor-icon-list-text a{color:var( --e-global-color-secondary );}.elementor-widget-post-info .elementor-icon-list-item{font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-weight:var( --e-global-typography-text-font-weight );line-height:var( --e-global-typography-text-line-height );}.elementor-42925 .elementor-element.elementor-element-22018cb .elementor-icon-list-icon i{color:var( --e-global-color-91c861b );font-size:14px;}.elementor-42925 .elementor-element.elementor-element-22018cb .elementor-icon-list-icon svg{fill:var( --e-global-color-91c861b );--e-icon-list-icon-size:14px;}.elementor-42925 .elementor-element.elementor-element-22018cb .elementor-icon-list-icon{width:14px;}.elementor-42925 .elementor-element.elementor-element-22018cb .elementor-icon-list-text, .elementor-42925 .elementor-element.elementor-element-22018cb .elementor-icon-list-text a{color:#A2A9AD;}.elementor-42925 .elementor-element.elementor-element-22018cb .elementor-icon-list-item{font-family:"Roboto", Sans-serif;font-size:12px;font-weight:400;line-height:1.7em;}@media(min-width:768px){.elementor-42925 .elementor-element.elementor-element-8c4fe94{--width:59%;}}@media(max-width:1024px){.elementor-42925 .elementor-element.elementor-element-8f7a3f6{--gap:20px 20px;--row-gap:20px;--column-gap:20px;}.elementor-42925 .elementor-element.elementor-element-8c4fe94{--gap:20px 20px;--row-gap:20px;--column-gap:20px;}.elementor-widget-image .widget-image-caption{line-height:var( --e-global-typography-text-line-height );}.elementor-42925 .elementor-element.elementor-element-0e49821{--gap:20px 20px;--row-gap:20px;--column-gap:20px;}.elementor-widget-post-info .elementor-icon-list-item{line-height:var( --e-global-typography-text-line-height );}}@media(max-width:767px){.elementor-42925 .elementor-element.elementor-element-8f7a3f6{--gap:10px 10px;--row-gap:10px;--column-gap:10px;}.elementor-42925 .elementor-element.elementor-element-8c4fe94{--width:30%;--gap:10px 10px;--row-gap:10px;--column-gap:10px;}.elementor-widget-image .widget-image-caption{line-height:var( --e-global-typography-text-line-height );}.elementor-42925 .elementor-element.elementor-element-2368ff7{width:auto;max-width:auto;}.elementor-42925 .elementor-element.elementor-element-2368ff7 img{width:140px;}.elementor-42925 .elementor-element.elementor-element-30d743b{width:auto;max-width:auto;}.elementor-42925 .elementor-element.elementor-element-0e49821{--width:63%;--gap:10px 10px;--row-gap:10px;--column-gap:10px;}.elementor-widget-post-info .elementor-icon-list-item{line-height:var( --e-global-typography-text-line-height );}}/* Start custom CSS for shortcode, class: .elementor-element-30d743b */.elementor-42925 .elementor-element.elementor-element-30d743b {
+    display:none;
+}/* End custom CSS */
+/* Start custom CSS for container, class: .elementor-element-8c4fe94 */.elementor-42925 .elementor-element.elementor-element-8c4fe94{
+    overflow:hidden;
+}/* End custom CSS */
+/* Start custom CSS for theme-post-title, class: .elementor-element-b6fb0a3 */.elementor-42925 .elementor-element.elementor-element-b6fb0a3 a {
+    font-weight:700!important;
+}/* End custom CSS */</style>		<div data-elementor-type="loop-item" data-elementor-id="42925" class="elementor elementor-42925 e-loop-item e-loop-item-52777 post-52777 post type-post status-publish format-standard has-post-thumbnail hentry category-sicherheitspolitik-blog category-headlines category-headlines-slider category-news category-sicherheitspolitik-news category-streitkraefte-blog category-streitkraefte-news tag-admiral-jan-christian-kaack tag-deutsche-marine tag-nato tag-ostsee" data-elementor-post-type="elementor_library" data-custom-edit-handle="1">
+			<div class="elementor-element elementor-element-8f7a3f6 e-con-full e-flex e-con e-parent" data-id="8f7a3f6" data-element_type="container">
+		<div class="elementor-element elementor-element-8c4fe94 e-con-full e-flex e-con e-child" data-id="8c4fe94" data-element_type="container">
+				<div class="elementor-element elementor-element-2368ff7 elementor-widget__width-initial module_2_bild_sidebar elementor-widget-mobile__width-auto elementor-widget elementor-widget-image" data-id="2368ff7" data-element_type="widget" data-widget_type="image.default">
+																<a href="https://marineforum.online/en/inspector-kaack-of-the-navy-my-intention-2026/">
+							<img src="/wp-content/uploads/elementor/thumbs/MFO_Header-1-8-ri0uoc70p4vbst2sksdf4dbohmv5hhp1pkqbjmyi9w.jpg" title="MFO_Header" alt="Jan C Kaack" loading="lazy" />								</a>
+															</div>
+				<div class="elementor-element elementor-element-30d743b kategorie-name elementor-widget-mobile__width-auto elementor-widget elementor-widget-shortcode" data-id="30d743b" data-element_type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><a href="https://marineforum.online/en/category/blog/" class="elementor-post-info__terms-list-item">Blog</a></div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-0e49821 e-con-full e-flex e-con e-child" data-id="0e49821" data-element_type="container">
+				<div class="elementor-element elementor-element-b6fb0a3 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading" data-id="b6fb0a3" data-element_type="widget" data-widget_type="theme-post-title.default">
+					<h3 class="elementor-heading-title elementor-size-default"><a href="https://marineforum.online/en/inspector-kaack-of-the-navy-my-intention-2026/">Inspector of the Navy: My intention for 2026</a></h3>				</div>
+				<div class="elementor-element elementor-element-22018cb elementor-widget elementor-widget-post-info" data-id="22018cb" data-element_type="widget" data-widget_type="post-info.default">
+							<ul class="elementor-inline-items elementor-icon-list-items elementor-post-info">
+								<li class="elementor-icon-list-item elementor-repeater-item-abb9235 elementor-inline-item" itemprop="datePublished">
+						<a href="https://marineforum.online/en/2026/01/23/">
+											<span class="elementor-icon-list-icon">
+								<svg aria-hidden="true" class="e-font-icon-svg e-far-clock" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8zm0 448c-110.5 0-200-89.5-200-200S145.5 56 256 56s200 89.5 200 200-89.5 200-200 200zm61.8-104.4l-84.9-61.7c-3.1-2.3-4.9-5.9-4.9-9.7V116c0-6.6 5.4-12 12-12h32c6.6 0 12 5.4 12 12v141.7l66.8 48.6c5.4 3.9 6.5 11.4 2.6 16.8L334.6 349c-3.9 5.3-11.4 6.5-16.8 2.6z"></path></svg>							</span>
+									<span class="elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-date">
+										<time>23 January 2026</time>					</span>
+									</a>
+				</li>
+				</ul>
+						</div>
+				</div>
+				</div>
+				</div>
+				<div data-elementor-type="loop-item" data-elementor-id="42925" class="elementor elementor-42925 e-loop-item e-loop-item-52758 post-52758 post type-post status-publish format-standard has-post-thumbnail hentry category-sicherheitspolitik-news category-headlines category-news tag-falschbeflaggung tag-flaggenhopping tag-flaggenstaaten tag-gambia tag-maritime-sicherheit tag-oeltanker tag-russlandhandel tag-sanktionen tag-schattenflotte tag-schiffsregister" data-elementor-post-type="elementor_library" data-custom-edit-handle="1">
+			<div class="elementor-element elementor-element-8f7a3f6 e-con-full e-flex e-con e-parent" data-id="8f7a3f6" data-element_type="container">
+		<div class="elementor-element elementor-element-8c4fe94 e-con-full e-flex e-con e-child" data-id="8c4fe94" data-element_type="container">
+				<div class="elementor-element elementor-element-2368ff7 elementor-widget__width-initial module_2_bild_sidebar elementor-widget-mobile__width-auto elementor-widget elementor-widget-image" data-id="2368ff7" data-element_type="widget" data-widget_type="image.default">
+																<a href="https://marineforum.online/en/gambia-shadow-fleet-false-flags/">
+							<img src="/wp-content/uploads/elementor/thumbs/MFO_Header-25-rhzc99yimt286kq34h0ov8dhc4tzrlcs149sjdoglg.jpg" title="MFO_Header" alt="Sanctioned tanker &quot;Elegance&quot;, now &quot;Eminent&quot;. Picture: Bundeswehr/Mühe" loading="lazy" />								</a>
+															</div>
+				<div class="elementor-element elementor-element-30d743b kategorie-name elementor-widget-mobile__width-auto elementor-widget elementor-widget-shortcode" data-id="30d743b" data-element_type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><a href="https://marineforum.online/en/category/news/" class="elementor-post-info__terms-list-item">News</a></div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-0e49821 e-con-full e-flex e-con e-child" data-id="0e49821" data-element_type="container">
+				<div class="elementor-element elementor-element-b6fb0a3 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading" data-id="b6fb0a3" data-element_type="widget" data-widget_type="theme-post-title.default">
+					<h3 class="elementor-heading-title elementor-size-default"><a href="https://marineforum.online/en/gambia-shadow-fleet-false-flags/"><span class="mfo-digital-icon-2">
+            <img src="/wp-content/uploads/2020/12/mfo_plus_icon_orange_02_20x18px.svg" 
+                alt="digital+ contribution" 
+                title="marineform digital+ contribution"/>
+        </span>West Africa - When the flag becomes a commodity</a></h3>				</div>
+				<div class="elementor-element elementor-element-22018cb elementor-widget elementor-widget-post-info" data-id="22018cb" data-element_type="widget" data-widget_type="post-info.default">
+							<ul class="elementor-inline-items elementor-icon-list-items elementor-post-info">
+								<li class="elementor-icon-list-item elementor-repeater-item-abb9235 elementor-inline-item" itemprop="datePublished">
+						<a href="https://marineforum.online/en/2026/01/22/">
+											<span class="elementor-icon-list-icon">
+								<svg aria-hidden="true" class="e-font-icon-svg e-far-clock" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8zm0 448c-110.5 0-200-89.5-200-200S145.5 56 256 56s200 89.5 200 200-89.5 200-200 200zm61.8-104.4l-84.9-61.7c-3.1-2.3-4.9-5.9-4.9-9.7V116c0-6.6 5.4-12 12-12h32c6.6 0 12 5.4 12 12v141.7l66.8 48.6c5.4 3.9 6.5 11.4 2.6 16.8L334.6 349c-3.9 5.3-11.4 6.5-16.8 2.6z"></path></svg>							</span>
+									<span class="elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-date">
+										<time>22 January 2026</time>					</span>
+									</a>
+				</li>
+				</ul>
+						</div>
+				</div>
+				</div>
+				</div>
+				<div data-elementor-type="loop-item" data-elementor-id="42925" class="elementor elementor-42925 e-loop-item e-loop-item-52794 post-52794 post type-post status-publish format-standard has-post-thumbnail hentry category-e-paper tag-streitkraefte" data-elementor-post-type="elementor_library" data-custom-edit-handle="1">
+			<div class="elementor-element elementor-element-8f7a3f6 e-con-full e-flex e-con e-parent" data-id="8f7a3f6" data-element_type="container">
+		<div class="elementor-element elementor-element-8c4fe94 e-con-full e-flex e-con e-child" data-id="8c4fe94" data-element_type="container">
+				<div class="elementor-element elementor-element-2368ff7 elementor-widget__width-initial module_2_bild_sidebar elementor-widget-mobile__width-auto elementor-widget elementor-widget-image" data-id="2368ff7" data-element_type="widget" data-widget_type="image.default">
+																<a href="https://marineforum.online/en/marineforum-01-02-2026/">
+							<img src="/wp-content/uploads/elementor/thumbs/mfo_ausgabe_01_02_2026-ri0tibsp8pcyw83mw4mp6gz0onxkghwxln22df8ydg.jpg" title="mfo_ausgabe_01_02_2026" alt="mfo_ausgabe_01_02_2026" loading="lazy" />								</a>
+															</div>
+				<div class="elementor-element elementor-element-30d743b kategorie-name elementor-widget-mobile__width-auto elementor-widget elementor-widget-shortcode" data-id="30d743b" data-element_type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"></div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-0e49821 e-con-full e-flex e-con e-child" data-id="0e49821" data-element_type="container">
+				<div class="elementor-element elementor-element-b6fb0a3 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading" data-id="b6fb0a3" data-element_type="widget" data-widget_type="theme-post-title.default">
+					<h3 class="elementor-heading-title elementor-size-default"><a href="https://marineforum.online/en/marineforum-01-02-2026/"><span class="mfo-digital-icon-2">
+            <img src="/wp-content/uploads/2020/12/mfo_plus_icon_orange_02_20x18px.svg" 
+                alt="digital+ contribution" 
+                title="marineform digital+ contribution"/>
+        </span>marineforum 01/02-2026</a></h3>				</div>
+				<div class="elementor-element elementor-element-22018cb elementor-widget elementor-widget-post-info" data-id="22018cb" data-element_type="widget" data-widget_type="post-info.default">
+							<ul class="elementor-inline-items elementor-icon-list-items elementor-post-info">
+								<li class="elementor-icon-list-item elementor-repeater-item-abb9235 elementor-inline-item" itemprop="datePublished">
+						<a href="https://marineforum.online/en/2026/01/22/">
+											<span class="elementor-icon-list-icon">
+								<svg aria-hidden="true" class="e-font-icon-svg e-far-clock" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8zm0 448c-110.5 0-200-89.5-200-200S145.5 56 256 56s200 89.5 200 200-89.5 200-200 200zm61.8-104.4l-84.9-61.7c-3.1-2.3-4.9-5.9-4.9-9.7V116c0-6.6 5.4-12 12-12h32c6.6 0 12 5.4 12 12v141.7l66.8 48.6c5.4 3.9 6.5 11.4 2.6 16.8L334.6 349c-3.9 5.3-11.4 6.5-16.8 2.6z"></path></svg>							</span>
+									<span class="elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-date">
+										<time>22 January 2026</time>					</span>
+									</a>
+				</li>
+				</ul>
+						</div>
+				</div>
+				</div>
+				</div>
+				<div data-elementor-type="loop-item" data-elementor-id="42925" class="elementor elementor-42925 e-loop-item e-loop-item-52648 post-52648 post type-post status-publish format-standard has-post-thumbnail hentry category-schiffsbau-news category-headlines category-news category-technologie-news tag-bundesverteidigungsminister-pistorius tag-cohere tag-deutsch-kanadische-zusammenarbeit tag-kanadisches-u-boot-programm tag-ki-technologie tag-lieferkette tag-on-bord-informationsmanagement tag-tkms tag-u-boot-technik" data-elementor-post-type="elementor_library" data-custom-edit-handle="1">
+			<div class="elementor-element elementor-element-8f7a3f6 e-con-full e-flex e-con e-parent" data-id="8f7a3f6" data-element_type="container">
+		<div class="elementor-element elementor-element-8c4fe94 e-con-full e-flex e-con e-child" data-id="8c4fe94" data-element_type="container">
+				<div class="elementor-element elementor-element-2368ff7 elementor-widget__width-initial module_2_bild_sidebar elementor-widget-mobile__width-auto elementor-widget elementor-widget-image" data-id="2368ff7" data-element_type="widget" data-widget_type="image.default">
+																<a href="https://marineforum.online/en/ki-for-canadian-u-boat-programme/">
+							<img src="/wp-content/uploads/elementor/thumbs/MFO_Header-1-4-rhqgljezhvu4tscs86u8l64dot0754foj3v5pkbdvo.jpg" title="TKMS Kiel" alt="TKMS Kiel" loading="lazy" />								</a>
+															</div>
+				<div class="elementor-element elementor-element-30d743b kategorie-name elementor-widget-mobile__width-auto elementor-widget elementor-widget-shortcode" data-id="30d743b" data-element_type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><a href="https://marineforum.online/en/category/news/" class="elementor-post-info__terms-list-item">News</a></div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-0e49821 e-con-full e-flex e-con e-child" data-id="0e49821" data-element_type="container">
+				<div class="elementor-element elementor-element-b6fb0a3 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading" data-id="b6fb0a3" data-element_type="widget" data-widget_type="theme-post-title.default">
+					<h3 class="elementor-heading-title elementor-size-default"><a href="https://marineforum.online/en/ki-for-canadian-u-boat-programme/">AI for Canadian submarine programme</a></h3>				</div>
+				<div class="elementor-element elementor-element-22018cb elementor-widget elementor-widget-post-info" data-id="22018cb" data-element_type="widget" data-widget_type="post-info.default">
+							<ul class="elementor-inline-items elementor-icon-list-items elementor-post-info">
+								<li class="elementor-icon-list-item elementor-repeater-item-abb9235 elementor-inline-item" itemprop="datePublished">
+						<a href="https://marineforum.online/en/2026/01/22/">
+											<span class="elementor-icon-list-icon">
+								<svg aria-hidden="true" class="e-font-icon-svg e-far-clock" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8zm0 448c-110.5 0-200-89.5-200-200S145.5 56 256 56s200 89.5 200 200-89.5 200-200 200zm61.8-104.4l-84.9-61.7c-3.1-2.3-4.9-5.9-4.9-9.7V116c0-6.6 5.4-12 12-12h32c6.6 0 12 5.4 12 12v141.7l66.8 48.6c5.4 3.9 6.5 11.4 2.6 16.8L334.6 349c-3.9 5.3-11.4 6.5-16.8 2.6z"></path></svg>							</span>
+									<span class="elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-date">
+										<time>22 January 2026</time>					</span>
+									</a>
+				</li>
+				</ul>
+						</div>
+				</div>
+				</div>
+				</div>
+				<div data-elementor-type="loop-item" data-elementor-id="42925" class="elementor elementor-42925 e-loop-item e-loop-item-52723 post-52723 post type-post status-publish format-standard has-post-thumbnail hentry category-marinen-aus-aller-welt-news category-headlines category-news tag-codlag tag-crew tag-duke-klasse tag-flamant-klasse tag-fs-pluvier tag-hamburger-hafen tag-hms-st-albans tag-landungsbruecken tag-nato-kriegsschiffe tag-open-ship tag-opv-54 tag-steadfast-dart" data-elementor-post-type="elementor_library" data-custom-edit-handle="1">
+			<div class="elementor-element elementor-element-8f7a3f6 e-con-full e-flex e-con e-parent" data-id="8f7a3f6" data-element_type="container">
+		<div class="elementor-element elementor-element-8c4fe94 e-con-full e-flex e-con e-child" data-id="8c4fe94" data-element_type="container">
+				<div class="elementor-element elementor-element-2368ff7 elementor-widget__width-initial module_2_bild_sidebar elementor-widget-mobile__width-auto elementor-widget elementor-widget-image" data-id="2368ff7" data-element_type="widget" data-widget_type="image.default">
+																<a href="https://marineforum.online/en/marine-visit-hamburg-st-albans-pluvier-2026/">
+							<img src="/wp-content/uploads/elementor/thumbs/MFO_Header-1-7-rhz8sra79wls67lf85cw25k8dkkj320v8t36usayv8.jpg" title="MFO_Header" alt="Royal Navy submarine frigate &quot;St Albans&quot; (Type 23). Photo: RN/Crown Copyright" loading="lazy" />								</a>
+															</div>
+				<div class="elementor-element elementor-element-30d743b kategorie-name elementor-widget-mobile__width-auto elementor-widget elementor-widget-shortcode" data-id="30d743b" data-element_type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><a href="https://marineforum.online/en/category/news/" class="elementor-post-info__terms-list-item">News</a></div>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-0e49821 e-con-full e-flex e-con e-child" data-id="0e49821" data-element_type="container">
+				<div class="elementor-element elementor-element-b6fb0a3 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading" data-id="b6fb0a3" data-element_type="widget" data-widget_type="theme-post-title.default">
+					<h3 class="elementor-heading-title elementor-size-default"><a href="https://marineforum.online/en/marine-visit-hamburg-st-albans-pluvier-2026/">Hamburg - First international naval visit in 2026 (Updated)</a></h3>				</div>
+				<div class="elementor-element elementor-element-22018cb elementor-widget elementor-widget-post-info" data-id="22018cb" data-element_type="widget" data-widget_type="post-info.default">
+							<ul class="elementor-inline-items elementor-icon-list-items elementor-post-info">
+								<li class="elementor-icon-list-item elementor-repeater-item-abb9235 elementor-inline-item" itemprop="datePublished">
+						<a href="https://marineforum.online/en/2026/01/21/">
+											<span class="elementor-icon-list-icon">
+								<svg aria-hidden="true" class="e-font-icon-svg e-far-clock" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8zm0 448c-110.5 0-200-89.5-200-200S145.5 56 256 56s200 89.5 200 200-89.5 200-200 200zm61.8-104.4l-84.9-61.7c-3.1-2.3-4.9-5.9-4.9-9.7V116c0-6.6 5.4-12 12-12h32c6.6 0 12 5.4 12 12v141.7l66.8 48.6c5.4 3.9 6.5 11.4 2.6 16.8L334.6 349c-3.9 5.3-11.4 6.5-16.8 2.6z"></path></svg>							</span>
+									<span class="elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-date">
+										<time>21 January 2026</time>					</span>
+									</a>
+				</li>
+				</ul>
+						</div>
+				</div>
+				</div>
+				</div>
+				</div>
+		
+						</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div  class="elementor-element elementor-element-42225b5 e-flex e-con-boxed e-con e-parent" data-id="42225b5" data-element_type="container">
+					<div  class="e-con-inner">
+				<div class="elementor-element elementor-element-13e3ace elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-shortcode" data-id="13e3ace" data-element_type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><!-- Either there are no banners, they are disabled or none qualified for this location! --></div>
+						</div>
+				<div class="elementor-element elementor-element-52bb7da elementor-hidden-mobile elementor-widget elementor-widget-shortcode" data-id="52bb7da" data-element_type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><!-- Error, Ad (n/a) is not available at this time due to schedule/budgeting/geolocation/mobile restrictions! --></div>
+						</div>
+					</div>
+				</div>
+		<div  class="elementor-element elementor-element-b9d96e0 e-flex e-con-boxed e-con e-parent" data-id="b9d96e0" data-element_type="container">
+					<div  class="e-con-inner">
+		<div class="elementor-element elementor-element-d8abdfc e-con-full e-flex e-con e-child" data-id="d8abdfc" data-element_type="container">
+				<div class="elementor-element elementor-element-ed76233 elementor-widget elementor-widget-theme-post-content" data-id="ed76233" data-element_type="widget" data-widget_type="theme-post-content.default">
+					<p><strong>Currently, all Steregushichiy-class corvettes in active service have left the Baltic Sea for operations.</strong>
+<figure id="attachment_45660" aria-describedby="caption-attachment-45660" style="width: 345px" class="wp-caption alignleft"><img fetchpriority="high" decoding="async" class="wp-image-45660" src="/wp-content/uploads/2025/05/RFS-Merkurij-734-a-300x200.jpeg" alt="" width="345" height="230" srcset="/wp-content/uploads/2025/05/RFS-Merkurij-734-a-300x200.jpeg 300w, /wp-content/uploads/2025/05/RFS-Merkurij-734-a-768x512.jpeg 768w, /wp-content/uploads/2025/05/RFS-Merkurij-734-a.jpeg 800w" sizes="(max-width: 345px) 100vw, 345px" /><figcaption id="caption-attachment-45660" class="wp-caption-text">RFS Merkurij 734 Photo: Michael Nitz</figcaption></figure>
+<p>The modified RFS Merkuriy (734), which only entered service in May 2023, left the Baltic Sea for the Skagerrak on 13 May 2025 ahead of the Steregushchiy-class corvette RFS Stoikiy (545), which many observers consider to be a familiar unit assigned to the Baltic Fleet of the Russian Navy.
+<p><strong>"Black Sea" corvette in the Barents Sea !</strong><!-- Either there are no banners, they are disabled or none qualified for this location! -->
+<p>On Thursday, a recent photo was published on social media showing the RFS Merkuriy surprisingly moored in Severomorsk.  A large military floating crane can be seen on the starboard side of the corvette in the online image, operating directly above the ship's VLS. The transfer of the RFS Merkuriy to Severomorsk and the supposed loading of the VLS underlie speculation that the corvette is directly in front of a firing section in the Barents Sea. The ship, which was built at the Severnaya shipyard in St. Petersburg and commissioned in May 2023, was actually intended to join the Russian Navy's Black Sea Fleet. However, due to the closure of the Bosporus to foreign warships, the 104.5 metre long and 2,200 tonne displacement unit has never seen its intended home port of Sevastopol or its main area of operation - the Black Sea.
+<figure id="attachment_45662" aria-describedby="caption-attachment-45662" style="width: 374px" class="wp-caption alignright"><img decoding="async" class="wp-image-45662" src="/wp-content/uploads/2025/05/RFS-Stoikij-545-300x200.jpeg" alt="Corvette RFS Stoikiy , behind it FGS Bad Bramstedt of the Federal Police Sea" width="374" height="249" srcset="/wp-content/uploads/2025/05/RFS-Stoikij-545-300x200.jpeg 300w, /wp-content/uploads/2025/05/RFS-Stoikij-545-1024x683.jpeg 1024w, /wp-content/uploads/2025/05/RFS-Stoikij-545-768x512.jpeg 768w, /wp-content/uploads/2025/05/RFS-Stoikij-545-1536x1024.jpeg 1536w, /wp-content/uploads/2025/05/RFS-Stoikij-545.jpeg 1920w" sizes="(max-width: 374px) 100vw, 374px" /><figcaption id="caption-attachment-45662" class="wp-caption-text">Corvette RFS Stoikiy , behind it FGS Bad Bramstedt of the Federal Police Sea Photo: Michael Nitz</figcaption></figure>
+<p><strong>Completely monitored</strong>
+<p>Just a few days later, on 16 May 2025, the RFS Stoikiy, which entered service almost a decade before the RFS Merkuriy, followed its second-youngest sister ship on its transfer from the central Baltic Sea in the direction of Skagen. The transit of both combat ships through the Danish and German EEZs was closely monitored by the Royal Danish Navy with patrol boats and patrol vessels of the Coast Guard/Federal Police Sea.
+<p>According to observers, the RFS Stoikiy is currently tasked with escorting the Russian "weapon runner" RFS Sparta IV and the fuel tanker General Skobelev. Both ships deployed in the Syria Express left Tartus at the end of April and moved westwards. The Strait of Gibraltar was passed on 16 May 2025. The convoy is currently (23 May 2025, 11:00 a.m.) at Esbjerg; according to AIS data, the RFS Sparta IV intends to reach Kaliningrad on 27 May 2025.
+<figure id="attachment_45661" aria-describedby="caption-attachment-45661" style="width: 300px" class="wp-caption alignleft"><a href="/wp-content/uploads/2025/05/RFS-Stoikij-545-P-525.jpeg"><img decoding="async" class="size-medium wp-image-45661" src="/wp-content/uploads/2025/05/RFS-Stoikij-545-P-525-300x200.jpeg" alt="Corvette RFS Stoikiy , behind it HDMS DNK P 525 of the Danish Navy" width="300" height="200" srcset="/wp-content/uploads/2025/05/RFS-Stoikij-545-P-525-300x200.jpeg 300w, /wp-content/uploads/2025/05/RFS-Stoikij-545-P-525-1024x683.jpeg 1024w, /wp-content/uploads/2025/05/RFS-Stoikij-545-P-525-768x512.jpeg 768w, /wp-content/uploads/2025/05/RFS-Stoikij-545-P-525-1536x1024.jpeg 1536w, /wp-content/uploads/2025/05/RFS-Stoikij-545-P-525.jpeg 1920w" sizes="(max-width: 300px) 100vw, 300px" /></a><figcaption id="caption-attachment-45661" class="wp-caption-text">Corvette RFS Stoikiy , behind it HDMS DNK P 525 of the Danish Navy Photo: Michael Nitz</figcaption></figure>
+<p>On the port side of the corvette RFS Stoikiy (545), the FGS Bad Bramstedt (BP 24) of the Federal Police Sea and the patrol boat HDMS DNK Patrol P 525 of the Royal Danish Navy, which is escorting the Russian battleship, can be seen in the photos.
+<p>Text and photos: Michael Nitz ©naval press service
+<!-- Either there are no banners, they are disabled or none qualified for this location! -->				</div>
+				<div class="elementor-element elementor-element-9db050b elementor-widget elementor-widget-shortcode" data-id="9db050b" data-element_type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><div class="saboxplugin-wrap" itemtype="http://schema.org/Person" itemscope itemprop="author"><div class="saboxplugin-tab"><div class="saboxplugin-gravatar"><img loading="lazy" src="/wp-content/uploads/2020/12/marineforum-autor-bild.jpg" width="100"  height="100" alt="marineforum-author-image" itemprop="image"></div><div class="saboxplugin-authorname"><a href="https://marineforum.online/en/author/marineforum/" class="vcard author" rel="author"><span class="fn">MarineForum</span></a></div><div class="saboxplugin-desc"><div itemprop="description"><p>The magazine MarineForum is published ten times a year. The publication of the Naval Officers' Association (MOV) is published by the German Maritime Institute (DMI). It is independent, non-partisan and is neither directly nor indirectly supported by ministries or other German authorities. This independence gives the magazine the character of a forum in which contradictory opinions are also discussed.</p>
+</div></div><div class="clearfix"></div></div></div></div>
+						</div>
+		<div class="elementor-element elementor-element-5901145 e-con-full e-flex e-con e-child" data-id="5901145" data-element_type="container">
+				<div class="elementor-element elementor-element-aefd14d elementor-widget__width-initial elementor-widget elementor-widget-post-info" data-id="aefd14d" data-element_type="widget" data-widget_type="post-info.default">
+							<ul class="elementor-inline-items elementor-icon-list-items elementor-post-info">
+								<li class="elementor-icon-list-item elementor-repeater-item-e6a9936 elementor-inline-item" itemprop="datePublished">
+						<a href="https://marineforum.online/en/2025/05/23/">
+														<span class="elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-date">
+										<time>23 May 2025</time>					</span>
+									</a>
+				</li>
+				<li class="elementor-icon-list-item elementor-repeater-item-1bda27f elementor-inline-item" itemprop="about">
+										<span class="elementor-icon-list-icon">
+								<svg aria-hidden="true" class="e-font-icon-svg e-fas-tags" viewbox="0 0 640 512" xmlns="http://www.w3.org/2000/svg"><path d="M497.941 225.941L286.059 14.059A48 48 0 0 0 252.118 0H48C21.49 0 0 21.49 0 48v204.118a48 48 0 0 0 14.059 33.941l211.882 211.882c18.744 18.745 49.136 18.746 67.882 0l204.118-204.118c18.745-18.745 18.745-49.137 0-67.882zM112 160c-26.51 0-48-21.49-48-48s21.49-48 48-48 48 21.49 48 48-21.49 48-48 48zm513.941 133.823L421.823 497.941c-18.745 18.745-49.137 18.745-67.882 0l-.36-.36L527.64 323.522c16.999-16.999 26.36-39.6 26.36-63.64s-9.362-46.641-26.36-63.64L331.397 0h48.721a48 48 0 0 1 33.941 14.059l211.882 211.882c18.745 18.745 18.745 49.137 0 67.882z"></path></svg>							</span>
+									<span class="elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-terms">
+										<span class="elementor-post-info__terms-list">
+				<a href="https://marineforum.online/en/category/headlines/" class="elementor-post-info__terms-list-item">Headlines</a>, <a href="https://marineforum.online/en/category/news/marine-news-from-around-the-world/" class="elementor-post-info__terms-list-item">Marines from all over the world</a>, <a href="https://marineforum.online/en/category/news/" class="elementor-post-info__terms-list-item">News</a>, <a href="https://marineforum.online/en/category/news/security-policy-news/" class="elementor-post-info__terms-list-item">Security policy</a>				</span>
+					</span>
+								</li>
+				<li class="elementor-icon-list-item elementor-repeater-item-a7af8a0 elementor-inline-item" itemprop="commentCount">
+						<a href="https://marineforum.online/en/units-of-the-russian-navy-are-currently-showing-brisk-activity/#respond">
+											<span class="elementor-icon-list-icon">
+								<svg aria-hidden="true" class="e-font-icon-svg e-far-comment-dots" viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M144 208c-17.7 0-32 14.3-32 32s14.3 32 32 32 32-14.3 32-32-14.3-32-32-32zm112 0c-17.7 0-32 14.3-32 32s14.3 32 32 32 32-14.3 32-32-14.3-32-32-32zm112 0c-17.7 0-32 14.3-32 32s14.3 32 32 32 32-14.3 32-32-14.3-32-32-32zM256 32C114.6 32 0 125.1 0 240c0 47.6 19.9 91.2 52.9 126.3C38 405.7 7 439.1 6.5 439.5c-6.6 7-8.4 17.2-4.6 26S14.4 480 24 480c61.5 0 110-25.7 139.1-46.3C192 442.8 223.2 448 256 448c141.4 0 256-93.1 256-208S397.4 32 256 32zm0 368c-26.7 0-53.1-4.1-78.4-12.1l-22.7-7.2-19.5 13.8c-14.3 10.1-33.9 21.4-57.5 29 7.3-12.1 14.4-25.7 19.9-40.2l10.6-28.1-20.6-21.8C69.7 314.1 48 282.2 48 240c0-88.2 93.3-160 208-160s208 71.8 208 160-93.3 160-208 160z"></path></svg>							</span>
+									<span class="elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-comments">
+										No Comments					</span>
+									</a>
+				</li>
+				</ul>
+						</div>
+				<div class="elementor-element elementor-element-b7a6208 elementor-widget__width-initial elementor-widget elementor-widget-html" data-id="b7a6208" data-element_type="widget" data-widget_type="html.default">
+					<div class="et_pb_code_inner"><div class="a2a_kit a2a_default_style" a2a_config.icon_color="#0166ff" ;="" style="line-height: 16px;">  <a class="a2a_dd float-right" href="https://www.addtoany.com/share#url=https%3A%2F%2Fmarineforum.online%2Fder-marineforum-kalender-termine%2F&amp;title=Der%20marineforum%20Kalender%3A%20Termine!%20-%20marineforum" target="_blank" rel="noopener noreferrer nofollow">      <img decoding="async" src="/wp-content/uploads/2020/12/mehr-icon.svg" border="0" alt="Share">  </a>  <a class="a2a_button_email float-right" target="_blank" href="/en/#email" rel="nofollow noopener">        <img decoding="async" src="/wp-content/uploads/2020/12/mail-icon-1.svg" border="0" alt="email">    </a>   <a class="a2a_button_linkedin float-right" target="_blank" href="/en/#linkedin" rel="nofollow noopener">        <img decoding="async" src="/wp-content/uploads/2020/12/linkedin-icon-1.svg" border="0" alt="Pinterest">    </a>  	<a class="a2a_button_pinterest float-right" target="_blank" href="/en/#pinterest" rel="nofollow noopener">        <img decoding="async" src="/wp-content/uploads/2020/12/pinterrest-icon.svg" border="0" alt="Pinterest">    </a>   	<a class="a2a_button_twitter float-right" target="_blank" href="/en/#twitter" rel="nofollow noopener">        <img decoding="async" src="/wp-content/uploads/2020/12/twitter-icon-1.svg" border="0" alt="Twitter">    </a>    <a class="a2a_button_facebook float-right" target="_blank" href="/en/#facebook" rel="nofollow noopener">        <img loading="lazy" decoding="async" width="22" height="22" src="/wp-content/uploads/2020/12/facebook-icon-1.svg" border="0" alt="Facebook">    </a><div style="clear: both;"></div></div></div>				</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-219de07 e-con-full e-flex e-con e-child" data-id="219de07" data-element_type="container">
+				<div class="elementor-element elementor-element-4be50db elementor-widget__width-auto elementor-widget elementor-widget-heading" data-id="4be50db" data-element_type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Displays</h2>				</div>
+				<div class="elementor-element elementor-element-2a595e8 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="2a595e8" data-element_type="widget" data-widget_type="divider.default">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				<div class="elementor-element elementor-element-4051e3e elementor-widget elementor-widget-shortcode" data-id="4051e3e" data-element_type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><!-- Error, Ad (n/a) is not available at this time due to schedule/budgeting/geolocation/mobile restrictions! --></div>
+						</div>
+				<div class="elementor-element elementor-element-88c0b3d elementor-widget elementor-widget-shortcode" data-id="88c0b3d" data-element_type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><div class="g g-6"><div class="g-dyn a-73 c-1"><a onclick="dataLayer.push({'event': 'AdRotatePro', 'advert_interaction': 'click', 'advert_name': 'Mittler Report EDD - Medium Rectangle'});" href="https://mittler-report.de/edd-anmeldung/" target="_blank" rel="noopener noreferrer nofollow"><img src="/wp-content/uploads/2025/01/EDD-Banner-deutsch-406-x-338-px.png" /></a><img loading="lazy" class="pixel" style="width:0 !important; height:0 !important;" width="0" height="0" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" onload="dataLayer.push({'event': 'AdRotatePro', 'advert_interaction': 'impression', 'advert_name': 'Mittler Report EDD - Medium Rectangle'});" alt="" /></div></div></div>
+						</div>
+				<div class="elementor-element elementor-element-27acf30 elementor-widget elementor-widget-html" data-id="27acf30" data-element_type="widget" data-widget_type="html.default">
+					<script src="https://defencecareer.de/teaser/2.js"></script> 				</div>
+				</div>
+					</div>
+				</div>
+		<div  class="elementor-element elementor-element-a4589a8 e-flex e-con-boxed e-con e-parent" data-id="a4589a8" data-element_type="container">
+					<div  class="e-con-inner">
+				<div class="elementor-element elementor-element-b4a3738 elementor-widget elementor-widget-post-comments" data-id="b4a3738" data-element_type="widget" data-widget_type="post-comments.theme_comments">
+					<section id="comments" class="comments-area">
+
+	
+		<div id="respond" class="comment-respond">
+		<h2 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="/en/einheiten-der-russischen-marine-zeigen-zur-zeit-rege-aktivitaet/#respond" style="display:none;" data-no-translation="" data-trp-gettext="">Antworten abbrechen</a></small></h2><form action="https://marineforum.online/wp-comments-post.php" method="post" id="commentform" class="comment-form" data-trp-original-action="https://marineforum.online/wp-comments-post.php"><p class="comment-notes"><span id="email-notes" data-no-translation="" data-trp-gettext="">Your email address will not be published.</span> <span class="required-field-message" data-no-translation="" data-trp-gettext="">Erforderliche Felder sind mit <span class="required">*</span> markiert</span></p><p class="comment-form-comment"><label for="comment">Kommentar <span class="required">*</span></label> <textarea id="comment" name="comment" cols="45" rows="8" maxlength="65525" required></textarea></p><p class="comment-form-author"><label for="author">Name <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" autocomplete="name" required /></p>
+<p class="comment-form-email"><label for="email">Email <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" autocomplete="email" required /></p>
+<p class="comment-form-cookies-consent"><input id="wp-comment-cookies-consent" name="wp-comment-cookies-consent" type="checkbox" value="yes" /> <label for="wp-comment-cookies-consent" data-no-translation="" data-trp-gettext="">Save my name, email, and website in this browser for the next time I comment.</label></p>
+<div class="gglcptch gglcptch_v3"><input type="hidden" id="g-recaptcha-response" name="g-recaptcha-response" /><br /><div class="gglcptch_error_text" data-no-translation="" data-trp-gettext="">The reCAPTCHA verification period has expired. Please reload the page.</div></div><p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Post Comment" data-no-translation-value="" /> <input type='hidden' name='comment_post_ID' value='45658' id='comment_post_ID' />
+<input type='hidden' name='comment_parent' id='comment_parent' value='0' />
+</p><input type="hidden" name="trp-form-language" value="en"/></form>	</div><!-- #respond -->
+	
+</section>
+				</div>
+					</div>
+				</div>
+				</div>
+		
+<div id='ncore_ajax_wait'><div id='ncore_ajax_wait_icon'><div id='ncore_ajax_wait_icon_inner'></div></div><div id='ncore_ajax_wait_curtain'></div></div>
+<div id='ncore_ajax_dialog' class='ncore_hidden'></div>
+
+<div style='display: none;'></div>		<footer data-elementor-type="footer" data-elementor-id="42885" class="elementor elementor-42885 elementor-location-footer" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-7baf4f7 e-con-full e-flex e-con e-parent" data-id="7baf4f7" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-8310ce7 e-flex e-con-boxed e-con e-child" data-id="8310ce7" data-element_type="container">
+					<div  class="e-con-inner">
+		<div class="elementor-element elementor-element-527aec1 e-con-full e-flex e-con e-child" data-id="527aec1" data-element_type="container">
+				<div class="elementor-element elementor-element-412a296 elementor-widget elementor-widget-image" data-id="412a296" data-element_type="widget" data-widget_type="image.default">
+																<a href="/en/">
+							<img loading="lazy" width="316" height="138" src="/wp-content/uploads/2020/09/marineforum-logo-footer.jpg" class="attachment-full size-full wp-image-28" alt="marineforum-logo-footer" srcset="/wp-content/uploads/2020/09/marineforum-logo-footer.jpg 316w, /wp-content/uploads/2020/09/marineforum-logo-footer-300x131.jpg 300w, /wp-content/uploads/2020/09/marineforum-logo-footer-200x87.jpg 200w" sizes="(max-width: 316px) 100vw, 316px" />								</a>
+															</div>
+				<div class="elementor-element elementor-element-6affd42 elementor-widget elementor-widget-text-editor" data-id="6affd42" data-element_type="widget" data-widget_type="text-editor.default">
+									<p><span style="color: #c1c5c8;">A brand from</span><br />German Maritime Institute (DMI) e.V.<br />Naval Officers' Association (MOV) e.V.<br />Jadeallee 102, 26382 Wilhelmshaven<br />E-mail: dmi(at)mov-moh.de</p>								</div>
+				</div>
+		<div class="elementor-element elementor-element-7260dd4 e-con-full e-flex e-con e-child" data-id="7260dd4" data-element_type="container">
+				<div class="elementor-element elementor-element-7c43648 elementor-nav-menu--dropdown-none elementor-widget elementor-widget-nav-menu" data-id="7c43648" data-element_type="widget" data-settings="{&quot;layout&quot;:&quot;vertical&quot;,&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&lt;svg aria-hidden=\&quot;true\&quot; class=\&quot;e-font-icon-svg e-fas-caret-down\&quot; viewBox=\&quot;0 0 320 512\&quot; xmlns=\&quot;http:\/\/www.w3.org\/2000\/svg\&quot;&gt;&lt;path d=\&quot;M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\&quot;&gt;&lt;\/path&gt;&lt;\/svg&gt;&quot;,&quot;library&quot;:&quot;fa-solid&quot;}}" data-widget_type="nav-menu.default">
+								<nav aria-label="Menu" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-vertical e--pointer-none">
+				<ul id="menu-1-7c43648" class="elementor-nav-menu sm-vertical"><li class="dynamic-login-logout menu-item menu-item-type-custom menu-item-object-custom menu-item-42896"><a href="#" class="elementor-item elementor-item-anchor">Login</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-42897"><a href="/en/topics/news/" class="elementor-item">News</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-42898"><a href="/en/topics/magazine-2/" class="elementor-item">Magazine</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-42899"><a href="/en/topics/blog/" class="elementor-item">Blog</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-42900"><a href="/en/" class="elementor-item">Home</a></li>
+</ul>			</nav>
+						<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
+				<ul id="menu-2-7c43648" class="elementor-nav-menu sm-vertical"><li class="dynamic-login-logout menu-item menu-item-type-custom menu-item-object-custom menu-item-42896"><a href="#" class="elementor-item elementor-item-anchor" tabindex="-1">Login</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-42897"><a href="/en/topics/news/" class="elementor-item" tabindex="-1">News</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-42898"><a href="/en/topics/magazine-2/" class="elementor-item" tabindex="-1">Magazine</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-42899"><a href="/en/topics/blog/" class="elementor-item" tabindex="-1">Blog</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-42900"><a href="/en/" class="elementor-item" tabindex="-1">Home</a></li>
+</ul>			</nav>
+						</div>
+				<div class="elementor-element elementor-element-6559b5e elementor-nav-menu--dropdown-none elementor-widget elementor-widget-nav-menu" data-id="6559b5e" data-element_type="widget" data-settings="{&quot;layout&quot;:&quot;vertical&quot;,&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&lt;svg aria-hidden=\&quot;true\&quot; class=\&quot;e-font-icon-svg e-fas-caret-down\&quot; viewBox=\&quot;0 0 320 512\&quot; xmlns=\&quot;http:\/\/www.w3.org\/2000\/svg\&quot;&gt;&lt;path d=\&quot;M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\&quot;&gt;&lt;\/path&gt;&lt;\/svg&gt;&quot;,&quot;library&quot;:&quot;fa-solid&quot;}}" data-widget_type="nav-menu.default">
+								<nav aria-label="Menu" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-vertical e--pointer-none">
+				<ul id="menu-1-6559b5e" class="elementor-nav-menu sm-vertical"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-42890"><a href="https://marineforum.online/en/info-pages/media-data/" class="elementor-item">Media data</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1342"><a href="https://marineforum.online/en/info-pages/imprint/" class="elementor-item">Imprint</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1343"><a href="https://marineforum.online/en/info-pages/data-protection/" class="elementor-item">Data protection</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1341"><a href="https://marineforum.online/en/info-pages/contact/" class="elementor-item">Contact us</a></li>
+</ul>			</nav>
+						<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
+				<ul id="menu-2-6559b5e" class="elementor-nav-menu sm-vertical"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-42890"><a href="https://marineforum.online/en/info-pages/media-data/" class="elementor-item" tabindex="-1">Media data</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1342"><a href="https://marineforum.online/en/info-pages/imprint/" class="elementor-item" tabindex="-1">Imprint</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1343"><a href="https://marineforum.online/en/info-pages/data-protection/" class="elementor-item" tabindex="-1">Data protection</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1341"><a href="https://marineforum.online/en/info-pages/contact/" class="elementor-item" tabindex="-1">Contact us</a></li>
+</ul>			</nav>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-b75df94 e-con-full e-flex e-con e-child" data-id="b75df94" data-element_type="container">
+				<div class="elementor-element elementor-element-148187e elementor-shape-circle elementor-grid-5 e-grid-align-right elementor-widget elementor-widget-social-icons" data-id="148187e" data-element_type="widget" data-widget_type="social-icons.default">
+							<div class="elementor-social-icons-wrapper elementor-grid" role="list">
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-facebook-f elementor-repeater-item-e1fdbcb" href="https://www.facebook.com/marineforumonlinenews/" target="_blank" rel="noopener noreferrer nofollow">
+						<span class="elementor-screen-only">Facebook-f</span>
+						<svg aria-hidden="true" class="e-font-icon-svg e-fab-facebook-f" viewbox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"></path></svg>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-67d198f" href="https://www.instagram.com/marineforum.online/" target="_blank" rel="noopener noreferrer nofollow">
+						<span class="elementor-screen-only">Instagram</span>
+						<svg aria-hidden="true" class="e-font-icon-svg e-fab-instagram" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-linkedin-in elementor-repeater-item-ac2a2d2" href="https://www.linkedin.com/company/marineforumonline" target="_blank" rel="noopener noreferrer nofollow">
+						<span class="elementor-screen-only">Linkedin-in</span>
+						<svg aria-hidden="true" class="e-font-icon-svg e-fab-linkedin-in" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-repeater-item-0c1becb" href="https://www.youtube.com/channel/UCzs3ZuXtC4yQ34O04QdQyRQ" target="_blank" rel="noopener noreferrer nofollow">
+						<span class="elementor-screen-only">Youtube</span>
+						<svg aria-hidden="true" class="e-font-icon-svg e-fab-youtube" viewbox="0 0 576 512" xmlns="http://www.w3.org/2000/svg"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"></path></svg>					</a>
+				</span>
+					</div>
+						</div>
+				<div class="elementor-element elementor-element-8062cce elementor-widget elementor-widget-heading" data-id="8062cce" data-element_type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Subscribe to our newsletter</h2>				</div>
+				<div class="elementor-element elementor-element-7fe13cb cleverreach-anmeldung elementor-widget elementor-widget-html" data-id="7fe13cb" data-element_type="widget" data-widget_type="html.default">
+					<form class="layout_form cr_form cr_font" action="https://seu.cleverreach.com/f/276034-151957/wcs/" method="post" target="_blank">	<div class="cr_body cr_page cr_font formbox">		<div class="editable_content" style="text-align:left;">			<div id="3450959" rel="email" class="cr_ipe_item ui-sortable musthave" style="margin-bottom:15px;">				<input id="text3450959888" name="email" value="" type="text" style="width:100%;" placeholder="Enter your e-mail address*"/>			</div>			<span class="pflichtfeld-text">*Mandatory field</span>			<div class="checkbox-container">			<input id="checkbox1" class="datenschutz-checkbox cr_ipe_checkbox" value="Ich habe die Datenschutzerklärung zur Kenntnis genommen." type="checkbox" name="392147[]"/><label for="checkbox1"></label><span class="datenschutz-checkbox-text">I have the <a href="/en/info-pages/data-protection/" target="new" rel="noopener noreferrer">Privacy policy</a> noted*.</span>			</div>			<button type="submit" class="mfo-button-weiss" style="float:right;margin-top:25px!important;">Sending</button>		 </div>      </div> </form>				</div>
+				</div>
+					</div>
+				</div>
+				</div>
+				</footer>
+		
+<template id="tp-language" data-tp-language="en_GB"></template><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/en\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/hello-theme-child-master\/*","\/wp-content\/themes\/hello-elementor\/*","\/en\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<div style='display: none;'></div><script type="text/html" id='tmpl-upload-preview'>
+    <div class="fpsm-file-preview-row">
+    <span class="fpsm-file-preview-column"><img src="{{data.media_url}}"/></span>
+    <span class="fpsm-file-preview-column">{{data.media_name}}</span>
+    <span class="fpsm-file-preview-column">{{data.media_size}}</span>
+    <span class="fpsm-file-preview-column"><input type="button" class="fpsm-media-delete-button" data-media-id='{{data.media_id}}' data-media-key='{{data.media_key}}' value="<trp-gettext data-trpgettextoriginal=69>Delete</trp-gettext>"/></span>
+</div></script><input type="hidden" id="owf_inbox_ajax_nonce" name="owf_inbox_ajax_nonce" value="c1c618d45c" /><input type="hidden" name="_wp_http_referer" value="/en/einheiten-der-russischen-marine-zeigen-zur-zeit-rege-aktivitaet/" /><input type="hidden" id="owf_claim_process_ajax_nonce" name="owf_claim_process_ajax_nonce" value="380c02b356" /><input type="hidden" name="_wp_http_referer" value="/en/einheiten-der-russischen-marine-zeigen-zur-zeit-rege-aktivitaet/" />        <div id="trp-floater-ls" onclick="" data-no-translation class="trp-language-switcher-container trp-floater-ls-names trp-bottom-right trp-color-dark flags-full-names" >
+            <div  id="trp-floater-ls-current-language" class="trp-with-flags">
+
+                <a href="#" class="trp-floater-ls-disabled-language trp-ls-disabled-language" onclick="event.preventDefault()">
+					<img loading="lazy" class="trp-flag-image" src="/wp-content/plugins/translatepress-multilingual/assets/images/flags/en_GB.png" width="18" height="12" alt="en_GB" title="English">English				</a>
+
+            </div>
+            <div id="trp-floater-ls-language-list" class="trp-with-flags" >
+
+                <div  class="trp-language-wrap trp-language-wrap-bottom">                    <a href="https://marineforum.online/einheiten-der-russischen-marine-zeigen-zur-zeit-rege-aktivitaet/"
+                         title="German">
+          						  <img loading="lazy" class="trp-flag-image" src="/wp-content/plugins/translatepress-multilingual/assets/images/flags/de_DE.png" width="18" height="12" alt="de_DE" title="German">German					          </a>
+                <a href="#" class="trp-floater-ls-disabled-language trp-ls-disabled-language" onclick="event.preventDefault()"><img loading="lazy" class="trp-flag-image" src="/wp-content/plugins/translatepress-multilingual/assets/images/flags/en_GB.png" width="18" height="12" alt="en_GB" title="English">English</a></div>            </div>
+        </div>
+
+        <script type="text/javascript">
+        document.addEventListener('DOMContentLoaded', function() {
+            var moderationMessage = document.querySelector('.moderation');
+            if (moderationMessage && moderationMessage.textContent.includes('Modertaion')) {
+                moderationMessage.textContent = moderationMessage.textContent.replace('Modertaion', 'Moderation');
+            }
+        });
+    </script>
+    		<div data-elementor-type="popup" data-elementor-id="42869" class="elementor elementor-42869 elementor-location-popup" data-elementor-settings="{&quot;entrance_animation&quot;:&quot;fadeIn&quot;,&quot;exit_animation&quot;:&quot;fadeIn&quot;,&quot;avoid_multiple_popups&quot;:&quot;yes&quot;,&quot;entrance_animation_duration&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:1.2,&quot;sizes&quot;:[]},&quot;a11y_navigation&quot;:&quot;yes&quot;,&quot;timing&quot;:[]}" data-elementor-post-type="elementor_library">
+			<div  class="elementor-element elementor-element-6142d55 e-flex e-con-boxed e-con e-parent" data-id="6142d55" data-element_type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-efe1fc3 elementor-widget elementor-widget-search" data-id="efe1fc3" data-element_type="widget" data-settings="{&quot;submit_trigger&quot;:&quot;click_submit&quot;,&quot;pagination_type_options&quot;:&quot;none&quot;}" data-widget_type="search.default">
+							<search class="e-search hidden" role="search">
+			<form class="e-search-form" action="https://marineforum.online/en/" method="get" data-trp-original-action="https://marineforum.online/en">
+
+				
+				<label class="e-search-label" for="search-efe1fc3">
+					<span class="elementor-screen-only">
+						Suche					</span>
+									</label>
+
+				<div class="e-search-input-wrapper">
+					<input id="search-efe1fc3" placeholder="What are you looking for?" class="e-search-input" type="search" name="s" value="" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results-efe1fc3" aria-haspopup="listbox">
+															<output id="results-efe1fc3" class="e-search-results-container hide-loader" aria-live="polite" aria-atomic="true" aria-label="Ergebnisse für Suche" tabindex="0" data-no-translation-aria-label="">
+						<div class="e-search-results"></div>
+											</output>
+									</div>
+				
+				
+				<button class="e-search-submit" type="submit">
+					
+										<span class="">
+						Search					</span>
+									</button>
+				<input type="hidden" name="e_search_props" value="efe1fc3-42869">
+			<input type="hidden" name="trp-form-language" value="en"/></form>
+		</search>
+						</div>
+					</div>
+				</div>
+				</div>
+					<script>
+				const lazyloadRunObserver = () => {
+					const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+					const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+						entries.forEach( ( entry ) => {
+							if ( entry.isIntersecting ) {
+								let lazyloadBackground = entry.target;
+								if( lazyloadBackground ) {
+									lazyloadBackground.classList.add( 'e-lazyloaded' );
+								}
+								lazyloadBackgroundObserver.unobserve( entry.target );
+							}
+						});
+					}, { rootMargin: '200px 0px 200px 0px' } );
+					lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+						lazyloadBackgroundObserver.observe( lazyloadBackground );
+					} );
+				};
+				const events = [
+					'DOMContentLoaded',
+					'elementor/lazyload/observe',
+				];
+				events.forEach( ( event ) => {
+					document.addEventListener( event, lazyloadRunObserver );
+				} );
+			</script>
+			<link rel='stylesheet' id='fpsm-style-css' href='/wp-content/plugins/frontend-post-submission-manager/assets/css/fpsm-frontend-style.css?ver=1.2.3' media='all' />
+<link rel='stylesheet' id='fpsm-fonts-css' href='/wp-content/plugins/frontend-post-submission-manager/assets/font-face/NunitoSans/stylesheet.css?ver=1.2.3' media='all' />
+<link rel='stylesheet' id='gglcptch-css' href='/wp-content/plugins/google-captcha/css/gglcptch.css?ver=1.84' media='all' />
+<link rel='stylesheet' id='elementor-post-42869-css' href='/wp-content/uploads/elementor/css/post-42869.css?ver=1766396030' media='all' />
+<link rel='stylesheet' id='widget-search-css' href='/wp-content/plugins/elementor-pro/assets/css/widget-search.min.css?ver=3.32.2' media='all' />
+<link rel='stylesheet' id='e-animation-fadeIn-css' href='/wp-content/plugins/elementor/assets/lib/animations/styles/fadeIn.min.css?ver=3.32.4' media='all' />
+<link rel='stylesheet' id='e-popup-css' href='/wp-content/plugins/elementor-pro/assets/css/conditionals/popup.min.css?ver=3.32.2' media='all' />
+<script id="trp-dynamic-translator-js-extra">
+var trp_data = {"trp_custom_ajax_url":"\/wp-content\/plugins\/translatepress-multilingual\/includes\/trp-ajax.php","trp_wp_ajax_url":"https:\/\/marineforum.online\/wp-admin\/admin-ajax.php","trp_language_to_query":"en_GB","trp_original_language":"de_DE","trp_current_language":"en_GB","trp_skip_selectors":["[data-no-translation]","[data-no-dynamic-translation]","[data-trp-translate-id-innertext]","script","style","head","trp-span","translate-press","[data-trp-translate-id]","[data-trpgettextoriginal]","[data-trp-post-slug]"],"trp_base_selectors":["data-trp-translate-id","data-trpgettextoriginal","data-trp-post-slug"],"trp_attributes_selectors":{"text":{"accessor":"outertext","attribute":false},"block":{"accessor":"innertext","attribute":false},"image_src":{"selector":"img[src]","accessor":"src","attribute":true},"submit":{"selector":"input[type='submit'],input[type='button'], input[type='reset']","accessor":"value","attribute":true},"placeholder":{"selector":"input[placeholder],textarea[placeholder]","accessor":"placeholder","attribute":true},"title":{"selector":"[title]","accessor":"title","attribute":true},"a_href":{"selector":"a[href]","accessor":"href","attribute":true},"button":{"accessor":"outertext","attribute":false},"option":{"accessor":"innertext","attribute":false},"aria_label":{"selector":"[aria-label]","accessor":"aria-label","attribute":true},"video_src":{"selector":"video[src]","accessor":"src","attribute":true},"video_poster":{"selector":"video[poster]","accessor":"poster","attribute":true},"video_source_src":{"selector":"video source[src]","accessor":"src","attribute":true},"audio_src":{"selector":"audio[src]","accessor":"src","attribute":true},"audio_source_src":{"selector":"audio source[src]","accessor":"src","attribute":true},"picture_image_src":{"selector":"picture image[src]","accessor":"src","attribute":true},"picture_source_srcset":{"selector":"picture source[srcset]","accessor":"srcset","attribute":true},"image_alt":{"selector":"img[alt]","accessor":"alt","attribute":true},"meta_desc":{"selector":"meta[name=\"description\"],meta[property=\"og:title\"],meta[property=\"og:description\"],meta[property=\"og:site_name\"],meta[property=\"og:image:alt\"],meta[name=\"twitter:title\"],meta[name=\"twitter:description\"],meta[name=\"twitter:image:alt\"],meta[name=\"DC.Title\"],meta[name=\"DC.Description\"],meta[property=\"article:section\"],meta[property=\"article:tag\"]","accessor":"content","attribute":true},"page_title":{"selector":"title","accessor":"innertext","attribute":false},"meta_desc_img":{"selector":"meta[property=\"og:image\"],meta[property=\"og:image:secure_url\"],meta[name=\"twitter:image\"]","accessor":"content","attribute":true}},"trp_attributes_accessors":["outertext","innertext","src","value","placeholder","title","href","aria-label","poster","srcset","alt","content"],"gettranslationsnonceregular":"41a4289d02","showdynamiccontentbeforetranslation":"1","skip_strings_from_dynamic_translation":[],"skip_strings_from_dynamic_translation_for_substrings":{"href":["amazon-adsystem","googleads","g.doubleclick"]},"duplicate_detections_allowed":"100","trp_translate_numerals_opt":"no","trp_no_auto_translation_selectors":["[data-no-auto-translation]"]};
+</script>
+<script src="/wp-content/plugins/translatepress-multilingual/assets/js/trp-translate-dom-changes.js?ver=2.10.6" id="trp-dynamic-translator-js"></script>
+<script src="/wp-content/plugins/digimember/webinc/js/user.js?ver=3.9.2" id="digimember_js_0-js"></script>
+<script src="/wp-content/plugins/digimember/webinc/js/../packages/dm-frontend.6816c86373a73fb102a9.js?ver=3.9.2" id="digimember_js_1-js"></script>
+<script id="rocket-browser-checker-js-after">
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+</script>
+<script id="rocket-preload-links-js-extra">
+var RocketPreloadLinksConfig = {"excludeUris":"\/en(\/(?:.+\/)?feed(?:\/(?:.+\/?)?)?$|\/(?:.+\/)?embed\/|\/(index.php\/)?(.*)wp-json(\/.*|$))|\/refer\/|\/go\/|\/recommend\/|\/recommends\/","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php|html|htm","siteUrl":"https:\/\/marineforum.online\/en","onHoverDelay":"100","rateThrottle":"3"};
+</script>
+<script id="rocket-preload-links-js-after">
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch",value:function(t,e,n){var i=this,r=setTimeout(function(){if(r=null,0===i.numOnHover)setTimeout(function(){return i.numOnHover=0},1e3);else if(i.numOnHover>i.config.rateThrottle)return;i.numOnHover++,i._addPrefetchLink(e)},this.config.onHoverDelay);t.addEventListener(n,function e(){t.removeEventListener(n,e,{passive:!0}),null!==r&&(clearTimeout(r),r=null)},{passive:!0})}},{key:"_addPrefetchLink",value:function(i){return this.prefetched.add(i.href),new Promise(function(e,t){var n=document.createElement("link");n.rel="prefetch",n.href=i.href,n.onload=e,n.onerror=t,document.head.appendChild(n)}).catch(function(){})}},{key:"_prepareUrl",value:function(e){if(null===e||"object"!==(void 0===e?"undefined":r(e))||!1 in e||-1===["http:","https:"].indexOf(e.protocol))return null;var t=e.href.substring(0,this.config.siteUrl.length),n=this._getPathname(e.href,t),i={original:e.href,protocol:e.protocol,origin:t,pathname:n,href:t+n};return this._isLinkOk(i)?i:null}},{key:"_getPathname",value:function(e,t){var n=t?e.substring(this.config.siteUrl.length):e;return n.startsWith("/")||(n="/"+n),this._shouldAddTrailingSlash(n)?n+"/":n}},{key:"_shouldAddTrailingSlash",value:function(e){return this.config.usesTrailingSlash&&!e.endsWith("/")&&!this.regex.fileExt.test(e)}},{key:"_isLinkOk",value:function(e){return null!==e&&"object"===(void 0===e?"undefined":r(e))&&(!this.prefetched.has(e.href)&&e.origin===this.config.siteUrl&&-1===e.href.indexOf("?")&&-1===e.href.indexOf("#")&&!this.regex.excludeUris.test(e.href)&&!this.regex.images.test(e.href))}}],[{key:"run",value:function(){"undefined"!=typeof RocketPreloadLinksConfig&&new n(new RocketBrowserCompatibilityChecker({capture:!0,passive:!0}),RocketPreloadLinksConfig).init()}}]),n}();t.run();
+}());
+</script>
+<script src="/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.4.4" id="hello-theme-frontend-js"></script>
+<script src="/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1" id="smartmenus-js"></script>
+<script src="/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.32.4" id="elementor-webpack-runtime-js"></script>
+<script src="/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.32.4" id="elementor-frontend-modules-js"></script>
+<script src="https://marineforum.online/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3" id="jquery-ui-core-js"></script>
+<script id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"<trp-gettext data-trpgettextoriginal=3416>Share on Facebook<\/trp-gettext>","shareOnTwitter":"<trp-gettext data-trpgettextoriginal=3417>Share on Twitter<\/trp-gettext>","pinIt":"<trp-gettext data-trpgettextoriginal=3418>Pin it<\/trp-gettext>","download":"<trp-gettext data-trpgettextoriginal=3419>Download<\/trp-gettext>","downloadImage":"<trp-gettext data-trpgettextoriginal=3420>Download image<\/trp-gettext>","fullscreen":"<trp-gettext data-trpgettextoriginal=3421>Fullscreen<\/trp-gettext>","zoom":"<trp-gettext data-trpgettextoriginal=3422>Zoom<\/trp-gettext>","share":"<trp-gettext data-trpgettextoriginal=3423>Share<\/trp-gettext>","playVideo":"<trp-gettext data-trpgettextoriginal=3424>Play Video<\/trp-gettext>","previous":"<trp-gettext data-trpgettextoriginal=3425>Previous<\/trp-gettext>","next":"<trp-gettext data-trpgettextoriginal=3426>Next<\/trp-gettext>","close":"<trp-gettext data-trpgettextoriginal=3208>Close<\/trp-gettext>","a11yCarouselPrevSlideMessage":"<trp-gettext data-trpgettextoriginal=3427>Previous slide<\/trp-gettext>","a11yCarouselNextSlideMessage":"<trp-gettext data-trpgettextoriginal=3428>Next slide<\/trp-gettext>","a11yCarouselFirstSlideMessage":"<trp-gettext data-trpgettextoriginal=3429>This is the first slide<\/trp-gettext>","a11yCarouselLastSlideMessage":"<trp-gettext data-trpgettextoriginal=3430>This is the last slide<\/trp-gettext>","a11yCarouselPaginationBulletMessage":"<trp-gettext data-trpgettextoriginal=3431>Go to slide<\/trp-gettext>"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},
+"hasCustomBreakpoints":false},"version":"3.32.4","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"nested-elements":true,"home_screen":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"cloud-library":true,"e_opt_in_v4_page":true,"mega-menu":true,"e_pro_variables":true},"urls":{"assets":"\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/marineforum.online\/wp-admin\/admin-ajax.php","uploadUrl":"\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"5e7f2f599e"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"title","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":45658,"title":"Einheiten%20der%20russischen%20Marine%20zeigen%20zur%20Zeit%20rege%20Aktivit%C3%A4t%20-%20marineforum","excerpt":"","featuredImage":"\/wp-content\/uploads\/2025\/05\/MFO-Header-Beitrag_kritis_header-\u2013-5-2.jpg"}};
+</script>
+<script src="/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.32.4" id="elementor-frontend-js"></script>
+<script src="https://marineforum.online/wp-includes/js/imagesloaded.min.js?ver=5.0.0" id="imagesloaded-js"></script>
+<script src="/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.2" id="swv-js"></script>
+<script id="contact-form-7-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "contact-form-7", {"translation-revision-date":"2024-05-21 11:58:24+0000","generator":"GlotPress\/4.0.1","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n != 1;","lang":"en_GB"},"Error:":["Error:"]}},"comment":{"reference":"includes\/js\/index.js"}} );
+</script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/marineforum.online\/en\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    },
+    "cached": 1
+};
+</script>
+<script src="/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.2" id="contact-form-7-js"></script>
+<script id="wpcf7cf-scripts-js-extra">
+var wpcf7cf_global_settings = {"ajaxurl":"https:\/\/marineforum.online\/wp-admin\/admin-ajax.php"};
+</script>
+<script src="/wp-content/plugins/cf7-conditional-fields/js/scripts.js?ver=2.6.4" id="wpcf7cf-scripts-js"></script>
+<script src="https://www.google.com/recaptcha/api.js?render=6Lcob-8rAAAAAGzuhxgPWcxtCLzrcnmHwu-cHxfN&amp;ver=3.0" id="google-recaptcha-js"></script>
+<script src="https://marineforum.online/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0" id="wp-polyfill-js"></script>
+<script id="wpcf7-recaptcha-js-before">
+var wpcf7_recaptcha = {
+    "sitekey": "6Lcob-8rAAAAAGzuhxgPWcxtCLzrcnmHwu-cHxfN",
+    "actions": {
+        "homepage": "homepage",
+        "contactform": "contactform"
+    }
+};
+</script>
+<script src="/wp-content/plugins/contact-form-7/modules/recaptcha/index.js?ver=6.1.2" id="wpcf7-recaptcha-js"></script>
+<script id="cf7mls-js-extra">
+var cf7mls_object = {"ajax_url":"https:\/\/marineforum.online\/en\/wp-json\/","is_rtl":"","disable_submit":"true","cf7mls_error_message":"","scroll_step":"true","scroll_first_error":"true","disable_enter_key":"false","check_step_before_submit":"true"};
+</script>
+<script src="/wp-content/plugins/cf7-multi-step/assets/frontend/js/cf7mls.js?ver=2.7.9" id="cf7mls-js"></script>
+<script src="https://marineforum.online/wp-includes/js/comment-reply.min.js?ver=e3cd82a97f384a70af0ba596f91d0cde" id="comment-reply-js" async data-wp-strategy="async"></script>
+<script src="/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.32.2" id="elementor-pro-webpack-runtime-js"></script>
+<script id="elementor-pro-frontend-js-before">
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/marineforum.online\/wp-admin\/admin-ajax.php","nonce":"b0748f87fc","urls":{"assets":"\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/marineforum.online\/en\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":true},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},
+"facebook_sdk":{"lang":"en_GB","app_id":""},"lottie":{"defaultAnimationUrl":"\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+</script>
+<script src="/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=3.32.2" id="elementor-pro-frontend-js"></script>
+<script src="/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=3.32.2" id="pro-elements-handlers-js"></script>
+<script data-cfasync="false" async="async" defer="defer" src="https://www.google.com/recaptcha/api.js?render=6LeoYAsaAAAAALq5LRuPRRPefpxwTRg074bNys1l" id="gglcptch_api-js"></script>
+<script id="gglcptch_script-js-extra">
+var gglcptch = {"options":{"version":"v3","sitekey":"6LeoYAsaAAAAALq5LRuPRRPefpxwTRg074bNys1l","error":"<strong><trp-gettext data-trpgettextoriginal=549>Warning<\/trp-gettext><\/strong>:&nbsp;<trp-gettext data-trpgettextoriginal=556>More than one reCAPTCHA has been found in the current form. Please remove all unnecessary reCAPTCHA fields to make it work properly.<\/trp-gettext>","disable":0},"vars":{"visibility":false}};
+</script>
+<script src="/wp-content/plugins/google-captcha/js/script.js?ver=1.84" id="gglcptch_script-js"></script>
+
+</body>
+</html>
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me -->

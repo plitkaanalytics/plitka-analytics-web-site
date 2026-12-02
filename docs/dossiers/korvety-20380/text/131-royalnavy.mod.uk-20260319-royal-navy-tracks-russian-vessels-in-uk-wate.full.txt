@@ -1,0 +1,81 @@
+URL:         https://www.royalnavy.mod.uk/news/2026/march/19/20260319-royal-navy-tracks-russian-vessels-in-uk-waters
+Кінцевий:    https://www.royalnavy.mod.uk/news/2026/march/19/20260319-royal-navy-tracks-russian-vessels-in-uk-waters
+Заголовок:   Royal Navy tracks Russian vessels in UK waters
+Дата публ.:  2026-03-19
+Завантажено: 2026-11-25 09:20 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 136199
+Оригінал:    raw/131-royalnavy.mod.uk-20260319-royal-navy-tracks-russian-vessels-in-uk-wate.html
+sha256:      24ae3538a2d62e3798495f9563d7b999de8bff7072d4a7945309e433ede9c9b5
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 6
+==============================================================================
+Royal Navy tracks Russian vessels in UK waters
+Thank you for visiting the Royal Navy website. Help us improve your experience by
+Currently serving in the Royal Navy or Royal Marines? Or have a friend or loved one who is?
+Sign up to the Royal Navy Forum today and take part in our online community.
+Find the contacts you need for recruitment, media enquiries and more.
+International Defence Training
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Royal Navy tracks Russian vessels in UK waters
+Skip to content
+Recruiting now.
+Explore navy careers
+Recruiting now.
+Explore navy careers
+Royal Navy News
+/
+Fighting arms
+/
+Surface Fleet
+Royal Navy tracks Russian vessels in UK waters
+19 March 2026
+Topic
+:
+Fighting arms
+Surface Fleet
+A Royal Navy warship and helicopter have completed a focused 48-hour operation monitoring Russian activity in UK waters as part of coordinated NATO efforts.
+Portsmouth-based HMS Mersey and a Wildcat helicopter from 815 Naval Air Squadron were dispatched to report on the movements of Russian Steregushchiy-class frigate RFN Soobrazitelny and sanctioned oil tanker MV Anatoly Kolodkin.
+Patrol ship Mersey and the Yeovilton-based Wildcat kept close watch, utilising powerful radars and sensors to gather valuable intelligence, as the two Russian vessels sailed westward through the English Channel.
+The two Russian ships separated at the western end of the Channel, with the Royal Navy tracking Soobrazitelny back eastwards through the Channel as the Anatoly Kolodkin continued to sail into the Atlantic.
+Commanding Officer of HMS Mersey, Lieutenant Commander Dan Wardle, said: “This operation provides a clear example of Mersey’s readiness and operational capability in monitoring Russian vessel movements through our waters.
+“Our coordination with allied forces further amplifies our situational awareness and response capacity, ensuring we are able to safeguard the integrity of our maritime environment.”
+Fleet Commander Vice-Admiral Steve Moorhouse added: “In an increasingly contested and uncertain world, the work of HMS Mersey and 815 Naval Air Squadron is another example of the Royal Navy’s enduring commitment to protecting UK home waters.”
+This latest operation comes two weeks after Royal Navy shadowed two sanctioned Russian cargo ships and their escorting warships in UK waters as part of a concentrated NATO effort from the Mediterranean to the North Sea.
+Russian Navy Ropucha-class landing ship Aleksandr Otrakovsky and merchant vessel Sparta IV were tracked in the first operation, which began with HMS Cutlass of the Royal Navy’s Gibraltar Squadron intercepting the Russians in the Gibraltar Strait before HMS Tyne and a Wildcat helicopter tracked them in the Channel and North Sea.
+Just 48 hours later, Tyne and a Wildcat were activated again to track another Russian Ropucha-class warship, Aleksandr Shabalin, and cargo vessel MV Sabetta as they sailed westward through the English Channel.
+Related news
+Navy News
+Direct from the front-line, the official newspaper of the Royal Navy, Navy News, brings you the latest news, features and award winning photos every month.
+Read or Subscribe
+Thank you for visiting the Royal Navy website. Help us improve your experience by
+taking our quick survey
+.
+Follow Royal Navy
+Forum
+Currently serving in the Royal Navy or Royal Marines? Or have a friend or loved one who is?
+Sign up to the Royal Navy Forum today and take part in our online community.
+Register now
+|
+Login
+Contact
+Find the contacts you need for recruitment, media enquiries and more.
+Contact us
+Useful Links
+International Defence Training
+Media Centre
+Public relations
+Resources & Information
+©
+Crown copyright
+Accessibility
+Privacy
+Cookies
+Terms and Conditions
+Recently viewed
+Levels/Roles

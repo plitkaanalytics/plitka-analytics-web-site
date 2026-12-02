@@ -1,0 +1,400 @@
+URL:         https://tass.com/defense/2058211
+Кінцевий:    https://tass.com/defense/2058211
+Заголовок:   Russian Pacific Fleet corvette Gremyashchy concludes business call at Brunei
+Дата публ.:  2025-12-13
+Завантажено: 2026-11-25 09:25 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 154928
+Оригінал:    raw/171-tass.com-2058211.html
+sha256:      fa9b31b4de502ca24b6341f1bc2e580e215365dd482e050111d675bc206efcdf
+Витяг:       bs4-full
+
+==============================================================================
+Russian Pacific Fleet corvette Gremyashchy concludes business call at Brunei -  Military & Defense - TASS
+russian news agency
+RU
+Search
+Sections
+Close
+Economy
+Sports
+Culture
+Close
+Russian Politics & Diplomacy
+Russian Politics & Diplomacy
+Into section →
+FOREIGN POLICY
+DOMESTIC POLICY
+World
+World
+Into section →
+Business & Economy
+Business & Economy
+Into section →
+Oil & gas industry
+Internet & Telecom
+Trade & Cooperation
+Transport
+Military & Defense
+Military & Defense
+Into section →
+Science & Space
+Science & Space
+Into section →
+Emergencies
+Emergencies
+Into section →
+Society & Culture
+Society & Culture
+Into section →
+Press Review
+Press Review
+Into section →
+Sports
+Sports
+Into section →
+Special projects
+TASS
+Agency
+TASS today
+History
+Management
+Contacts
+Projects & Services
+TASS-PHOTO
+NEWS TERMINAL
+Personal data processing policy TASS
+Press Releases
+Privacy Policy​ tass.com
+Terms of use
+ANTI-Corruption
+Subscribe
+Social Media
+Telegram
+Subscriptions
+RSS
+Advertising
+Contacts
+{{dayPoint.date | date : 'd MMMM yyyy'}}
+{{newsPoint.date * 1000 | date : 'HH:mm'}} {{newsPoint.mark}}
+{{newsPoint.title}}
+{{newsPoint.title+ ' '}}
+{{newsPoint.subtitle}}
+All news
+Russian Pacific Fleet corvette Gremyashchy concludes business call at Brunei
+During its long-distance deployment, the corvette Gremyashchy took part in the Russia-Myanmar naval maneuvers Marumex 2025
+MOSCOW, December 13. /TASS/. The Russian Pacific Fleet’s corvette Gremyashchy has concluded its business call at Brunei, the Pacific Fleet’s press office reported.
+"The crew of the corvette Gremyashchy of the Russian Navy has concluded the program of its stay at the port of Muara in Brunei Darussalam," the press office said in a statement.
+During its stay at the port, the corvette hosted tours on its board for the staff of the Russian embassy and Bruneian Navy personnel, it specified.
+"Russian Navy sailors visited memorable and cultural sites and took part in friendly sports competitions with Bruneian personnel," the press office said.
+During its long-distance deployment, the corvette Gremyashchy took part in the Russia-Myanmar naval maneuvers Marumex 2025 and made calls at the ports of Vietnam, Thailand, Indonesia, Bangladesh and Sri Lanka.
+The Project 20385 lead corvette Gremyashchy was built at the Severnaya Verf Shipyard in St. Petersburg in northwestern Russia. The Russian Navy’s St. Andrew’s flag was hoisted aboard the corvette Gremyashchy in December 2020. The warship arrived at the Pacific Fleet’s main naval base together with the submarines Petropavlovsk-Kamchatsky and Volkhov on November 30, 2021.
+Military operation in Ukraine
+Russian forces hit power substations, enterprise in Chernigov Region in overnight strikes
+Power has been almost entirely cut off in the Kiev-controlled city of Zaporozhye
+Read more
+At least 11 hurt in Houthi attack on Riyadh financial center skyscraper
+According to Saudi Civil Defense, among those injured are two Saudi nationals and nine foreigners
+Read more
+Extra-regional countries wage proxy war against Pakistan using Afghans — ambassador
+Pakistani Ambassador to Russia Faisal Niaz Tirmiz said that Afghanistan is being used by certain forces to destabilize Pakistan
+Read more
+China launches Shenzhou-24 spacecraft with two taikonauts, one Pakistani astronaut
+He is accompanied by his Chinese colleagues, Tang Hongbo and Wu Yi
+Read more
+Power infrastructure in four regions damaged by Ukrainian strikes in past week — diplomat
+A driver of the Khersonenergo power supply company was killed in a Ukrainian strike that targeted his service vehicle
+Read more
+US diplomats can't take unlimited short-term business trips to Russia anymore, says Lavrov
+Lavrov explained that in addition to its regular diplomatic employees stationed in Russia, the US sends several hundred people annually "for short-term business trips"
+Read more
+Iran determined to break blockade — Nationals Security Council chief
+Trump and his defeated team’s plans to blockade Iran are as illusional and futile as their failed war strategy
+Read more
+NATO rejects idea of pulling back to 1997 borders — secretary general
+Mark Rutte said that such proposals are not acceptable
+Read more
+Ukrainian strikes on Russia in past week leave 65 civilians dead — diplomat
+The vast majority of the victims were wounded as a result of drone attacks
+Read more
+Lukashenko says ready to accompany Zelensky to talks with Putin in Russia
+The Belarusian president believes a meeting like this would be productive
+Read more
+Expert describes Paris’ promise to supply Kiev with 100 Rafale fighter jets as unrealistic
+Xavier Moreau cited the head of Dassault Aviation, who said the company had not received an order for these aircraft
+Read more
+Russian Foreign Ministry on E3 representatives' visit preparations, security principles
+Russian Deputy Foreign Minister Sergey Ryabkov emphasized that Moscow considers the principle of equal and indivisible security for all a key requirement in its contacts with the European Union and NATO
+Read more
+Mexican president asks China's Xi to send giant panda to her country
+Claudia Sheinbaum pointed out that China had sent two giant pandas to Mexico in 1975
+Read more
+Trump says US could acquire stake in Nvidia
+According to the newspaper, Donald Trump emphasized the importance of Nvidia’s AI developments for the United States
+Read more
+Zelensky ungrateful for peace efforts, escalates conflict — special envoy
+Kirill Dmitriev commented on a report that the head of Kiev regime plans to urge the Democratic-controlled US Congress to step up pressure on Russia if US President Donald Trump fails to help end the Ukraine conflict by the end of the year
+Read more
+Putin convenes meeting of fuel and energy commission
+According to the Kremlin's website, the last time Putin presided over a meeting was in 2018
+Read more
+Israeli defense minister accuses Iran of developing chemical weapons to attack his country
+Israel Katz noted that Israel will not let Iran acquire this potential
+Read more
+Russian minister welcomes Brunei sultan on arrival in Moscow
+Russian President Vladimir Putin and the sultan are scheduled to hold talks on November 25
+Read more
+Zelensky’s Ukraine is like Orwell’s '1984' — former spokeswoman
+According to Yulia Mendel, Vladimir Zelensky wants Ukrainians to volunteer to die at the frontline while his inner circle continues to amass staggering wealth
+Read more
+Lavrov to attend joint meeting of Russian, Belarusian foreign ministries boards in Gomel
+The upcoming meeting will review the implementation of the 2024-2026 program of coordinated foreign policy actions by the states party to the Treaty on the Establishment of the Union State, Maria Zakharova said
+Read more
+EU financial system approaching critical threshold — European Commission
+European Commissioner for Economy Valdis Dombrovskis noted that the Union’s public finances "are not moving in the right direction" and have reached a "critical juncture"
+Read more
+Putin to hold talks with sultan of Brunei on Wednesday
+Following the talks, the two leaders will adopt a joint declaration
+Read more
+Houthis claim attack on oil refinery in Saudi Arabia
+The Houthis also attacked the financial district in the Saudi capital Riyadh
+Read more
+Italian deputy prime minister calls EU sanctions against Russia illogical
+Matteo Salvini also pointed to the irrationality of the ban on purchasing Russian gas
+Read more
+Russia develops drone detector capable of capturing UAV video at distance of 1,000 m
+According to Ildar Almazov, founder of Drone Defense, the drone detector can run continuously for seven hours
+Read more
+Deliveries of BrahMos cruise missiles promote India’s regional influence — TV
+The BrahMos missile has found buyers in three Southeast Asian countries
+Read more
+Italian deputy PM voices concern over Ukrainian attack on Libyan port
+Matteo Salvini also expressed support for the difficult peace process in Libya
+Read more
+Construction of railway under Trump Route project in Armenia to begin in 2027
+Preparatory work is currently underway in the area
+Read more
+Belarus to conduct exercises on suppressing mass unrest
+The exercises involve personnel and service members from the Interior Ministry’s internal troops, as well as representatives from other security agencies and government authorities
+Read more
+Germany may use EU sanctions to bar Russians from IIHF World Championship
+According to the agency: "The proposal would prohibit athletes from competing under the Russian flag within the EU."
+Read more
+Opposition calls on Hungarian PM to tell Zelensky about Budapest’s neutrality
+Peter Magyar is holding his first full-scale meeting with Zelensky in Ukraine’s Transcarpathian city of Uzhgorod
+Read more
+Power outages threaten water supplies in Ukrainian cities, lawmaker says
+Ukraine has faced power supply problems since late 2025 following extensive damage to its energy infrastructure
+Read more
+Putin orders to strengthen protection of Russian fuel and energy assets
+The Russian leader discussed required measures to enhance security of oil refineries with members of fuel and energy sector commission
+Read more
+Russia so far sees no added value in EU participation in Ukraine talks — Kremlin
+The date for holding the talks has not been set yet, Dmitry Peskov added
+Read more
+Washington administration debates targeting Iran’s leaders — TV
+According to the sources, officials who support the proposal argue it could allow US President Donald Trump to end the war
+Read more
+Russian embassy refutes MI5’s allegations about Russia’s plans to attack UK
+Earlier on Tuesday, MI5 and the Ministry of Defense called on British defense companies supplying their products to Ukraine to be prepared for alleged potential acts of sabotage by Moscow
+Read more
+Norwegian defense chief urges Kiev to respect international law after ship attack
+Tore Sandvik said that Ukraine should respect the need for stability in Norway's near areas
+Read more
+Germany to allocate over 4 billion euro for purchases of Patriot missiles
+The base contract stipulates the purchase of at least 480 units, with deliveries due from 2030 to late 2033
+Read more
+Russian Finance Ministry to hold federal loan bonds auctions on November 25
+Bids for the auctions can be submitted via the Moscow Exchange or the St. Petersburg Currency Exchange
+Read more
+Russia seeks sustainable peace in Ukraine conflict — Kremlin spokesman
+According to Dmitry Peskov, The Ukraine process is currently on hold
+Read more
+Svod system data can be used to train military AIs — deputy defense chief
+According to Dmitry Shcherbinin, everything received from external sources and everything generated during processing is stored
+Read more
+Kiev produces, uses prohibited mines in breach of its commitments — organization
+According to the document, the Ukrainian military used drone-dropped and artillery-dropped antipersonnel landmines
+Read more
+Russian forces liberate Barvinovka community in Zaporozhye Region over past day
+The Ukrainian army lost roughly 1,110 troops in battles with Russian forces in all the frontline areas over the past 24 hours
+Read more
+Rostec’s anti-drone ammunition extensively used in special military op
+They are designed to engage small drones, the state corporation noted
+Read more
+Gasoline prices stabilized, Putin says
+Russian companies hold leading positions in global energy markets, the president stressed
+Read more
+Sports officials aware of damage caused by Europe’s policy — Russian lawmaker
+Svetlana Zhurova warned that European countries would not be able to host tournaments in the future if Russian athletes were not allowed to compete
+Read more
+Five servicemen killed in Turkish military helicopter crash
+The aircraft involved was an AS-532 helicopter, a model widely used by the Turkish Air Force
+Read more
+Russia’s latest Citadel systems prove effective in defending oil refineries — Rostec CEO
+Unfortunately, companies and other customers have not yet shown much interest in purchasing this equipment, Sergey Chemezov said
+Read more
+Europe's value-add in Ukraine talks, Trump-Xi-Putin outcomes: Kremlin’s statements
+There is no date for the next round of trilateral talks in Abu Dhabi, Dmitry Peskov stressed
+Read more
+United Kingdom rejects resumption of high-level dialogue with Russia
+Foreign Secretary Ed Miliband said that the UK wanted to participate in negotiations on Ukraine and the European security architecture
+Read more
+Russia leads in availability of energy resources for superintelligence — Dmitriev
+CEO of the Russian Direct Investment Fund noted that Russia has the cheapest and most abundant energy sources in the world for SI. Bottleneck solved
+Read more
+Russian aircraft breach no international rules in flight over Sea of Japan — embassy
+The Russian side emphasized that Seoul had unilaterally established the Korea Air Defense Identification Zone, which means this does not impose any legal obligations on aircraft from other countries
+Read more
+Putin urges to respond to gasoline supply and demand ratio
+According to the Russian leader, the current situation in the petroleum products market remains challenging
+Read more
+Ukraine to begin producing strike drones in UK — Defense Ministry
+The agreement was reached during British Defense Secretary Wes Streeting’s visit to Ukraine
+Read more
+Pillars of international security remain relevant despite technological changes — Nebenzya
+Permanent Representative of Russia to the United Nations opined that no form of artificial intelligence can replace people "in building bridges, establishing trust and engaging directly with the parties to a conflict"
+Read more
+Patriot missiles to be supplied exclusively to US military in next two years — analyst
+Igor Korotchenko added that European NATO countries also cannot arrange large-scale deliveries of such missiles to Kiev, as this would weaken their own air defense capabilities
+Read more
+Drone attack leaves one killed, causes blackouts in Samara Region as Russia downs 305 UAVs
+More than 145 Ukrainian drones were destroyed over the Samara Region overnight
+Read more
+State Duma passes federal budget for 2027-2029
+According to the law, budget expenditures will amount to $593 bln in 2027, while revenues will total $527 bln
+Read more
+Military helicopter crashes in Turkey, search and rescue effort under way
+There is no information yet regarding casualties or the number of crew members on board
+Read more
+Russia to supply Afghanistan with $200 mln worth of goods
+Head of the Business Council for Cooperation with Afghanistan under the Russian Chamber of Commerce and Industry Dmitry Antonov emphasized that agreements were reached during the Russian-Afghan business forum in Kabul
+Read more
+Netherlands wants no part in Ukrainian conflict — defense minister
+She made the statement amid speculations regarding the potential role of employees of Dutch arms maker Destinus in attacks that targeted the territory of Russia
+Read more
+Adopted measures helped to stabilize Russian fuel market — Putin
+The Russian side has never restricted its fuel deliveries anywhere, the president noted
+Read more
+'Flying' sniper rifle designed to counter drones successfully passes tests
+Aiming is performed using machine vision, which enables the system to automatically lock onto the target
+Read more
+Russian army to develop its own tech expertise — deputy defense minister
+Dmitry Shcherbinin noted that it is neither possible nor necessary to cover every single area
+Read more
+Illegal alien from Venezuela arrested in US for calls to assassinate President Trump
+Hector Alejandro Mujica-Hernandez distributed stickers displaying rhetoric supporting the assassination of Donald Trump, the US Department of Homeland Security said
+Read more
+Over 30 Ukrainian drones taken down over Russian regions during day
+The Ukrainian UAVs were intercepted over seven Russian regions
+Read more
+Tehran starts work on Middle East's longest metro line
+The line will have 38 stations
+Read more
+Seven EU states call for denying entry visas for Russian athletes
+The European Commission received the corresponding letter from Denmark, Latvia, Lithuania, Poland, Finland, Sweden, and Estonia
+Read more
+Pakistan aims to finalize FTA with EAEU by June 30, 2027 — ambassador
+The Islamic Republic’s Ambassador to Russia Faisal Niaz Tirmizi pointed out that negotiations on concluding an agreement will begin on January 1
+Read more
+Latvian charge d'affaires summoned to Russian Foreign Ministry
+Ramona Krasovska was explained the essence of the problems that arise in the context of Latvia's ultimatum to terminate employment relations with locally recruited employees of the social security department at the consular department of the Russian embassy in Riga
+Read more
+Press review: Russia eyes US contacts at G20 as EU rejects security dialogue proposals
+Top stories from the Russian press on Tuesday, November 24th
+Read more
+Svod, Delta systems have different characteristics — Russian Defense Ministry
+The primary differences lie in the quantity and quality of data sources, the speed of data processing, and the availability and speed of communications
+Read more
+Kiev attacks in Libya, Gulf of Finland unlikely without Euro-Atlantic forces — portal
+The portal cited unconfirmed information claiming that participants in a November 19 meeting of the "coalition of the willing" in Berlin had approved a "plan for new provocations" against Russia
+Read more
+Kiev does not stop strikes against Russian fuel and energy sector facilities — Putin
+The main task for the domestic fuel market is to ensure stability of supplies and provide for guaranteed fuel deliveries to consumers, the head of state said
+Read more
+Putin recalls diesel deal with Trump in context of Russia’s fuel and energy policy
+The head of state noted that "an import damper mechanism has been introduced, and exchange trading quotas for gasoline and diesel sales have been adjusted"
+Read more
+Russia to cooperate with predictable partners in energy sector
+The Russian leader stressed the need to build up capabilities of the transport infrastructure in Siberia and the Far East
+Read more
+Trump orders federal executions to be expedited
+The US president also sharply criticized California Governor Gavin Newsom for his decision earlier this month to commute the death sentences of all 548 inmates on the state’s death row to life in prison
+Read more
+Citizen's disapproval for Merz reaches whopping 88% — poll
+Thus, 88% of those polled said they are dissatisfied with Merz’s performance, a 2 p.p. increase from last week
+Read more
+Particular attention to be paid to oil refining development in Eastern Russia — Putin
+According to the Russian leader, special attention is required to the buildup of industrial capabilities of the region
+Read more
+Russia-China-US trilateral dialogue may evolve into separate format — Russian expert
+According to Dmitry Novikov, it will be yet another important mechanism for coordinating positions and exercising global governance in certain areas
+Read more
+Israel's Netanyahu stands in way of Trump's Gaza peace plan — US official
+"If Netanyahu no longer wishes to continue on with President Trump's plan, then he should let the President know that directly," Josh Gruenbaum stated
+Read more
+Russia’s Svod system keeps troops informed — deputy defense minister
+According to Dmitry Shcherbinin, information and technology support centers have been deployed within the troop formations to manage the Svod software and infrastructure and coordinate with the developers
+Read more
+Austrian opposition slams EU’s actions against Russia as totalitarian
+According to Herbert Kickl, after the economic war against Russia "turned into a disaster and backfired on European citizens," Brussels is "resorting to a cancel culture at the state level"
+Read more
+Zelensky says Pentagon holding up delivery of 48 Patriot missiles
+Kiev has repeatedly complained about shortages of interceptor missiles for air defense systems
+Read more
+OPCW Executive Council now one-third controlled by allied bloc — Russian envoy
+According to Vladimir Tarabrin, the outcome of the elections to the council made it clear that the group of countries bound by bloc discipline and driven by political motives "is capable of changing the provisions of the Chemical Weapons Convention as it wishes"
+Read more
+Hungary agrees to open final chapters of Ukraine’s EU accession talks — Magyar
+At the same time, Hungarian Prime Minister stressed that "accession to the European Union must be based on an assessment of actual achievements, and this is an incredibly difficult path"
+Read more
+Dmitriev describes Trump team’s peacemaking efforts as vital
+Russia’s Special Presidential Envoy commented on Donald Trump thanking his wife Melania for her peacemaking efforts on Ukraine
+Read more
+Crew of vessel attacked by drones in Gulf of Finland returns to Russia
+There were no casualties
+Read more
+Kiev, NATO brought Russia to nuclear threshold, but Moscow weighs all factors — Medvedev
+According to the Russian Security Council Deputy Chairman, Vladimir Putin "is always guided by a comprehensive analysis"
+Read more
+Insidious actors trying to undermine stability in Belarus — Security Council
+According to Alexander Volfovich, the destructive forces seek to use various methods, including soft power, to return to Belarus and do everything possible to overthrow the government, particularly through the use of military force
+Read more
+Russia has everything to produce AI solutions of global level — PM
+Mikhail Mishustin said that Russia has a complete technological chain for creating large generative models, including without borrowing even open-source components
+Read more
+Medvedev cites grounds for Russia’s preemptive nuclear strike
+According to the Russian Security Council Deputy Chairman, the state nuclear policy effectively provides for a preemptive nuclear strike if the very existence of Russia is threatened
+Read more
+Board of Peace seeks Russia’s support for Gaza settlement — representative
+According to Nikolay Mladenov, his talks with Russian Foreign Minister Sergey Lavrov centered on three main priorities for the Gaza settlement
+Read more
+Former Ukrainian intelligence officer sentenced to 13 years in Rostov-on-Don for spying
+The defendant engaged in espionage within the Rostov Region between 2016 and 2018
+Read more
+Ukraine uses AI to interfere with Russian military systems — Russian official
+Speaking about the Russian military's Svod system, Russian Deputy Defense Minister Dmitry Shcherbinin pointed out that the next goal was to scale it
+Read more
+Bank of Russia set dollar rate at 82.89 rubles for October 21
+The official yuan rate was set at 12.2767 rubles
+Read more
+Trump laughs after hearing Zelensky’s statement on timeline for ending conflict — NYP
+The US president said that he is not under a timeline
+Read more
+Russia to respond to Ukrainian strikes — Putin
+The actions of escalating strikes against the Russian energy infrastructure from the Kiev side are incapable of inflicting critical damage to Russia, the head of state emphasized
+Read more
+Russia welcomes Tajikistan’s decision to withdraw from ICC’s Rome Statute
+An increasing number of countries are choosing to distance themselves from an institution whose reputation and impartiality are seriously in doubt, the Russian Foreign Ministry’s legal department said
+Read more
+Kushner considers Zelensky’s negotiation style counterproductive — magazine
+When Jared Kushner previously informed a Ukrainian delegation visiting Miami that Donald Trump was going to take Russian President Vladimir Putin’s offer of diesel fuel for sanctions relief, Vladimir Zelensky immediately protested that he was being victimized
+Read more
+China’s Shenzhou-24 spacecraft successfully enters orbit
+According to the mission plan, in three and a half hours, Shenzhou-24 will perform a rapid autonomous rendezvous and docking with the station’s core module
+Read more
+TASS today
+Advertising
+Terms of use
+Contacts
+© TASS, Russian news agency (The Mass Media Registration Certificate No. 03247 was issued on April 2, 1999 by the State Press Committees of the Russian Federation). Some publications may contain information not suitable for users under 16 years of age.
+Recommendation technologies are used on the information resource

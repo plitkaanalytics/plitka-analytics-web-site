@@ -1,0 +1,12 @@
+URL:         https://www.gazeta.ru/army/2016/07/15/9693095.shtml
+Кінцевий:    https://www.gazeta.ru/auth/sso.shtml?origin=/army/2016/07/15/9693095.shtml
+Заголовок:   Document
+Дата публ.:  не вказана на сторінці
+Завантажено: 2026-11-24 08:24 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 3978
+Оригінал:    raw/14-gazeta.ru-9693095.shtml.html
+sha256:      f36ddbdec312fdc3818c941d6ab2c615327baa18dc4fe0adf4144c32ba5bb346
+Витяг:       bs4-full
+
+==============================================================================
+Document

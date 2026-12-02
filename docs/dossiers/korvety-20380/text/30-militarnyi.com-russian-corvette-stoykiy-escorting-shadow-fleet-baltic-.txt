@@ -1,0 +1,51 @@
+URL:         https://militarnyi.com/en/news/russian-corvette-stoykiy-escorting-shadow-fleet-baltic-sea/
+Кінцевий:    https://militarnyi.com/en/news/russian-corvette-stoykiy-escorting-shadow-fleet-baltic-sea/
+Заголовок:   Russian Corvette Stoykiy Began Escorting Shadow Fleet Convoys from the Baltic Sea
+Дата публ.:  2026-11-09
+Завантажено: 2026-11-24 08:24 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 244903
+Оригінал:    raw/30-militarnyi.com-russian-corvette-stoykiy-escorting-shadow-fleet-baltic-.html
+sha256:      0b9492f46a477a4430c659320f2e1ae6dcef342fc511ac2c265e224c262b874d
+Витяг:       trafilatura
+
+==============================================================================
+The Project 20380 corvette Stoykiy of the Russian Federation’s Baltic Fleet was deployed to escort several consecutive convoys of Russian cargo ships leaving the Baltic Sea.
+
+OSINT analysts [Russian Forces Spotter](https://x.com/tiafarris10/status/2119704516517904587) and [Massimo Frantarelli](https://x.com/MrFrantarelli/status/2116882206811369732) reported this.
+
+On November 1, the corvette with hull number 545 was spotted passing through the Danish straits alongside the cargo ships ANASTASIIA and ASCALON, as well as the Project 160 medium ocean-going tanker Elnya.
+
+This group departed from the Russian naval base in Baltiysk, Kaliningrad region, where military equipment had previously been observed being loaded onto civilian vessels.
+
+After the first convoy passed through, the Stoykiy returned to the Baltic Sea. Specifically, on November 3, the ship was spotted traveling eastward through the Fehmarn Belt.
+
+As early as November 7, the corvette was spotted again while passing through the Great Belt, accompanied by the cargo ship LADY D.
+
+According to OSINT researchers, the second convoy also included the ships LADY R and MAIA-1, which were traveling from the Baltic Sea toward the Danish straits.
+
+In Sentinel-1 satellite images from November 8, researchers identified a group of three cargo ships and another vessel that was traveling without its AIS transponder activated. This was likely the corvette Stoykiy.
+
+At the same time, the Danish patrol ship HDMS Rota (P525) was in the area where the Russian vessels were passing and was monitoring their movements.
+
+As of November 6, the first convoy—consisting of the ANASTASIIA and the ASCALON—was already approaching the western exit of the English Channel, heading toward the Atlantic Ocean.
+
+The final destinations of both convoys are currently unknown. Analysts speculate that the ships may be transporting cargo to supply Russian military units in Libya or other African countries.
+
+On October 28, Militarnyi [reported](https://militarnyi.com/en/news/military-equipment-loading-spotted-on-another-ship-in-kaliningrad-region/) on preparations for a large convoy carrying military equipment at the Baltiysk naval base. In satellite images from October 15 to 23, researchers observed armored vehicles and logistics trucks being loaded onto the ships ASCALON, LADY D, ANASTASIIA, and LADY R.
+
+These vessels have previously transported Russian military cargo abroad. In particular, in September, a Russian convoy carrying military equipment—which included the ANASTASIIA—[arrived](https://militarnyi.com/en/news/new-russian-convoy-arrives-in-libya-carrying-military-equipment/) in Libya.
+
+Popular
+
+                Підтримати нас можна через:
+
+Приват: **5169 3351 0164 7408**  PayPal - [[email protected]](/cdn-cgi/l/email-protection)   Стати нашим патроном за лінком ⬇
+
+Subscribe to our newsletter
+
+    or on ours [Telegram](https://t.me/milinua)
+  
+
+Thank you!!
+
+You are subscribed to our newsletter

@@ -1,0 +1,34 @@
+URL:         https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2022/russian-corvette-provorny-previously-damaged-gets-new-stealth-infrastructure
+Кінцевий:    https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2022/russian-corvette-provorny-previously-damaged-gets-new-stealth-infrastructure
+Заголовок:   Russian corvette Provorny previously damaged gets new stealth infrastr
+Дата публ.:  2022-11-16
+Завантажено: 2026-11-25 08:33 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 126437
+Оригінал:    raw/99-armyrecognition.com-russian-corvette-provorny-previously-damaged-gets-.html
+sha256:      6fc6b437bdf9f285c2182c6b2672098694e8fcf4b246c9ebdd3dcd155a987535
+Витяг:       trafilatura
+
+==============================================================================
+### Breaking news
+
+# Russian corvette Provorny previously damaged gets new stealth infrastructure.
+
+[2022](/archives/archives-naval-defense/naval-defense-2022)
+
+According to information published by Tass on November 16, 2022, the Project 20385 corvette Provorny, which was damaged by fire in a shipyard, received a new stealth superstructure, CEO of Sredne-Nevsky Shipyard Vladimir Seredokho.**Follow Navy Recognition on Google News at this link**
+
+**  Fire at the Severnaya Verf shipyard. (Picture source: Tass)**
+
+The Provorny caught fire on December 17, 2021. The blaze damaged the hull, but only the superstructure had to be replaced.
+
+**About the corvette**
+
+Provornyy is a Gremyashchiy-class corvette of the Russian Navy. She was laid down on 25 July 2013, and launched in November 2019 by Severnaya Verf in Saint Petersburg.
+
+The Gremyashchiy class, Russian designation Project 20385, is an update of the Steregushchiy-class corvettes of the Russian Navy. This follow-on project was designed by the Almaz Central Marine Design Bureau in Saint Petersburg. The first ship was laid down on 26 May 2011 and the official laying down ceremony took place on 1 February 2012.
+
+Project 20385 differs from its predecessor by greater dimensions and displacement. They have a steel hull and composite superstructure, with a bulbous bow and nine watertight subdivisions.
+
+Compared with the Soobrazitelny, Boikiy, Sovershennyy and Stoikiy ships, which are fitted with Redut air defense VLS system of 12 launchers on the bow, these new ships are equipped with a UKSK VLS system comprising eight launchers for either Kalibr, Oniks or Zircon anti-ship/cruise missiles. The Redut VLS system with 16 launchers has been placed on the stern.
+
+Another difference is the lack of the aft mast above the helicopter hangar, and single integrated mainmast that no longer includes separate open shelves for artillery and navigation radars.

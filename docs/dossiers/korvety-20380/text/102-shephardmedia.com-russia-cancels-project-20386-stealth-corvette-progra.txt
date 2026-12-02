@@ -1,0 +1,47 @@
+URL:         https://www.shephardmedia.com/news/naval-warfare/russia-cancels-project-20386-stealth-corvette-programme/
+Кінцевий:    https://www.shephardmedia.com/news/naval-warfare/russia-cancels-project-20386-stealth-corvette-programme/
+Заголовок:   Russia Cancels Project 20386 Stealth Corvette Programme
+Дата публ.:  2023-07-07
+Завантажено: 2026-11-25 08:33 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 181320
+Оригінал:    raw/102-shephardmedia.com-russia-cancels-project-20386-stealth-corvette-progra.html
+sha256:      f206d9cfbd599aadef59d1388820f61dd4f489fb596d7b10d45fd5e70f1c7a3c
+Витяг:       trafilatura
+
+==============================================================================
+# Russia Cancels Project 20386 Stealth Corvette Programme
+
+Moscow has reportedly cancelled its Project 20386 stealth corvette programme, according to Russian state news agency TASS.
+
+The news agency reported that a defence industry source said no more ships of the class would be laid down, and that the lead ship would be the only vessel of the type.
+
+The lead ship, the source added, would not enter service in its current form but rather eventually enter service in a ‘modified form’.
+
+#### Related Articles
+
+[Supplying F-16 jets to Ukraine won’t win the war, but adds new causes of concern for Russia](https://www.shephardmedia.com/news/air-warfare/supplying-f-16-jets-to-ukraine-wont-win-the-war-but-adds-new-causes-of-concern-for-russia/)
+
+[British Army exploring tech lessons from Ukraine](https://www.shephardmedia.com/news/landwarfareintl/british-army-exploring-tech-lessons-from-ukraine/)
+
+[US pushes Japan to provide 155mm ammo for Ukraine](https://www.shephardmedia.com/news/landwarfareintl/us-pushes-japan-to-provide-155mm-ammo-for-ukraine/)
+
+The *Merkuriy*-class (Project 20386) multipurpose corvettes were developed by the Almaz Design Bureau as a follow-on variant to the *Steregushchiy*-class (Project 20380).
+
+According to* Shephard Defence Insight*, Project 20386, while a follow-on to the *Steregushchiy*-class, features a fundamentally new superstructure made from polymeric composite materials.
+
+The corvette’s armament would have consisted of two four-cell 3S-24 inclined launchers with the Kh-35 Uran (SS-N-25 Switchblade) ASMs or containerised launchers for the Kalibr missiles.
+
+#### Related Programmes in Defence Insight
+
+[Merkuriy Class (Project 20386)](https://plus.shephardmedia.com/programmes/detail/project-20386/)
+
+#### Related Equipment in Defence Insight
+
+### More from Naval Warfare
+
+- 
+                [All paths lead to autonomy: what Euronaval’s uncrewed market is telling us](https://www.shephardmedia.com/news/naval-warfare/all-paths-lead-to-autonomy-what-euronavals-uncrewed-market-is-telling-us/)At Euronaval, exhibitors argued that navies are buying uncrewed vessels now, starting with mine countermeasures and surveillance. 
+- 
+                [Who commands the uncrewed systems when the mothership goes down?](https://www.shephardmedia.com/news/naval-warfare/who-commands-the-uncrewed-systems-when-the-mothership-goes-down/)In October 2026, the US Navy sent an uncrewed surface vessel to sea with a carrier strike group for the first time. It is a step forward for hybrid operations, but it raises an awkward question: what happens to the drones if the ship controlling them is lost? 
+- 
+                [Greece’s $8.1 billion naval pipeline signals opportunities beyond frigates](https://www.shephardmedia.com/news/naval-warfare/greece-8-1-billion-naval-pipeline-opportunities/)Defence Insight has identified 14 upcoming Greek naval programmes, with submarine replacement, uncrewed systems and longer-term fleet renewal offering potential opportunities for suppliers.

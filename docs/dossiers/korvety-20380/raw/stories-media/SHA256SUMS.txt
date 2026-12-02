@@ -1,0 +1,13 @@
+916faba6a5f25c507d2829532a30324acb8f832a584359195eb6c801eef0aef7 *commons-boikiy-2016-cc-by-sa.jpg
+72b8f65976d1b58af858be63190836bad37e7252354ef1befd0aef0205a3f52d *commons-merkury-2022-cc-by.jpg
+87c3ec1e44e71dfcd65b2b56f06d94f4ee48194752eebd34489249feeedef377 *commons-soobrazitelny-2018-cc-by-sa.jpg
+6af6bda0054debe98c6bac53f2cfbe589fabda25efbd4ba8bb9fc75e4161ddeb *commons-stoikiy-2016-cc-by-sa.jpg
+04de902d689548df49cdf91437b717319bc59a5a59397ad6adee4c53eddd85a8 *fontanka-2021-12-17-provorny-fire.jpg
+c7531dbb9e851b7301a80bc713193427665d975ff52668419198c2ddb5e66e07 *greenpeace-2026-06-30-coastguard-and-corvette.jpg
+16fe8a95f1dd0eae87b9fa846d92b9a0b5c809a8a4a8d259a25f8a6e77e44bdb *greenpeace-2026-06-30-soobrazitelny-kira-k.jpg
+97339978c7b2427c33f7a313cd22686420ce3dcd7205edcb17b35a2cdfa1032c *rn-2025-06-duncan-boikiy.jpg
+ae2691adfe4994776671410fb69cae30aa6975e938ddfa510606aeb173121462 *rn-2026-01-mersey-severn-boikiy.jpg
+762b0a70f6e61bb8048a60dfd0cb67df6c055b274468882173829c01ff50c96a *rn-2026-03-mersey-soobrazitelny-kolodkin.jpg
+37597a32095ee70e1992f8fcdc7f84ff90a23554c4f665360a05f10239af2086 *stormborn-2026-06-25-quadcopter.jpg
+c97a73ae546df78b6451e622a86491f2100a03893a42af7a156938f61a90edc1 *stormborn-2026-06-25-soobrazitelny-cam.jpg
+f98d3acbfc07ca5f9ad05f5850841719e8b89c28afedd40c8ab9f68605262377 *commons-merkury-2022-parade-mod-cc-by.png

@@ -1,0 +1,13 @@
+URL:         https://thehill.com/policy/international/6236346-russian-ship-docked-in-libya-hit-in-suspected-drone-attack/
+Кінцевий:    https://thehill.com/policy/international/6236346-russian-ship-docked-in-libya-hit-in-suspected-drone-attack/
+Заголовок:   Access to this page has been denied
+Дата публ.:  2026-11-24
+Завантажено: 2026-11-24 08:35 UTC
+HTTP:        403   Тип: text/html   Байтів: 6520
+Оригінал:    raw/60-thehill.com-6236346-russian-ship-docked-in-libya-hit-in-suspected-dron.html
+sha256:      e8020252b20e7963a22372d7bce343e0c48ad16515a9bbf6a8f0fa5181b22e61
+Витяг:       bs4-full
+Примітка:    оригінал 403; знімка немає в Wayback
+
+==============================================================================
+Access to this page has been denied

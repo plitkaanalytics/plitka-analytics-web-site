@@ -1,0 +1,54 @@
+URL:         https://maritime-executive.com/article/massive-attack-on-russian-shipping-in-benghazi
+Кінцевий:    https://maritime-executive.com/article/massive-attack-on-russian-shipping-in-benghazi
+Заголовок:   Massive Ukrainian Attack on Russian Shipping in Benghazi
+Дата публ.:  2026-11-22
+Завантажено: 2026-11-24 08:35 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 175179
+Оригінал:    raw/59-maritime-executive.com-massive-attack-on-russian-shipping-in-benghazi.html
+sha256:      065790e3ed5e9ea4392d40d90773887f93404173006042a3143640a79d90929d
+Витяг:       trafilatura
+
+==============================================================================
+# Massive Ukrainian Attack on Russian Shipping in Benghazi
+
+The Russian Navy's Steregushchiy-class corvette RFS *Merkury* (F535) has from all appearances suffered a catastrophic explosion, having been attacked in Benghazi harbor.
+
+There is no indication of a heat flare detected on the NASA FIRMS system, but video of the explosion appears to place the vessel on one of the outer walls of Benghazi harbor. Analysts with access to satellite imagery sources have confirmed having seen evidence of a massive explosion, with the ship seen submerged on its side several hours later.
+
+In the video of the explosion, it appears that the explosion has initiated the launch of a number of missiles from the 12 vertical launch system cells with which Steregushchiy-class corvettes are equipped. The explosion also illuminated the profiles of two cargo ships further along the mole which were equipped with derrick cranes, as are the Russian military cargo vessels previously used to make deliveries to Mediterranean ports.
+
+The attack is reported to have been carried out by up to six explosive-laden uncrewed surface vessels (USVs), and the size of the explosion would tend to confirm this. Ukrainian president Volodymyr Zelensky claimed responsibility for the strike on Monday morning.
+
+After the attack on RFS *Merkury*, two cargo ships were also attacked, one of which has been identified as the sanctioned civilian-manned military cargo vessel *Ascalon* (IMO 9198226).
+
+Ukraine has since identified one of the targets as the *Angara *(IMO 9179842). *Ascalon *and *Angara *are sister ships, and both had been spotted on AIS transiting into the Mediterranean.
+
+*Ascalon* and the general cargo ship *Anastasiia* (IMO 9349291) [set off together](https://maritime-executive.com/article/russian-navy-back-in-the-mediterranean-escorting-a-cargo-flotilla) on October 31 from Baltiysk in Kaliningrad, passed through the Strait of Gibraltar on the evening of November 13, and had been traveling dark without AIS since then.  
+
+Footage of a Ukrainian USV slamming into a Russian cargo vessel and exploding off the coast of Benghazi, Libya, this evening. https://t.co/DICnEdMRro
+
+— OSINTtechnical (@Osinttechnical)[November 22, 2026](https://x.com/Osinttechnical/status/2124553755739771258?ref_src=twsrc%5Etfw)
+
+New satellite imagery shows the aftermath of an attack on a Russian naval vessel in Libya’s Benghazi port. Most of the Steregushchiy-class corvette has capsized and sunk. Debris, fires, and thick smoke can be seen along the pier. Yesterday vs today (????: @vantortech) https://t.co/a0CvzoxlCS
+
+— Jake Epstein (@byjepstein)[November 22, 2026](https://x.com/byjepstein/status/2124565206143803752?ref_src=twsrc%5Etfw)
+
+An exemplary Ukrainian operation in response to Russia’s war. I thank the warriors of the Security Service of Ukraine and all our Defense Forces of Ukraine who took part in carrying out these tasks. I received detailed briefings on the operation’s steps yesterday and today – the targets we set were achieved. It all took place off the coast of Libya. Our warriors deployed seven Ukrainian-made naval drones. Despite all the enemy’s efforts to counter the attack, the Russian corvette Merkury was sunk. It’s one of their newest ships, commissioned in 2023, during the full-scale war. A Ka-27 combat helicopter was also destroyed along with the corvette. Our second target was the Russian dry cargo vessel MV ANGARA, which the enemy used to transport weapons. Result: target hit. We continue our operations in designated waters. We are responding to Russia’s aggression. We are developing Ukrainian weapons. Glory to Ukraine!
+
+— Volodymyr Zelenskyy / ????????? ?????????? (@ZelenskyyUa)[November 23, 2026](https://x.com/ZelenskyyUa/status/2124764825049850041?ref_src=twsrc%5Etfw)
+
+Naval News reported that the warship had been in Benghazi harbor for several days and had been escorting several Russian civilian-manned military cargo vessels.
+
+A second escorted Russian military convoy was noted off southern Sardinia on November 18. This convoy was being escorted by the Admiral Gorshkov-class frigate RFS *Admiral Golovko* (F456), and consisted of three sanctioned military cargo vessels, the *Lady R* (IMO 9161003), *Lady D* (IMO 9349289) and the *Maia-1* (IMO 9358010). The three ships were [previously seen](https://maritime-executive.com/article/second-military-cargo-convoy-casts-off-from-kaliningrad) forming up in convoy and leaving Baltiysk in Kaliningrad on November 5. The convoy was being supported by the Altay-class oiler *Yelnya* (IMO 6813095).
+
+Libyan authorities from the unrecognized administration of Field Marshal Khalifa Haftar tried to suggest that the ships attacked were "making a call on their way back to Russia." But deliveries of arms to Field Marshal Haftar's Libyan National Army in Benghazi have been a regular occurrence for several years. They are part of a strange alliance in which both the United Arab Emirates and Russia are supporting one faction in Libya, while the United Nations and Turkey support the internationally recognized government which is based in the capital Tripoli. The United States engages with both factions.
+
+There has been a series of attacks on Russian-associated dark fleet tankers in the Mediterranean off Libya in the last two years. Two attacks have been acknowledged by the Ukrainians, on what was then the Omani-flagged dark fleet Aframax tanker *Qendil* (IMO 9310525) in December last year, and on the Russian military cargo vessel *Lady Mariia* (IMO 9220641), more recently on September 7.
+
+that matters most
+
+Get the latest maritime news delivered to your inbox daily.
+
+A [report](https://libyaobserver.ly/news/defense-ministry-denies-ukraine-using-misrata-base-attack-russian-ships) in the Libyan Observer denied reports that Ukraine is maintaining a drone detachment at the Misrata Air Base, where Turkey also has a presence. But both CNN and French broadcaster RFI have substantiated that presence by interviewing Ukrainian members of the detachment, which is likely to be from the Ukrainian SBU. Misrata, which in effect is a semi-independent city-state, is aligned only loosely with the government in Tripoli, but has a powerful dislike of Field Marshal Haftar.
+
+Previously, Ukrainian attacks off Libya have been carried out using Volyniaka hexacopter drones, which tend to drop bombs which disable rather than destroy targets. Use of USVs enables targets to be attacked with terminally destructive explosive charges.

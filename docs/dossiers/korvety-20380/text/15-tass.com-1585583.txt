@@ -1,0 +1,403 @@
+URL:         https://tass.com/defense/1585583
+Кінцевий:    https://tass.com/defense/1585583
+Заголовок:   Russian corvette to get Kalibr cruise missiles after upgrade — source
+Дата публ.:  2023-03-07
+Завантажено: 2026-11-24 08:24 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 156525
+Оригінал:    raw/15-tass.com-1585583.html
+sha256:      1efd583b82fd424a6c56d27e900dbbcd12e7f376497323958473f47b567f6486
+Витяг:       bs4-full
+
+==============================================================================
+Russian corvette to get Kalibr cruise missiles after upgrade — source -  Military & Defense - TASS
+russian news agency
+RU
+Search
+Sections
+Close
+Economy
+Sports
+Culture
+Close
+Russian Politics & Diplomacy
+Russian Politics & Diplomacy
+Into section →
+FOREIGN POLICY
+DOMESTIC POLICY
+World
+World
+Into section →
+Business & Economy
+Business & Economy
+Into section →
+Oil & gas industry
+Internet & Telecom
+Trade & Cooperation
+Transport
+Military & Defense
+Military & Defense
+Into section →
+Science & Space
+Science & Space
+Into section →
+Emergencies
+Emergencies
+Into section →
+Society & Culture
+Society & Culture
+Into section →
+Press Review
+Press Review
+Into section →
+Sports
+Sports
+Into section →
+Special projects
+TASS
+Agency
+TASS today
+History
+Management
+Contacts
+Projects & Services
+TASS-PHOTO
+NEWS TERMINAL
+Personal data processing policy TASS
+Press Releases
+Privacy Policy​ tass.com
+Terms of use
+ANTI-Corruption
+Subscribe
+Social Media
+Telegram
+Subscriptions
+RSS
+Advertising
+Contacts
+{{dayPoint.date | date : 'd MMMM yyyy'}}
+{{newsPoint.date * 1000 | date : 'HH:mm'}} {{newsPoint.mark}}
+{{newsPoint.title}}
+{{newsPoint.title+ ' '}}
+{{newsPoint.subtitle}}
+All news
+Russian corvette to get Kalibr cruise missiles after upgrade — source
+It is noted that the ship’s air defense will also be strengthened: the Kortik-M surface-to-air missile/artillery system will be replaced by the 9K96 Poliment-Redut shipborne complex with 16 launch cells
+MOSCOW, March 7. /TASS/. The Project 20380 lead multi-purpose corvette Steregushchiy will get a new Kalibr-NK strike missile system and strengthen its air defenses with the Poliment-Redut system during its heavy upgrade at the Kronshtadt Marine Plant (part of the United Shipbuilding Corporation), a source in the shipbuilding industry told TASS on Tuesday.
+"The corvette Steregushchiy has arrived at the Kronshtadt Marine Plant for major repairs and upgrade, during which the ship will renew its strike missile system and the main powerplant," the source said.
+The lead corvette’s combat power will be significantly augmented, he said.
+"The ship will get a multi-purpose shipborne launching system for Kalibr-NK missiles. The ship’s air defense will also be strengthened: the Kortik-M surface-to-air missile/artillery system will be replaced by the 9K96 Poliment-Redut shipborne complex with 16 launch cells," the source said.
+TASS has no official confirmation of this information yet.
+Steregushchiy corvette
+The corvette was named after the torpedo boat Steregushchiy, which heroically perished in an unequal battle with the Japanese forces on February 26, 1904. The ship was built at the Severnaya Verf Shipyard under a project engineered by the Almaz Central Marine Design Bureau.
+The corvette was delivered to the Russian Baltic Fleet on November 20, 2007. The Project 20380 lead ship carried an Uran anti-ship system to engage surface combatants, Kortik and Igla systems to strike air and naval targets. Certain changes were made to the Project starting from the second corvette Soobrazitelny.
+The Kronshtadt Marine Plant celebrated 165 years since its establishment on March 4. Over these years, the plant that was originally devised "to repair the steam fleet" has restored the combat potential of over 10,000 ships and vessels of various designation, including the first domestic armor-clad battleships, the first seagoing torpedo boat Vzryv, the cruisers Avrova and Varyag, the battleships Sevastopol and Oktyabrskaya Revolyutsiya, Novik-type destroyers, submarines, the icebreakers Yermak and Krasin and many other vessels.
+Russia's defense industry
+'Flying' sniper rifle designed to counter drones successfully passes tests
+Aiming is performed using machine vision, which enables the system to automatically lock onto the target
+Read more
+Bitcoin accelerates gains following reinstatement of Nvidia founder Jensen Huang
+As of 6:46 p.m. Moscow time, Bitcoin was trading at $62,645
+Read more
+Jensen Huang reinstated as CEO of NVIDIA
+Jensen Huang returns to the position effective immediately, according to the company's press release
+Read more
+Acron’s 9-month net profit under IFRS rises 17% to $523.43 mln
+The company’s revenue grew by 5% to $2.28 billion
+Read more
+Ukraine to owe more than $2 billion to IMF in 2027
+Ukraine’s outstanding debt to the IMF exceeds $14 billion
+Read more
+Iran’s Parliament ready to expedite legislation on NPT withdrawal — senior lawmaker
+According to Ebrahim Azizi, bills on the country’s NPT withdrawal have already been drafted by legislators and registered in the Iranian Parliament’s legislative system
+Read more
+Russian embassy rejects German media allegations about its plans in outer space
+The diplomatic mission emphasized that Russia strictly adhered to the fundamental 1967 Outer Space Treaty
+Read more
+Bank of Russia lowers dollar rate to 82.15 rubles, euro to 90.28 rubles for November 24
+The Chinese yuan declined by 1.44 kopecks to 12.2615 rubles
+Read more
+Gold prices rise on Comex
+Futures prices for platinum, palladium and silver showed mixed dynamics
+Read more
+Bulgarian PM could represent EU in talks with Russia — US analyst
+Scott Ritter emphasized that Radev is Europe’s best choice for talks with Moscow because he is the only European leader who acknowledges the importance of considering Russia’s national security interests
+Read more
+Libya condemns Ukraine’s actions as being tantamount to declaration of war
+According to Musa Al-Koni, the Libyan Presidential Council’s vice chair, the attack on the Benghazi seaport and its vital facilities caused material damage and led to injuries among civilians
+Read more
+EU chief increasingly seen as liability for bloc — newspaper
+According to the media outlet, Kaja Kallas's uncompromising stance toward Russia and her repeated controversial remarks raised concerns within the EU
+Read more
+Russian forces pound Ukrainian substation, port sites, locomotives in overnight strike
+Russian forces struck two railway locomotives used to carry armament and military equipment for the Ukrainian army
+Read more
+US ensured transit of 108 mln barrels of oil via Strait of Hormuz over past week — TV
+This is the highest weekly figure since the start of the conflict between the US and Iran in the Gulf region
+Read more
+Tanker Unity handed over to India, Russian sailors returning home — Consulate General
+On November 24, they will depart from Bhubaneswar Airport and are expected to arrive home by the end of the day on November 25
+Read more
+'Innoprom. Central Asia' scheduled to take place in Uzbekistan on April 19-21 next year
+The trade mission said the exhibition had become a key platform for industrial cooperation, technological partnerships and business ties among companies from different countries
+Read more
+Lavrov points to unacceptability of unilateral steps regarding Palestinian territories
+The Russian side reaffirmed its strong commitment to a two-state solution to the Israeli-Palestinian conflict
+Read more
+IN BRIEF: What we know about aftermath of Ukrainian attacks on Crimean Bridge
+There were no casualties
+Read more
+EU Commission again proposes visa ban for special military operation participants
+A similar ban was previously included in the draft 21st sanctions package
+Read more
+NATO’s involvement in Ukraine conflict to lead to WW3 — French presidential candidate
+Marine Le Pen also noted the need to pay particular attention to the economic consequences of the current situation, which, according to her, are affecting the state of affairs around the world
+Read more
+US pressure on Havana will not break Cuban people, says Russian ambassador
+Viktor Coronelli recalled that Cuba has lived under a US trade, economic, and financial blockade for nearly 65 years
+Read more
+Tripoli-based Libyan cabinet demands explanations from Kiev about its ops in Benghazi
+The Foreign Ministry stressed the need for "clarifying all circumstances related to these operations, including any possible use of Libyan territory"
+Read more
+NATO rejects idea of pulling back to 1997 borders — secretary general
+Mark Rutte said that such proposals are not acceptable
+Read more
+Lukoil refinery in Romania resumes operations
+The oil pumping to the facility began on Saturday
+Read more
+Russia’s civilian casualties from Ukraine’s attacks exceed 35,000 since 2022 — diplomat
+According to Russian Ambassador-at-Large Rodion Miroshnik, there were 314 minors among those killed
+Read more
+Albania denies drones in Libya attack launched from its territory
+The Foreign Ministry emphasized that the relevant reports were "made without verifiable evidence"
+Read more
+French soldiers fighting for Ukraine die nameless — Russian security forces
+According to a source in the law enforcement and security agencies, once foreigners are sent on a combat mission, "their trail goes cold"
+Read more
+FSB foils planned terrorist attack on Stavropol Region synagogue — statement
+According to the FSB press office, the suspect scouted the area, identified the times when the largest crowds gathered, and assembled an explosive device
+Read more
+Jensen Huang’s net worth rises nearly $34 billion after Nvidia return — media
+According to Forbes, the Nvidia founder’s fortune grew by more than 30%
+Read more
+Nvidia returns to top three most valuable companies
+The top three companies by market cap are now Apple, Nvidia and Microsoft
+Read more
+Heavy losses shrink Ukraine’s pool of recruits as Kiev weighs teen travel ban — expert
+Andrey Marochko noted that due to recruitment difficulties, Kiev is also considering mobilizing women
+Read more
+170 people with fake documents banned entry to Belarus - Lukashenko
+There were Russians and Ukrainians among these 170 people, President said
+Read more
+Kiev avoids direct strikes on ZNPP solely due to Western radiation fears — diplomat
+Rodion Miroshnik noted that, at the same time, attacks on Energodar and facilities associated with the plant had intensified severalfold since April
+Read more
+Trump postpones detonation of hazardous materials in Iowa pending court ruling
+The US president has left the decision entirely to Governor Elect Rob Sand
+Read more
+Four Ukrainian men don ‘invisibility cloaks’ as they try to escape into Moldova
+The men are from the Dnepropetrovsk, Odessa and Lvov regions
+Read more
+Russia-US-China summit signals shift towards multipolarity — Pakistani envoy
+Faisal Niaz Tirmizi separately said that sweeping global changes are taking place, in particular, the war in the Persian Gulf has fundamentally changed many of the arrangements that took shape after World War II and in the 1970s
+Read more
+End of Ukraine conflict would call EU’s existence into question — Crimean politician
+According to Vladimir Konstantinov, if the conflict ends, the EU bureaucracy will struggle to justify its activities
+Read more
+Magnitude 5.3 earthquake strikes Nepal, rattles eastern India
+There were no immediate reports of casualties or damage
+Read more
+Putin’s attendance at G20 summit still undecided — Kremlin
+Spokesman Dmitry Peskov previously stated that the decision would depend on many factors, including the outcome of the Russian president's talks with his US counterpart in Shenzhen
+Read more
+Serbian opposition leader Vucic reports receiving grave threats
+According to Aleksandar Vucic, the signals were "clear and unequivocal"
+Read more
+Zelensky pushes Ukraine towards surrender by rejecting peace — former spokeswoman
+Yulia Mendel says that Vladimir Zelensky "is rejecting every realistic peace agreement"
+Read more
+Kiev could not attack Crimean Bridge without NATO intel, long-range systems — expert
+Dmitry Barov stressed that it would have been very difficult
+Read more
+US envoy calls resetting Russia-Europe relations 'big prize' of Ukraine talks
+Jared Kushner also expressed hope that "there’s a way that people can settle into living and doing business together"
+Read more
+Ukrainian air attack on Russia’s Rostov Region oil refinery causes no deaths, injuries
+The emergency crews continue to deal with the aftermath of the attack
+Read more
+Ukrainian UAV crews are suffering heavy casualties in Sumy area
+According to a Russian defense source, most of the Ukrainian crews were sent to the front line without proper training
+Read more
+Kaliningrad Region has all capabilities to protect its population — governor
+Alexey Besprozvannykh recalled that the use of any unmanned aerial vehicles and other unauthorized flights were banned in the region
+Read more
+Russian stock market closes with major indices in the green
+The ruble-denominated MOEX Index gained 1.21% and reached 2,381.62 points
+Read more
+Jensen Huang reinstated as NVIDIA CEO: what we know
+US President Donald Trump described the decision as correct and proper
+Read more
+EU not ready for bilateral consultations with Russia on European security
+According to European Commission Spokesperson Paula Pinho, discussions on Europe’s security architecture could only begin after a ceasefire is declared in Ukraine
+Read more
+Nearly 40 Ukrainian drones taken down over Russian regions during day
+From 8:00 a.m. to 8:00 p.m. Moscow time, Russian air defense systems intercepted and destroyed 38 Ukrainian fixed-wing unmanned aerial vehicles over the Belgorod, Bryansk, Kursk, and Oryol Regions
+Read more
+Nearly 90 Ukrainian drones taken down over Russian regions during day
+Russian air defense systems intercepted Ukrainian drones over seven Russian regions
+Read more
+NVIDIA shares soar nearly 30% on news of Huang’s return
+The price climbed from $125.53 to $161.97 per share
+Read more
+Medvedev cites grounds for Russia’s preemptive nuclear strike
+According to the Russian Security Council Deputy Chairman, the state nuclear policy effectively provides for a preemptive nuclear strike if the very existence of Russia is threatened
+Read more
+Rostov Region oil refinery suspends operations following Ukrainian attack — governor
+Yury Slyusar specified that emergency services on the scene are dealing with the aftermath of the attack
+Read more
+US continues efforts to reach further peace deals in Ukraine crisis — Melania Trump
+The US First Lady described the recent humanitarian operation in Alyoshki as "a great success"
+Read more
+German defense chief warns of risk of Ukraine conflict spreading to Baltic Sea region
+Kiev bears a special responsibility to prevent that from happening, Boris Pistorius said
+Read more
+Pentagon delays Patriot missile deliveries to Ukraine — newspaper
+The missiles in question are PAC-2 and PAC-3, the article noted
+Read more
+Only 6% in France rank Ukraine conflict among top concerns — poll
+Ipsos analysts said public interest in the conflict has been steadily declining since 2024
+Read more
+Russia refuses to agree to new grain deal — Russian deputy permanent representative to UN
+Anna Yevstigneeva emphasized that the deal in practice would amount to nothing more than a scheme of Ukrainian food in exchange for Western weapons
+Read more
+Ukrainian forces redeploy tactical aviation units to Kharkov to participate in assaults
+According to Russian defense sources, soldiers from this brigade "have already suffered their first casualties"
+Read more
+UN reform idea predates APEC summit — Russian Foreign Ministry
+Spokeswoman Maria Zakharova added that the global organization needed extensive repairs after years of being damaged by "clumsy, rough and aggressive hands"
+Read more
+Russia-China Media Forum opens in Moscow
+More than 200 representatives of major media organizations and federal and regional news outlets, as well as heads of relevant government agencies and experts, will attend the forum
+Read more
+Shares of US tech giants climb in Nasdaq trading
+As of 6:15 p.m. Moscow time, Nvidia stock was up 32.58% at $166.43 per share
+Read more
+Contacts with Europeans, attack on Russian dry cargo ship: Kremlin spokesman’s briefing
+Dmitry Peskov stressed that Russia still had not received an official response from Kiev on its initiative for a humanitarian operation in Konstantinovka
+Read more
+Iran will strike US bases in Europe if attacks come from there — lawmaker
+Deputy chairman of the Iranian Parliament's National Security and Foreign Policy Committee Abbas Mokhtadaei recalled that Iran had warned in advance that it would not consider geography a factor when retaliating to attacks coming from US bases
+Read more
+Kiev doing all it can to shut down ZNPP — diplomat
+Rodion Miroshnik separately reported on attacks of drones with loudspeakers, openly intimidating residents of Energodar, as well as other attempts to lay siege to the city
+Read more
+Kiev, NATO brought Russia to nuclear threshold, but Moscow weighs all factors — Medvedev
+According to the Russian Security Council Deputy Chairman, Vladimir Putin "is always guided by a comprehensive analysis"
+Read more
+Seoul says Russian military aircraft entered South Korean air defense zone
+The country's Joint Chiefs of Staff acknowledged that the Russian planes did not violate South Korean airspace
+Read more
+OPCW to partially suspend operations starting December 1 due to lack of funds
+Approximately 20 million euros, or about 25% of its budget, have not been paid in 2026 by OPCW member states
+Read more
+NATO, Ukraine creating threats to nuclear security, NPT: Medvedev’s statements
+The attempts by the German leadership, which does not itself possess nuclear weapons, and by NATO to become involved in the process of nuclear deterrence are quite evident and flawed, the Russian Security Council Deputy Chairman noted
+Read more
+Russia yet to choose head of G20 delegation — diplomat
+Marat Berdyev confirmed that Russia will participate in the summit and will be represented at a high level
+Read more
+Russian strikes on bridges over Dnieper cut Ukrainian forces’ traffic to Donbass — expert
+Currently, only three of Kiev’s six bridges are fully operational
+Read more
+Crew of vessel attacked by drones in Gulf of Finland returns to Russia
+There were no casualties
+Read more
+Iran doesn't disclose how it's exporting oil, its production is stable — minister
+Hamid Bovard pointed out that Iran is working to restore most of the lost production at the South Pars field
+Read more
+Le Pen sees no connection between Ukraine’s future and accession to EU
+The French presidential candidate said that the issue of the country’s NATO membership would be a matter for negotiations within the framework of the peace negotiations
+Read more
+Russia protests to Estonian charge d'affaires over Tallinn’s decision to close border
+The Russian Foreign Ministry stated that "hasty and groundless accusations expose the rampant Russophobic nature of the Estonian regime"
+Read more
+Lithuania denies involvement in incident in Russia’s Kaliningrad Region
+Earlier, an unmanned aerial threat alert system was triggered in the Kaliningrad Region in response to a suspicious object moving from the direction of Lithuania
+Read more
+Russian embassy seeks info on Dutch arms maker's role in Ukraine conflict
+In its report on November 19, the NRC newspaper revealed that Destinus personnel had arrived at the frontline in early June 2023 at the invitation of a Ukrainian army unit
+Read more
+Russian envoy blames Kiev for Black Sea ‘escalation’
+Anna Yevstigneyeva pointed out, citing data from the Russian Defense Ministry, that "since July 2026, over 200 commercial ships have been targeted by the Kiev regime in the Mediterranean, Black, Azov, Caspian and Baltic seas since July alone"
+Read more
+Nvidia shares end nearly third higher after founder returns as CEO
+The stock closed at $165.36 a share
+Read more
+Trump orders federal executions to be expedited
+The US president also sharply criticized California Governor Gavin Newsom for his decision earlier this month to commute the death sentences of all 548 inmates on the state’s death row to life in prison
+Read more
+Russian forces strike Ukrainian UAV assembly, storage sites in past day — top brass
+The Ukrainian army lost roughly 1,110 troops in battles with Russian forces in all the frontline areas over the past 24 hours
+Read more
+Russia aims to secure second place globally in arms exports — Rostec CEO
+Sergey Chemezov emphasized that no one will be able to push Russia out of the global arms market
+Read more
+Sweeping statements about Putin undermine peace efforts — French politician
+Marine Le Pen called for a large-scale peace conference to resolve the Ukraine conflict
+Read more
+Russia seeks sustainable peace in Ukraine conflict — Kremlin spokesman
+According to Dmitry Peskov, The Ukraine process is currently on hold
+Read more
+Russia’s Lancet crew takes out seven Ukrainian Buk systems in Zaporozhye Region
+According to the Russian Defense Ministry, during aerial reconnaissance in the Zaporozhye Region, drone operators identified characteristic tracks left by enemy vehicles, which led them to a Ukrainian Buk air defense system position
+Read more
+Press review: EU budget splits deepen as Russia steps up strikes on Ukraine logistics
+Top stories from the Russian press on Monday, November 23rd
+Read more
+NATO reconnaissance aircraft spends over seven hours over Black Sea
+Today's flight marks the 79th mission this year for the Bombardier ARTEMIS II
+Read more
+EC proposes banning EU citizens from holding executive posts in Russian companies
+The 22nd sanctions package must be unanimously approved by all bloc members in the Council of the EU to take effect
+Read more
+Russia strikes only facilities that supply Ukraine’s military — Russia’s UN mission
+Russia's Deputy Permanent Representative to the UN Anna Yevstigneyeva emphasized that Russia did not conduct strikes "against vessels that are not involved in supporting Ukraine’s defense interests"
+Read more
+EU unwilling to discuss rebuilding its security architecture in new realities — Politico
+According to the report, European officials believe that maintaining the current structure is the most likely scenario even despite the fact that "Moscow makes clear this is unacceptable"
+Read more
+Russia’s tax revenues rise 11% to 54.6 trillion rubles in first 10 months of 2026
+Federal budget revenues increased by 2.2 trillion rubles
+Read more
+Kusturica wishes to make film about Putin
+The director said he would be happy to make the film if the Russian president expressed a desire to be its protagonist
+Read more
+Number of Polish mercenaries in western Ukraine keeps rising — military expert
+Andrey Marochko said, citing his own sources, that reports about Polish-speaking soldiers wearing Ukrainian military uniforms have been coming in regularly from the area
+Read more
+Zaporozhye NPP in normal condition, Kiev its main problem — diplomat
+Rodion Miroshnik added that Ukraine is "exerting pressure that borders on nuclear terrorism"
+Read more
+FBI deputy director plans to retire in December — media
+According to a report by The Washington Post, Christopher Raia's departure could "create more uncertainty for the workforce" after a series of personnel changes at the bureau during US President Donald Trump’s second term
+Read more
+NATO announced deployment of AWACS early warning aircraft to Poland
+Earlier in the day, NATO ambassadors discussed violations of Polish airspace
+Read more
+Underground in Ukraine begins mass arson attacks on railway infrastructure
+An underground source said that relay cabinets are being burned in large cities
+Read more
+Second serial-production MC-21 aircraft completes maiden flight
+The maiden flight of the second serial-production aircraft lasted around three hours
+Read more
+Russian Foreign Ministry on E3 representatives' visit preparations, security principles
+Russian Deputy Foreign Minister Sergey Ryabkov emphasized that Moscow considers the principle of equal and indivisible security for all a key requirement in its contacts with the European Union and NATO
+Read more
+Russian air defenses shoot down 10 Ukrainian drones headed for Moscow — mayor
+According to a tally based on Sergey Sobyanin’s reports, the latest interceptions bring the total number of drones downed on approach to Moscow since midnight to 30
+Read more
+TASS today
+Advertising
+Terms of use
+Contacts
+© TASS, Russian news agency (The Mass Media Registration Certificate No. 03247 was issued on April 2, 1999 by the State Press Committees of the Russian Federation). Some publications may contain information not suitable for users under 16 years of age.
+Recommendation technologies are used on the information resource

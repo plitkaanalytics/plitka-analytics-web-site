@@ -1,0 +1,107 @@
+URL:         https://www.militaryperiscope.com/news/deal-made-russian-built-corvettes
+Кінцевий:    https://www.militaryperiscope.com/news/deal-made-russian-built-corvettes/
+Заголовок:   Deal Made For Russian-Built Corvettes
+Дата публ.:  2011-06-29
+Завантажено: 2026-11-25 09:25 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 70027
+Оригінал:    raw/174-militaryperiscope.com-deal-made-russian-built-corvettes.html
+sha256:      e8bc94ff99c3a4bdc764ceb9dbededdea00e13a6bbd6b12310c961ad6c292b67
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 10
+==============================================================================
+Deal Made For Russian-Built Corvettes — News — Military Periscope
+Please log in to continue reading.
+Not yet a subscriber? Take a free trial.
+Try Military Periscope free for seven days
+Your online source for military news, weapons, and nation's armed forces worldwide
+Military Periscope FEDLINK information
+Military Periscope is a product of GovExec.
+600 New Hampshire Ave., Suite 510,
+customerservice@militaryperiscope.com
+All rights reserved. Redistribution of the content is prohibited without prior consent of Military Periscope.
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Deal Made For Russian-Built Corvettes — News — Military Periscope
+Skip to main content
+Login
+Try it Free
+News
+News
+Deal Made For Russian-Built Corvettes
+Deal Made For Russian-Built Corvettes
+June 30 2011
+Algeria
+Algeria has signed a deal with Russia's United Shipbuilding Corp. for two new Tigr-class corvettes, RIA Novosti reports.
+The agreement was signed during the ongoing International Maritime Defense Show in St. Petersburg, said a company official.
+The company also signed an agreement to sell three light Molniya missile corvettes to a former Soviet republic, said the official.
+The two contracts are said to total US$1.3 billion.
+The Tigr class, or Project 20382, is an export...
+Please log in to continue reading.
+Log in
+Not yet a subscriber? Take a free trial.
+Start a free trial
+Military Periscope gives you easy-to-use, integrated, open-source intelligence on…
+More than
+7,500 weapons systems
+and platforms
+Nearly every country's
+armed forces
+Militant organizations
+Try Military Periscope free for seven days
+Start a Free Trial
+Your online source for military news, weapons, and nation's armed forces worldwide
+Military Periscope FEDLINK information
+Service ID: UC
+Contract Number: LCFDL24D0002
+Military Periscope is a product of GovExec.
+600 New Hampshire Ave., Suite 510,
+Washington DC, 20037, USA.
+customerservice@militaryperiscope.com
+Databases
+Weapons
+Armed Forces
+Defense Companies
+News
+Editorial
+Militant Archive
+Account
+Free Trial
+Contact Us
+About
+About Military Periscope
+User Manual
+In Our Sights
+Directory
+FAQ
+Privacy Policy
+Terms and Conditions
+Databases
+Weapons
+Armed Forces
+Defense Companies
+News
+Editorial
+Militant Archive
+Account
+Free Trial
+Contact Us
+About
+About Military Periscope
+User Manual
+In Our Sights
+Directory
+FAQ
+Privacy Policy
+Terms and Conditions
+Military Periscope is a product of GovExec.
+600 New Hampshire Ave., Suite 510,
+Washington DC, 20037, USA.
+customerservice@militaryperiscope.com
+©Military Periscope
+2026
+All rights reserved. Redistribution of the content is prohibited without prior consent of Military Periscope.

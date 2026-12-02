@@ -1,0 +1,29 @@
+URL:         https://www.deagel.com/Components/Zaslon%20MF/a003589
+Кінцевий:    https://www.deagel.com/Components/Zaslon%20MF/a003589
+Заголовок:   
+Дата публ.:  2026-01-01
+Завантажено: 2026-11-25 08:33 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 16546
+Оригінал:    raw/96-deagel.com-a003589.html
+sha256:      0f4a15dba2a09643c8bacb106d4acf7a3523bc8a74bf3067d2a6a04df8609dbd
+Витяг:       bs4-full
+
+==============================================================================
+Aerospace Forces
+Armies
+Navies
+Weapons
+Components
+Civil Aviation
+Countries
+News
+Gallery
+Reports
+Loading...
+An unhandled error has occurred.
+Reload
+🗙
+Copyright © 2003-2026 deagel.com website. All rights reserved.
+Cookies & Privacy
+This website uses cookies to ensure you get the best experience on our website.
+Confirm

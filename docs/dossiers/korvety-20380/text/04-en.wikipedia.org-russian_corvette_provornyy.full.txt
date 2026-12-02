@@ -1,0 +1,583 @@
+URL:         https://en.wikipedia.org/wiki/Russian_corvette_Provornyy
+Кінцевий:    https://en.wikipedia.org/wiki/Russian_corvette_Provornyy
+Заголовок:   Russian corvette Provornyy - Wikipedia
+Дата публ.:  2021-03-04
+Завантажено: 2026-11-24 08:23 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 141385
+Оригінал:    raw/04-en.wikipedia.org-russian_corvette_provornyy.html
+sha256:      64ac2818216828f4047e1eea59608b52bad9c23faba4542b3c105d917a55b0b7
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 14
+==============================================================================
+Russian corvette Provornyy - Wikipedia
+From Wikipedia, the free encyclopedia
+Gremyashchiy-class corvette of the Russian Navy
+324 mm quad torpedo tubes for anti-torpedo/anti-submarine torpedoes
+List of corvettes of the Russian Navy
+https://en.wikipedia.org/w/index.php?title=Russian_corvette_Provornyy&oldid=1360966269
+Articles with short description
+Short description is different from Wikidata
+Ship infoboxes without an image
+CS1 Russian-language sources (ru)
+This page was last edited on 24 June 2026, at 20:02
+Creative Commons Attribution-ShareAlike 4.0 License
+additional terms may apply. By using this site, you agree to the
+. Wikipedia® is a registered trademark of the
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russian corvette Provornyy - Wikipedia
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Development and design
+2
+Construction and career
+3
+References
+Toggle the table of contents
+Russian corvette
+Provornyy
+2 languages
+Русский
+Українська
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Gremyashchiy-class corvette of the Russian Navy
+History
+Russia
+Name
+Provornyy
+(Проворный)
+Namesake
+Provornyy
+Builder
+Severnaya Verf
+,
+Saint Petersburg
+Laid down
+25 July 2013
+Launched
+November 2019 (initial); 18 June 2024 (post-repair)
+Commissioned
+2026?
+[
+1
+]
+Home port
+Vladivostok
+Status
+Fitting out as of mid-2024; severe fire damage in December 2021; rebuilt and may join the fleet in 2026
+[
+2
+]
+[
+3
+]
+General characteristics
+Class & type
+Gremyashchiy
+-class
+corvette
+Displacement
+2,500 tons
+Length
+106.0
+m (347.8
+ft)
+Beam
+13
+m (42.7
+ft)
+Draught
+5
+m (16.4
+ft)
+Installed power
+AC 380/220 V, 50 Hz, 4 × 630 kW diesel genset
+Propulsion
+2
+shaft
+CODAD
+, 4
+Kolomna
+16D49 diesels 23,664
+hp (17.6
+MW)
+Speed
+27 knots (50
+km/h; 31
+mph)
+Range
+4,000
+nmi (7,400
+km; 4,600
+mi) at 14 knots (26
+km/h; 16
+mph)
+Endurance
+?
+Complement
+100
+Sensors &
+processing systems
+Air search radar
+: Multi-purpose AESA naval radar mast/system "Zaslon"
+Fire control radar
+: 5P-10 Puma for A-190 100 mm artillery
+Sonar
+: Zarya-M bow mounted. Vinyetka low frequency active/passive towed array
+Electronic warfare
+& decoys
+EW Suite:
+TK-25-5
+Countermeasures:
+4 × PK-10
+Armament
+1 × 100 mm
+A-190 Arsenal
+naval gun
+1 × 8
+UKSK
+VLS
+cells for
+Kalibr
+,
+Oniks
+,
+Medvedka
+or
+Zircon
+anti-ship/cruise missiles
+2 × 8 VLS cells
+Redut
+2 ×
+AK-630
+M
+CIWS
+2 ×
+Paket-NK
+324 mm quad torpedo tubes for anti-torpedo/anti-submarine torpedoes
+2 ×
+14.5 mm MTPU
+pedestal machine guns
+Aviation facilities
+Helipad and hangar for
+Kamov Ka-27
+helicopter
+Provornyy
+is a
+Gremyashchiy
+-class
+corvette
+of the
+Russian Navy
+.
+Development and design
+[
+edit
+]
+Main article:
+Gremyashchiy-class corvette
+Gremyashchiy
+-class corvettes are very large multipurpose vessels, designed to complement the
+Steregushchiy
+class already being commissioned with the
+Russian Navy
+. They have been designed to have an improved habitability for higher endurance missions, and are able to launch cruise missiles.
+The class was designed with German MTU diesels for propulsion.
+[
+4
+]
+However, because of sanctions arising from the
+Russo-Ukrainian war
+, deliveries of MTU diesels beyond the first two units were stopped, resulting in the cancellation of further units. Instead, new units of the preceding
+Steregushchiy
+class are being ordered. In May 2016, corvette
+Gremyashchiy
+got two Russian-made 16D49 diesel turbines 1DDA-12000 from
+Kolomna Plant
+in St Petersburg, replacing the previously required German MTU diesels.
+[
+5
+]
+Project 20385 differs from its predecessor by greater dimensions and displacement. They have a steel hull and composite superstructure, with a bulbous bow and nine
+watertight subdivisions
+. Compared with the
+Soobrazitelny
+,
+Boikiy
+,
+Sovershennyy
+and
+Stoikiy
+ships, which are fitted with Redut air defense VLS system of 12 launchers on the bow, these new ships are equipped with a UKSK VLS system comprising eight launchers for either Kalibr, Oniks or Zircon anti-ship/cruise missiles. The Redut VLS system with 16 launchers has been placed on the stern. Another difference is the lack of the aft mast above the helicopter hangar, and single integrated mainmast that no longer includes separate open shelves for artillery and navigation radars.
+Construction and career
+[
+edit
+]
+Provornyy
+was
+laid down
+on 25 July 2013, and
+launched
+in November 2019 by
+Severnaya Verf
+in
+Saint Petersburg
+.
+[
+6
+]
+The transfer of the corvette to the fleet had been scheduled for the end of 2022.
+[
+7
+]
+[
+8
+]
+The ship will become part of the Joint Forces Command in northeastern Russia and will be based in
+Kamchatka
+.
+[
+9
+]
+On 17 December 2021,
+Provornyy
+caught fire while being fitted out at Severnaya Verf, St. Petersburg.
+[
+10
+]
+Nearly 170 firefighters were dispatched to deal with the incident, and it is reported that the fire covered almost the entire deck of the corvette.
+[
+11
+]
+Three construction workers have been injured, with two of them being hospitalised.
+[
+12
+]
+However, no fatalities have been reported, and there was no construction occurring at the time of the fire.
+[
+13
+]
+Despite the fire's scale and intensity, the hull of
+Provornyy
+was not damaged. The destroyed superstructure, which will be dismantled, did not contain any equipment.
+Severnaya Verf
+has stated that they are conducting negotiations to build a new superstructure.
+[
+14
+]
+It was subsequently reported that a rebuild of the ship might take five years.
+[
+15
+]
+[
+16
+]
+At the Neva-2023 exhibition, the head of
+Severnaya Verf
+stated that all damaged hull sections of
+Provornyy
+have been restored, and the ship was planned to be relaunched by May 2024.
+[
+17
+]
+The corvette was re-launched in June 2024 and had been projected to possibly join the fleet by the end of 2025.
+[
+18
+]
+However, as of the end of 2025 further progress had not yet been reported.
+References
+[
+edit
+]
+↑
+Grotnik, Tomasz (24 June 2024).
+"Russia launches second Gremyashchy-class corvette"
+.
+Naval News
+. Retrieved
+8 September
+2025
+.
+↑
+Grotnik, Tomasz (24 June 2024).
+"Russia launches second Gremyashchy-class corvette"
+.
+Naval News
+. Retrieved
+8 September
+2025
+.
+↑
+"Russian Navy corvette Provorny may be restored in five years after shipyard fire — source"
+.
+↑
+"Russia To Lay Down Two New Project 20380 Corvettes Instead of Improved Version Project 20385"
+. Navy Recognition. 2015-01-30.
+Archived
+from the original on 8 April 2015
+. Retrieved
+2015-07-27
+.
+↑
+"Gremyashchiy fully equip with engine"
+.
+Severnaya Verf
+. 19 May 2016.
+Archived
+from the original on 23 June 2016
+. Retrieved
+3 November
+2019
+.
+↑
+bmpd (2020-01-02).
+"Корвет "Ретивый" выведен из эллинга Северной верфи"
+.
+bmpd
+. Retrieved
+2021-03-04
+.
+↑
+navy_korabel (2019-08-01).
+"Строительство боевых кораблей океанской и дальней морской зоны для ВМФ РФ на 01.08.2019"
+.
+Флот открытого океана: третья попытка
+. Retrieved
+2021-03-04
+.
+↑
+Рамм, Роман Крецул, Алексей (2021-02-08).
+"
+"Проворным" темпом: новейший российский корвет идет на северо-восток"
+.
+Известия
+(in Russian)
+. Retrieved
+2021-03-04
+.
+{{
+cite web
+}}
+:  CS1 maint: multiple names: authors list (
+link
+)
+↑
+Рамм, Роман Крецул, Алексей (2021-02-08).
+"
+"Проворным" темпом: новейший российский корвет идет на северо-восток"
+.
+Известия
+(in Russian)
+. Retrieved
+2021-03-04
+.
+{{
+cite web
+}}
+:  CS1 maint: multiple names: authors list (
+link
+)
+↑
+"Fire Engulfs Russian Warship Under Construction"
+.
+military.com
+. 17 December 2021
+. Retrieved
+17 December
+2021
+.
+↑
+"The fire covered almost the entire corvette under construction"
+.
+Interfax
+. 17 December 2021
+. Retrieved
+17 December
+2021
+.
+↑
+"Two victims of the fire on the territory of the Severnaya Verf plant were taken to the hospital"
+.
+Interfax
+. 17 December 2021
+. Retrieved
+17 December
+2021
+.
+↑
+"There is a chance to save a warship burning at a shipyard in St. Petersburg"
+.
+Interfax
+. 17 December 2021
+. Retrieved
+17 December
+2021
+.
+↑
+"The hull of the "Provorny" corvette was not damaged"
+.
+TASS
+. 20 December 2021
+. Retrieved
+20 December
+2021
+.
+↑
+"Russian Navy corvette Provorny may be restored in five years after shipyard fire — source"
+.
+↑
+"Russia's Fire-Damaged Provorny Corvette May Be Restored In 2026"
+. navalnews.com. 28 December 2021
+. Retrieved
+28 December
+2021
+.
+↑
+"Корпус корвета "Проворный" восстановили после пожара"
+.
+flotprom.ru
+(in Russian). 21 September 2023.
+↑
+Grotnik, Tomasz (24 June 2024).
+"Russia launches second Gremyashchy-class corvette"
+.
+Naval News
+. Retrieved
+8 September
+2025
+.
+v
+t
+e
+Gremyashchiy
+-class corvettes
+Gremyashchiy
+Provornyy
+Buiniy
+Razumnyy
+Bystriy
+Retivy
+Unnamed
+Unnamed
+Preceded by:
+Steregushchiy
+class
+Followed by: none
+List of corvettes of the Russian Navy
+Retrieved from "
+https://en.wikipedia.org/w/index.php?title=Russian_corvette_Provornyy&oldid=1360966269
+"
+Categories
+:
+2019 ships
+Ships built at Severnaya Verf
+Hidden categories:
+Articles with short description
+Short description is different from Wikidata
+Ship infoboxes without an image
+CS1 maint: multiple names: authors list
+CS1 Russian-language sources (ru)
+This page was last edited on 24 June 2026, at 20:02
+(UTC)
+.
+Page was rendered with
+Parsoid
+.
+Text is available under the
+Creative Commons Attribution-ShareAlike 4.0 License
+;
+additional terms may apply. By using this site, you agree to the
+Terms of Use
+and
+Privacy Policy
+. Wikipedia® is a registered trademark of the
+Wikimedia Foundation, Inc.
+, a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Russian corvette
+Provornyy
+2 languages
+Add topic

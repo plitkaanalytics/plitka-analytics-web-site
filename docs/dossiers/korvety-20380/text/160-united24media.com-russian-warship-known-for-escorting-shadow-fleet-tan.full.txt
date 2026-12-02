@@ -1,0 +1,220 @@
+URL:         https://united24media.com/world/russian-warship-known-for-escorting-shadow-fleet-tankers-intercepts-danish-sea-drone-20937
+Кінцевий:    https://united24media.com/world/russian-warship-known-for-escorting-shadow-fleet-tankers-intercepts-danish-sea-drone-20937
+Заголовок:   Russian Corvette Guarding Shadow Fleet Tankers Shadows Danish Drone Off Bornholm
+Дата публ.:  2026-07-21
+Завантажено: 2026-11-25 09:22 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 92179
+Оригінал:    raw/160-united24media.com-russian-warship-known-for-escorting-shadow-fleet-tan.html
+sha256:      383ffbbe4c31b07e5a473bd98ea4671525573d34482a7ed6cebab4f7f5ef4062
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 19
+==============================================================================
+Russian Warship Known for Escorting Shadow Fleet Tankers Intercepts Danish Sea Drone — UNITED24 Media
+Privacy Policy | How We Protect Your Data at UNITED24 Media
+The Russian corvette “Sobrasitelny,” with the call sign 531, is sailing near the oil tanker “Kira K” in the Baltic Sea. (Source: Getty Images)
+The Danish-built sea drone “Stormborn Xwave.” (Source: Stormborn/TV2)
+How a Danish Wildfire Startup Ended Up Powering Ukraine’s GPS-Free Strike Drones
+A radar image shows with light blue traces of an aircraft that repeatedly passes the sea drone. (Source: Stormborn/TV2)
+We report the war as it unfolds directly from the people and places most affected by it. Your support helps us bring these stories to the world.
+Zelenskyy and Danish Defense Minister Discuss Impending Drone Deal and New Military Support for Ukraine
+What the Four Nordic Countries Got Right About Supporting Ukraine
+Denmark Puts $660M Behind Ukraine’s Weapons Pipeline, Including Drones and Artillery
+Russia’s War Machine Turns to Asian Workers as Military Manpower Shortages Mount
+Russian Warship Suspected of Jamming GPS Signals for 140 Passenger Flights Near the UK
+UK Intelligence Issues Urgent Russian Sabotage Warning to Firms Supplying Ukraine’s Military
+“The Hungarian People Stand With You”—Magyar Meets Zelenskyy in First Official Talks
+© 2026 UNITED24. All rights reserved.
+Get essential frontline, diplomacy, and defense tech stories from Ukraine in one short weekly email.
+We will send you only important information
+This site is protected by reCAPTCHA and the Google
+Make UNITED24 Media a preferred source on Google and get our exclusive reporting and military analysis from inside Ukraine.
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russian Warship Known for Escorting Shadow Fleet Tankers Intercepts Danish Sea Drone — UNITED24 Media
+es
+en
+Newsletter
+Support Us
+Account
+Latest News
+War in Ukraine
+Defense Tech
+Investigations
+World
+Life in Ukraine
+Opinion
+Inside Ukraine
+See all
+Photoreports
+Videoreports
+Web-stories
+Language
+en
+Language
+English
+Español
+Search
+Latest News
+War in Ukraine
+Defense Tech
+Investigations
+World
+Life in Ukraine
+Opinion
+Inside Ukraine
+Inside Ukraine
+See all
+Photoreports
+Videoreports
+Web-stories
+Newsletter
+Account
+About us
+Our team
+Privacy Policy | How We Protect Your Data at UNITED24 Media
+Home
+World
+Category
+World
+Russian Warship Known for Escorting Shadow Fleet Tankers Intercepts Danish Sea Drone
+Jul 21, 2026 13:50
+Updated Jul 22, 2026 14:32
+2 min read
+Prefer U24 Media on Google
+Authors
+Cyril Barabaltchouk
+News Writer
+The Russian corvette “Sobrasitelny,” with the call sign 531, is sailing near the oil tanker “Kira K” in the Baltic Sea. (Source: Getty Images)
+A Russian corvette operating with a disabled position transponder intercepted a Danish unmanned sea drone testing advanced radar capabilities southeast of Bornholm,
+TV2
+reported on July 11.
+The ship
+shadowed
+the vessel and launched an aerial drone to inspect it from a distance of just a few feet.
+We bring you stories from the ground.
+Your support keeps our team in the field.
+DONATE NOW
+The incident took place on June 25, approximately 30 kilometers off the coast of Bornholm, where Danish defense startup Stormborn was conducting sea trials for its “Stormborn Xwave” unmanned surface vessel. TV2 reported that the marine drone was equipped with radar and sonar systems from defense manufacturers Terma and Mydefence when the Russian Steregushchiy-class corvette Soobrazitelny (hull number 531) closed in to a distance of approximately 200 meters in an area known for sparse Danish coastal radar coverage.
+The Danish-built sea drone “Stormborn Xwave.” (Source: Stormborn/TV2)
+The Corvette has been previously seen on several occasions escorting ships from the Russian shadow fleet.
+While maintaining its position alongside the anchored Danish drone, the Russian warship launched a small reconnaissance drone that circled directly above the test vessel to examine its sensor suite, according to operator Simon Hviid’s statements obtained by TV2.
+Read more
+Category
+War in Ukraine
+How a Danish Wildfire Startup Ended Up Powering Ukraine’s GPS-Free Strike Drones
+Jul 14, 2026 14:31
+“It was a wild experience. All of a sudden it was just there,” Hviid said, noting that “the Russians set the course directly towards us” as the drone’s military radar signals drew their attention.
+A radar image shows with light blue traces of an aircraft that repeatedly passes the sea drone. (Source: Stormborn/TV2)
+Stormborn CEO Frederik Søndergaard Hansen confirmed that the incident represents the first time a Russian surveillance operation of this nature has been documented in high resolution so close to Danish territory, adding that all radar logs, sensor data, and video footage were immediately handed over to the Danish Navy’s maritime surveillance operations.
+“I would say that this is the first time that it has succeeded in image documenting a drone so close to Danish territory,” Hansen said, adding, “We lay down there to monitor an area that the Danish Defence has a hard time keeping an eye on.”
+The encounter reflects growing naval tensions in the Baltic Sea, where Russian warships increasingly shadow Western vessels and escort shadow fleet oil tankers seeking to circumvent international price caps.
+Earlier, the same Russian corvette had drawn attention when it
+confronted
+Greenpeace activists near a Russian-linked oil tanker in nearby waters.
+Discuss this article:
+PERPLEXITY
+CHATGPT
+CLAUDE
+GEMINI
+Truth is Under Attack
+We report the war as it unfolds directly from the people and places most affected by it. Your support helps us bring these stories to the world.
+SUPPORT
+Related articles
+Author
+Katherina Popilnichenko
+Category
+War in Ukraine
+Zelenskyy and Danish Defense Minister Discuss Impending Drone Deal and New Military Support for Ukraine
+Jun 29, 2026 21:43
+Author
+Illia Kabachynskyi
+Category
+World
+What the Four Nordic Countries Got Right About Supporting Ukraine
+Jun 29, 2026 15:59
+Author
+Vlad Litnarovych
+Category
+World
+Denmark Puts $660M Behind Ukraine’s Weapons Pipeline, Including Drones and Artillery
+Jul 01, 2026 12:01
+Tags:
+Russia
+Denmark
+Shadow Fleet
+Naval forces
+Drone warfare
+Drone Development
+Drone interception
+Sea drones
+Naval warfare
+Share:
+Facebook
+Telegram
+Twitter
+Reddit
+Copy Link
+World
+See all
+Author
+Dariia Mykhailenko
+Category
+World
+Russia’s War Machine Turns to Asian Workers as Military Manpower Shortages Mount
+Nov 25, 2026 11:06
+Author
+Katherina Popilnichenko
+Category
+World
+Russian Warship Suspected of Jamming GPS Signals for 140 Passenger Flights Near the UK
+Nov 24, 2026 22:28
+Author
+Katherina Popilnichenko
+Category
+World
+UK Intelligence Issues Urgent Russian Sabotage Warning to Firms Supplying Ukraine’s Military
+Nov 24, 2026 21:48
+Author
+Katherina Popilnichenko
+Category
+World
+“The Hungarian People Stand With You”—Magyar Meets Zelenskyy in First Official Talks
+Nov 24, 2026 20:32
+Latest News
+War in Ukraine
+Defense Tech
+Investigations
+World
+Life in Ukraine
+Opinion
+Inside Ukraine
+Support
+About us
+Our team
+Privacy Policy | How We Protect Your Data at UNITED24 Media
+© 2026 UNITED24. All rights reserved.
+Your Ukraine Weekly briefing
+Get essential frontline, diplomacy, and defense tech stories from Ukraine in one short weekly email.
+Thank you for subscription!
+We will send you only important information
+Email*
+Subscribe
+Back to homepage
+This site is protected by reCAPTCHA and the Google
+Privacy Policy
+and
+Terms of Service
+apply
+Choose your language
+English
+Español
+Select language
+Select
+Never miss a frontline update
+Make UNITED24 Media a preferred source on Google and get our exclusive reporting and military analysis from inside Ukraine.
+ADD US ON GOOGLE

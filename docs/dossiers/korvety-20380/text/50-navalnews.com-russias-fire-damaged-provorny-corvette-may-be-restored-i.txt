@@ -1,0 +1,27 @@
+URL:         https://www.navalnews.com/naval-news/2021/12/russias-fire-damaged-provorny-corvette-may-be-restored-in-2026/
+Кінцевий:    https://www.navalnews.com/naval-news/2021/12/russias-fire-damaged-provorny-corvette-may-be-restored-in-2026/
+Заголовок:   Russia's Fire-damaged Provorny Corvette may be restored in 2026 - Naval News
+Дата публ.:  2021-12-28
+Завантажено: 2026-11-24 08:35 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 381803
+Оригінал:    raw/50-navalnews.com-russias-fire-damaged-provorny-corvette-may-be-restored-i.html
+sha256:      1907e0ad3e8f8b591f527cd29acec11380bfee2ea7fb31693982527b5c38f2cd
+Витяг:       trafilatura
+
+==============================================================================
+*TASS Russian news agency*
+
+*“It will take at least five years to restore the Provorny,” *he said.
+
+The final conclusions will be made by the United Shipbuilding Corporation and Severnaya Verf Shipyard, he added.
+
+The source told TASS:
+
+“The main issue is the state of cables after fire. If they are in a proper state, it is possible to overhaul the corvette in five years. If they have to be replaced, the warship has to be actually built anew,”
+
+
+The construction of the superstructure for the *Provorny* may take three years. *“At least a year will pass since the reception of the superstructure to the float. The final construction and factory running trials will take the same time,” *he said.
+
+The *Provorny* caught fire on December 17. The hull was not damaged, but the superstructure has to be pulled down.
+
+The *Provorny* of project 20385 was laid in 2013 and had to join the Navy in late 2022. The Severnaya Verf Shipyard is also building the ** Gremyashchy corvette**. The source estimated that the Russian Navy needs 18 corvettes of projects 20385 and 20386.

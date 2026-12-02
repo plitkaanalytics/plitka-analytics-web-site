@@ -1,0 +1,241 @@
+URL:         https://maritime-executive.com/article/russian-navy-struggles-to-maintain-a-mediterranean-presence
+Кінцевий:    https://maritime-executive.com/article/russian-navy-struggles-to-maintain-a-mediterranean-presence
+Заголовок:   Russian Navy Struggles to Maintain a Mediterranean Presence
+Дата публ.:  2025-09-29
+Завантажено: 2026-11-25 09:20 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 168617
+Оригінал:    raw/143-maritime-executive.com-russian-navy-struggles-to-maintain-a-mediterran.html
+sha256:      99175be009724c74fc3f6faf3d149c46d2ab10b8520908233f48e48ece4db1dd
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 22
+==============================================================================
+Three Tankers Hit Within Minutes in Strait of Hormuz
+Op-Ed: Ports May Only Have Seconds to React to a Cyber Attack
+Var Energi Buys ConocoPhillips' Norwegian Offshore Business
+Trump Administration Invests in Philippines' Defenses in S. China Sea
+The corvette Boiky may be the Russian Navy's sole warship in the Mediterranean at present (Royal Navy file image)
+Stay on Top of the Daily Maritime News
+Nine Charged With Murder in Connection With Northern Cyprus Ferry Sinking
+Shipping Corporation of India Opens Tenders for $3B Fleet Expansion
+Salvage of Drone-Damaged Freighter Mariam M Proceeds in Fits and Starts
+Canada to Build New Multimodal Port in the Great Lakes
+Op-Ed: The Owners Behind a Pacific Cable Partnership
+Barrels Without Borders? Alaska's Oil Revival and the Jones Act Fleet
+Op-Ed: Why the UN's Shipping Agency Must Adopt Its Climate Agreement
+U.S. Military Supremacy in Asia is Over
+Standardization is Key to Boosting Economies of Scale
+When a Swedish Program to Investigate Engine Room Fires was Launched
+Seafarers Must Adapt to the Rapid Evolution of Piracy
+Understanding Trim back in 1972
+The latest news in your inbox daily.
+© Copyright 2026 The Maritime Executive, LLC. All rights reserved.
+You're in. Thanks for subscribing.
+If you're new, check your inbox to confirm your subscription.
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russian Navy Struggles to Maintain a Mediterranean Presence
+Go
+SUBSCRIBE FREE
+Tuesday, November 24, 2026
+Media Kit
+news
+Features
+Podcasts
+Magazine
+Newsletter
+Advertise
+Directory
+Subscribe
+News
+Piracy News
+Shipbuilding News
+Cruise Ship News
+Ports News
+Salvage News
+Training News
+Government News
+Environment News
+Corporate News
+Features
+Podcasts
+Magazine
+Newsletter
+Advertise
+Directory
+Media Kit
+Contact
+TOP
+STORIES
+Three Tankers Hit Within Minutes in Strait of Hormuz
+Published
+				by
+The Maritime Executive
+Op-Ed: Ports May Only Have Seconds to React to a Cyber Attack
+Published
+				by
+Chris Wolski
+Var Energi Buys ConocoPhillips' Norwegian Offshore Business
+Published
+				by
+The Maritime Executive
+Trump Administration Invests in Philippines' Defenses in S. China Sea
+Published
+				by
+The Maritime Executive
+6371
+Views
+Russian Navy Struggles to Maintain a Mediterranean Presence
+The corvette Boiky may be the Russian Navy's sole warship in the Mediterranean at present (Royal Navy file image)
+By
+The Maritime Executive
+2025-09-29 17:39:15
+For a short period last week, the Russian Navy may have been without a presence in the Mediterranean.
+After a port visit to Algiers, which ended on September 18, the Russian Kilo Class submarine RFS
+Novorossiksk
+(B261), escorted by the Goryn-class tug
+Yakov Grebelskiy,
+have now both left the Mediterranean. The vessels were spotted by
+@key2med
+’s Gibraltar Coast Watchers sailing westwards through the Straits on September 26.
+There had been reports by the often-accurate Russian Telegram channel VChK-OGPU that the submarine had been disabled by a fuel leak. But in imagery from atop the Rock, the submarine was clearly making the transit at speed under its own power.
+????ALGERIA | RUSSIA | NAVY |
+As part of the Algerian-Russian military cooperation, the Russian Black Sea and Baltic fleets, featuring the submarine "Novorossiisk" and the rescue tug "Iakov Grebelskii," are currently docked at the Port of Algiers, with their stay scheduled to…
+pic.twitter.com/YsTugo0XBp
+— AlgeriaWorld (@AlgerieWorld)
+September 15, 2025
+Social media reporting of the Russian Navy port visit to Algiers
+As the submarine left the Mediterranean, the Steregushchy-class corvette RFS
+Boiky
+(F532) entered, escorting the well-known arms carrier
+Sparta IV
+(IMO 9743033). The
+Sparta IV’s
+declared destination is Port Said, scheduled to arrive on October 4, but Russian arms runners habitually declare a false destination to disguise their true intentions.
+At the beginning of
+#Russia
+’s invasion of Ukraine, there were 10 Russian warships in the Mediterranean, including two cruisers and two submarines. Today, we are seeing only a single corvette escorting a cargo ship.
+https://t.co/cB5Er1hu4u
+— itamilradar (@ItaMilRadar)
+September 27, 2025
+If the
+Sparta IV
+makes it to Tartus, it will be an indication that recent discussions between the Russians and the Syrian government have reached some understanding about future cooperation. Potential terms could involve deliveries of oil and spare parts for Russian military equipment, the mainstay of what remains of Syria’s armed forces.
+Stay on Top of the Daily Maritime News
+The maritime news
+that matters most
+Get the latest maritime news delivered to your inbox daily.
+Subscribe Free
+The
+@italmilradar
+website noted that the two Russian movements through the Straits of Gibraltar in opposite directions had been monitored by a US Navy Poseidon P-8A maritime surveillance aircraft operating out of Sigonella in Sicily.
+As an indication of a Russian intent to maintain a presence in the Mediterranean, the Russian Northern Fleet tanker
+Kama
+(MMSI 273540290) entered the Mediterranean in the middle of September. On the basis of AIS data, it looks to have replaced its sister oiler
+Vyazma
+on station in the Al Hoceima anchorage off the Moroccan coast.
+MORE
+TOP STORIES
+Nine Charged With Murder in Connection With Northern Cyprus Ferry Sinking
+Shipping Corporation of India Opens Tenders for $3B Fleet Expansion
+Salvage of Drone-Damaged Freighter Mariam M Proceeds in Fits and Starts
+Canada to Build New Multimodal Port in the Great Lakes
+TRENDING
+STORIES
+Three Tankers Hit Within Minutes in Strait of Hormuz
+Op-Ed: Ports May Only Have Seconds to React to a Cyber Attack
+Var Energi Buys ConocoPhillips' Norwegian Offshore Business
+Trump Administration Invests in Philippines' Defenses in S. China Sea
+EDITORIALS
+Op-Ed: Ports May Only Have Seconds to React to a Cyber Attack
+Op-Ed: The Owners Behind a Pacific Cable Partnership
+Barrels Without Borders? Alaska's Oil Revival and the Jones Act Fleet
+Op-Ed: Why the UN's Shipping Agency Must Adopt Its Climate Agreement
+U.S. Military Supremacy in Asia is Over
+BLOGS
+Standardization is Key to Boosting Economies of Scale
+When a Swedish Program to Investigate Engine Room Fires was Launched
+Seafarers Must Adapt to the Rapid Evolution of Piracy
+Understanding Trim back in 1972
+The Maritime News
+That Matters Most
+The latest news in your inbox daily.
+Subscribe Free
+SUBSCRIPTIONS
+SUBSCRIBE
+Print
+Digital
+Newsletter
+Renew
+Subscribe Now
+RELATED
+STORIES
+‹
+Tugs & Salvage
+News
+Three Tankers Hit Within Minutes in Strait of Hormuz
+Ports
+News
+Op-Ed: Ports May Only Have Seconds to React to a Cyber Attack
+Offshore
+News
+Var Energi Buys ConocoPhillips' Norwegian Offshore Business
+Government
+News
+Trump Administration Invests in Philippines' Defenses in S. China Sea
+Tugs & Salvage
+News
+Nine Charged With Murder in Connection With Northern Cyprus Ferry Sinking
+Business
+News
+Shipping Corporation of India Opens Tenders for $3B Fleet Expansion
+Tugs & Salvage
+News
+Salvage of Drone-Damaged Freighter Mariam M Proceeds in Fits and Starts
+Ports
+News
+Canada to Build New Multimodal Port in the Great Lakes
+›
+SUBSCRIPTIONS
+SUBSCRIBE
+Print
+Digital
+Newsletter
+Renew
+Subscribe Now
+Show Comments
+About Us
+Advertise
+Media Kit
+Newsletter
+Contact Us
+Privacy Policy
+Site Map
+News
+Features
+Podcasts
+Magazine
+Newsletter
+Blogs
+Directory
+Jobs
+Shipping
+Offshore
+Piracy
+Shipbuilding
+Cruise Ship
+Ports
+Tug & Salvage
+Training
+Government
+Environment
+Business
+Subscribe
+© Copyright 2026 The Maritime Executive, LLC. All rights reserved.
+×
+You're in. Thanks for subscribing.
+If you're new, check your inbox to confirm your subscription.

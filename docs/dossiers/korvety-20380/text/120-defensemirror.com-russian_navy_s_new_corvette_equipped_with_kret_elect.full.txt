@@ -1,0 +1,179 @@
+URL:         https://defensemirror.com/news/13552/Russian_Navy_s_New_Corvette_Equipped_With_KRET_Electronic_Warfare_Systems
+Кінцевий:    https://defensemirror.com/news/13552/Russian_Navy_s_New_Corvette_Equipped_With_KRET_Electronic_Warfare_Systems
+Заголовок:   Russian Navy's New Corvette Equipped With KRET Electronic Warfare Systems
+Дата публ.:  2015-07-24
+Завантажено: 2026-11-25 08:37 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 58535
+Оригінал:    raw/120-defensemirror.com-russian_navy_s_new_corvette_equipped_with_kret_elect.html
+sha256:      052052a264097d51ffc481aa42e24aa92f68888a21482d50c61e3077a20153a2
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 26
+==============================================================================
+Russian Navy's New Corvette Equipped With KRET Electronic Warfare Systems
+Rostec, ST Electronics MOU on Surveillance, Security Management Tech
+Rostecs Security Technologies and ST Electronics have signed a memorandum of understanding for cooperation in surveillance, integrated systems for security management, creation of security management situation centers besides intelligent control systems for the transport of...
+Rostec Offers Communication Systems Upgrade For India’s Su-30MKI Fighters
+Russias United Instrument Manufacturing Corporation (UIMC) has offered to upgrade the communications systems modules of the Su-30MKI fighters.
+A press release from Rostec, the parent company of UIMC said that presentations will be made to the...
+Rostec, AVIC Sign Agreement To Increase Joint Partnerships
+Rostec Corporation and the Chinese Industrial Aviation Corporation (AVIC) have reached an agreement regarding strategic cooperation, which will significantly increase interaction between the two companies.
+According to a statement from Rostec, plans are being made to...
+Poland, U.K. to Develop CAMM-MR Missile with Range Exceeding 100 km
+Ukraine Receives First German-Made Lynx KF41 Infantry Fighting Vehicles
+Russia Unveils Drone Detector Capable of Capturing UAV Video from 1km
+BlackSky Acquires EpochGeo to Expand AI-Powered Defense Intelligence Capabilities
+China’s J-10 Fighter Jet: Becoming Obsolete at Home but Export Success Abroad
+One Month Since U.S., Israeli War Against Iran: Who Is Gaining?
+One month after the United States and Israel launched coordinated strikes on Iran on February 28 the conflict has expanded...
+Modern Tank Showdown: T-90MS, Leopard 2A7, M1E3 Abrams Compared
+Main Battle Tanks (MBTs) have shown their mettle in recent conflicts such as in Ukraine despite being increasingly vulnerable to...
+European Nations Prioritizing Europe-made IRIS-T & SAMP-T over American Patriot Air Defense Systems?
+European nations looking to procure new air defense systems appear to be giving the much-vaunted American Patriot a miss in...
+Russian T-90MS Crew Discuss Future Upgrades
+Defense Mirror spoke with the crew members of the Russian T-90MS main battle tank, produced by UralVagonZavod
+China's Mass-produced J-35A Aircraft Set to Disrupt Global Stealth Fighter Market
+China is aiming to disrupt the global stealth fighter market by mass-producing its fifth-generation J-35A at a pace comparable to...
+Subscribe to Defensemirror.com Newsletter
+© 2026 DefenseMirror.com - ALL RIGHTS RESERVED
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russian Navy's New Corvette Equipped With KRET Electronic Warfare Systems
+Home
+About Us
+Advertise
+Contact Us
+RSS
+Videos
+EVENTS / EDITORIAL CALENDAR
+Features / Interviews
+NEWSLETTER
+DefenceMirror
+Toggle navigation
+Home
+About Us
+Advertise
+Contact Us
+RSS
+Videos
+EVENTS / EDITORIAL CALENDAR
+Features / Interviews
+NEWSLETTER
+Land
+Armored Vehicles & Tanks
+Unmanned Systems & Robots
+Ordnance & Artillery
+Small Arms
+Personnel Equipment
+Air
+Fighter Aircraft
+Transport
+Armament
+Helicopters
+Unmanned
+Engines
+Naval
+Aircraft Carriers
+Warships
+Submarines
+Weaponry
+Unmanned
+Missiles / Space
+Military Satellites
+Air Defense
+Missile Technology
+C4ISR
+Artificial Intelligence
+Radars & Sensors
+Cyber Security
+Electronic Warfare
+Laser Weapons
+Civil Aviation
+Airlines
+Manufacturers
+MRO
+Ticketing
+Accidents
+Engines
+Pilot Training
+Defense Economy
+Mergers & Acquisitions
+Management Appointments
+Market Trends & Finance
+Training & Simulation
+Sanctions
+Bribery & Fraud
+Conflict / Wars
+Companies
+Countries
+Rostec Corp.
+Authors
+Manoj G
+Russian Federation
+Russian Navy's New Corvette Equipped With KRET Electronic Warfare Systems
+Our Bureau
+03:00 PM, July 24, 2015
+4847
+The Russian Navy commissions its latest corvette at the Amur Shipbuilding Plant, outfitted with electronic warfare systems developed by KRET enterprises.
+The corvette will join the Pacific Fleet's naval forces and is equipped with guided missiles.
+This ship is the third Project 20380 corvette to be built at the Amur Shipbuilding Plant for the Pacific Fleet. As stated by Roman Martov, head of the Pacific Fleet’s press service, the plant will commission another Project 20380 corvette by the end of this year.
+The Russian Navy’s combat forces already have four ships from this project: Steregushchy, Soobrazitelny, Boiky, and Stoiky. All of these are part of the Baltic Sea Fleet. Two months ago, the corvette Sovershenny was also commissioned. The ship is currently being outfitted with equipment. After completing tests, the ship will become part of the Pacific Fleet. The new corvettes will serve as the foundation of the Russian Navy in the near maritime zone.
+Project 20380 corvettes are designed to combat the enemy’s surface ships and submarines, as well as to support amphibious assaults during special operations. They have a displacement of about 2,000 tons and a length of 100 meters, can reach speeds up to 27 knots, and can travel autonomously up to 4,000 miles.
+The ships have a flush steel hull and superstructure made from laminated composite materials to enable stealth technology.
+Also Read
+Rostec, ST Electronics MOU on Surveillance, Security Management Tech
+July 16, 2015 @ 08:42 AM
+Rostecs Security Technologies and ST Electronics have signed a memorandum of understanding for cooperation in surveillance, integrated systems for security management, creation of security management situation centers besides intelligent control systems for the transport of...
+Rostec Offers Communication Systems Upgrade For India’s Su-30MKI Fighters
+February 8, 2015 @ 01:40 PM
+Russias United Instrument Manufacturing Corporation (UIMC) has offered to upgrade the communications systems modules of the Su-30MKI fighters.
+A press release from Rostec, the parent company of UIMC said that presentations will be made to the...
+Rostec, AVIC Sign Agreement To Increase Joint Partnerships
+November 11, 2014 @ 10:21 AM
+Rostec Corporation and the Chinese Industrial Aviation Corporation (AVIC) have reached an agreement regarding strategic cooperation, which will significantly increase interaction between the two companies.
+According to a statement from Rostec, plans are being made to...
+Latest News
+Poland, U.K. to Develop CAMM-MR Missile with Range Exceeding 100 km
+November 25, 2026 @ 09:06 AM
+Ukraine Receives First German-Made Lynx KF41 Infantry Fighting Vehicles
+November 25, 2026 @ 08:54 AM
+Russia Unveils Drone Detector Capable of Capturing UAV Video from 1km
+November 25, 2026 @ 08:39 AM
+BlackSky Acquires EpochGeo to Expand AI-Powered Defense Intelligence Capabilities
+November 25, 2026 @ 05:55 AM
+All News
+FEATURES/INTERVIEWS
+China’s J-10 Fighter Jet: Becoming Obsolete at Home but Export Success Abroad
+Chinas J-10 jet, a 4
+One Month Since U.S., Israeli War Against Iran: Who Is Gaining?
+One month after the United States and Israel launched coordinated strikes on Iran on February 28 the conflict has expanded...
+Modern Tank Showdown: T-90MS, Leopard 2A7, M1E3 Abrams Compared
+Main Battle Tanks (MBTs) have shown their mettle in recent conflicts such as in Ukraine despite being increasingly vulnerable to...
+European Nations Prioritizing Europe-made IRIS-T & SAMP-T over American Patriot Air Defense Systems?
+European nations looking to procure new air defense systems appear to be giving the much-vaunted American Patriot a miss in...
+Russian T-90MS Crew Discuss Future Upgrades
+Defense Mirror spoke with the crew members of the Russian T-90MS main battle tank, produced by UralVagonZavod
+China's Mass-produced J-35A Aircraft Set to Disrupt Global Stealth Fighter Market
+China is aiming to disrupt the global stealth fighter market by mass-producing its fifth-generation J-35A at a pace comparable to...
+MORE
+defensemirror.com
+Subscribe to Defensemirror.com Newsletter
+*
+indicates required
+First Name
+*
+Email Address
+*
+&nbps;
+Home
+About Us
+Editorial Calendar
+Advertise
+Newsletter
+Contact Us
+RSS
+© 2026 DefenseMirror.com - ALL RIGHTS RESERVED

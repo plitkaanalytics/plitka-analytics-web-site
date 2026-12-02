@@ -1,0 +1,202 @@
+URL:         https://roe.ru/eng/catalog/naval-systems/shipborne-electronic-systems/zaslon-eng
+Кінцевий:    https://web.archive.org/web/20240815184547id_/https://roe.ru/eng/catalog/naval-systems/shipborne-electronic-systems/zaslon-eng/
+Заголовок:   Multipurpose radar Zaslon | Catalog Rosoboronexport
+Дата публ.:  2024-01-01
+Завантажено: 2026-11-25 08:33 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 59823
+Оригінал:    raw/95-roe.ru-zaslon-eng.html
+sha256:      2b896a3aedda8d9f6317b74c2052a255e22874c47dcfe37945cece4a22441b29
+Витяг:       trafilatura
+Примітка:    оригінал недоступний (0), узято з Wayback
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 8
+==============================================================================
+Multipurpose radar  Zaslon  | Catalog Rosoboronexport
+Russia’s military-technical cooperation
+Special weapons and ammunitions
+Surface ships, ships and boats
+Training facilities and naval station infrastructure
+6P67/6P67-1 KORD Assault Rifle
+Manual for foreign companies and organizations
+107076, Moscow, Str. Stromynka 27
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Multipurpose radar  Zaslon  | Catalog Rosoboronexport
+Home
+Rosoboronexport
+Status
+Leadership
+Corporate strategy
+Partner countries
+Partners
+History of the company
+Russia’s military-technical cooperation
+Products
+Land forces
+Aerospace systems
+Naval systems
+Air defence systems
+Special weapons and ammunitions
+Security systems
+Hunting and sport weapons
+Press office
+Press releases
+Photo
+Video
+Contacts
+Corporate style
+Exhibitions
+Contacts
+ENG
+RUS
+ESP
+ENG
+RUS
+ESP
+Home
+Rosoboronexport
+Status
+Leadership
+Corporate strategy
+Partner countries
+Partners
+History of the company
+Russia’s military-technical cooperation
+Products
+Land forces
+Aerospace systems
+Naval systems
+Air defence systems
+Special weapons and ammunitions
+Security systems
+Hunting and sport weapons
+Press office
+Press releases
+Photo
+Video
+Contacts
+Corporate style
+Exhibitions
+Contacts
+Enter the query
+Naval systems
+All categories
+Surface ships, ships and boats
+Submarines
+Shipborne weapons
+Shipborne electronic systems
+Stationary electronic systems
+Coastal weapon systems
+Training facilities and naval station infrastructure
+All categories
+download archive
+QR code:
+Download
+in pdf format
+pdf
+473 kb
+doc
+11 kb
+Share
+Similar products
+Project 21635.1 Sarsar
+Small missile ship
+6P67/6P67-1 KORD Assault Rifle
+5.45mm Assault Rifle
+"Gamma-DE" (67N6E)
+Air defence radar
+Club–N
+Integrated missile system
+Zaslon
+Multipurpose radar
+Innovations at the first frontier
+New generation shipborne radar
+►
+modular multipurpose system;
+►
+fast adaptation to different situations and priority tasks of a ship;
+►
+operation at several frequency bands simultaneously;
+►
+simultaneous control over ECM, air defence and striking systems;
+►
+full automation of combat activities and substantial jamming immunity.
+Zaslon radar system is designed for sea-surface and signal environment awareness in active and passive modes; generating active jamming and controlling over passive jamming systems; issuing target designation data to guided and anti-aircraft missile systems and providing fire control of SAMs and artillery.
+Zaslon includes main control system, X-band 3D radar with fixed phased antenna array, S-band 3D radar with steerable phased antenna array, radio surveillance station (operating at L, S, C, X, K bands), artillery fire control system and ECM system (operating at X and K bands).
+Modular design and way of operation allow for the possibility to modify the composition and functions of the system according to the requirements of the ship.
+Brand-new Zaslon multipurpose radar comprises small size, functionality and ability to carry out tasks of several radiotechnical systems simultaneously.
+Main characteristics
+Active mode
+target detection range, km
+300
+number of tracked targets is
+50
+azimuth FOV, deg.
+360
+Passive mode
+target detection range, km
+200
+number of tracked targets is
+200
+azimuth FOV, deg.
+180
+tags:
+ROE
+,
+Rosoboronexport
+,
+Radar
+,
+Zaslon
+,
+Navy
+,
+Sea
+,
+Russia
+,
+Army
+,
+Fleet
+,
+Strongsupport
+,
+QR code:
+Download
+in pdf format
+pdf
+473 kb
+doc
+11 kb
+Share
+Photogallery
+download archive
+Similar products
+Project 21635.1 Sarsar
+Small missile ship
+6P67/6P67-1 KORD Assault Rifle
+5.45mm Assault Rifle
+"Gamma-DE" (67N6E)
+Air defence radar
+Club–N
+Integrated missile system
+Naval systems
+Shipborne electronic systems
+© 2024 «Rosoboronexport»
+Terms of use
+Site Map
+Version for visually impaired
+Subscription
+Manual for foreign companies and organizations
+Address
+107076, Moscow, Str. Stromynka 27
+e-mail:
+roe@roe.ru
+Phone/Fax
++7 (495) 534 61 83
++7 (495) 534 61 53
+Follow us

@@ -1,0 +1,338 @@
+URL:         https://armyrecognition.com/archives/archives-naval-defense/naval-defense-2016/first-project-20385-corvette-gremyaschy-has-been-fitted-with-russian-made-engines
+Кінцевий:    https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2016/first-project-20385-corvette-gremyaschy-has-been-fitted-with-russian-made-engines
+Заголовок:   First Project 20385 Corvette Gremyaschy has been fitted with Russian-m
+Дата публ.:  2016-05-25
+Завантажено: 2026-11-25 08:25 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 125396
+Оригінал:    raw/76-armyrecognition.com-first-project-20385-corvette-gremyaschy-has-been-f.html
+sha256:      612b5b15f7cfd4d05c933a6173d1dde360aad3635032c45cb6a2cb7f6da64fd6
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 32
+==============================================================================
+Defense Aerospace News Archives
+Man-Portable Air Defense Systems
+Self-propelled anti-aircraft guns
+Anti-tank systems and vehicles
+Amphibious All-Terrain Vehicles
+Artillery Vehicles and Weapons
+Artillery Reconnaissance Vehicles
+Multiple Launch Rocket Systems
+Communication Vehicles and Systems
+ICBM Intercontinental ballistic missiles
+Tactical and Logistic Vehicles
+UAV (Unmanned Aerial Vehicles)
+USV (Unmanned Surface Vessels)
+UUV (Unmanned Underwater Vehicles)
+Electronic Warfare Helicopters
+Pakistan - India Conflict 2025
+Operation Serval in Mali French Army
+Sangaris operation Central African Republic
+Sangaris opération militaire République Centreafrique
+Analysis Defense and Security Industry
+Aviation defence industry technology
+Comark will be exhibiting at the Surface Navy Sym…
+DRS Technologies Delivers First Hybrid Electric D…
+SNA 2016: Kongsberg Showcasing LCS, DDG 51 and LP…
+SNA 2016: Lockheed Martin Announces Top Side Conf…
+SNA 2016: General Atomics Unveils Multi Mission M…
+SNA 2016: Raytheon celebrates 20th year of CEC de…
+SNA 2016: Lockheed's Aegis Combat System Baseline…
+SNA 2016: Lockheed Martin Showcasing its LCS Frig…
+SNA 2016: Raytheon completes active seeker test f…
+SNA 2016: Raytheon's SPY-6 Air and Missile Defens…
+Copyright © 2026 Army Recognition
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+First Project 20385 Corvette Gremyaschy has been fitted with Russian-made engines
+Skip to main content
+Home
+Contact
+News
+Land Defense News
+2026
+Defense Aerospace News
+2026
+Naval Defense News
+2026
+Defense Web TV
+Defense Expo News
+News Archives
+Land Defense News Archives
+Naval News Archives
+Defense Aerospace News Archives
+Advertising
+Contact advertising
+Contact Form
+Defense Industry
+Asia
+China
+Thailand
+Europe
+Austria
+Belgium
+France
+Germany
+Lithuania
+Spain
+Turkey
+United Kingdom
+East Europe
+Bulgaria
+Serbia
+Middle East
+United Arab Emirates
+North America
+Canada
+United States
+Oceania
+Australia
+Military Equipment Database
+Army
+Air Defense Systems
+Air Defense Vehicles
+Man-Portable Air Defense Systems
+Self-propelled anti-aircraft guns
+Anti-tank systems and vehicles
+Anti-tank guided missiles
+Rocket launcher
+Tracked anti-tank vehicles
+Wheeled anti-tank vehicles
+Armored Vehicles
+Amphibious All-Terrain Vehicles
+Ambulance
+Fire Support Vehicles
+Multi-Role Armored Vehicles
+Reconnaissance Vehicles
+Tank Destroyer
+Armoured personnel carriers
+MRAP
+Tracked APC vehicles
+Wheeled APC Vehicles
+Artillery Vehicles and Weapons
+Artillery Reconnaissance Vehicles
+Mortar Carrier
+Multiple Launch Rocket Systems
+Non Categories
+Radar Vehicles
+Self-propelled howitzers
+Towed Howitzer|Guns
+Command Post
+Communication Vehicles and Systems
+Electronic Warfare
+Engineer | Maintenance Vehicles
+Armored Recovery Vehicles
+Bridge layer
+CBRN Vehicles
+Demining Vehicles
+Engineer Vehicles
+Mine Laying Systems
+Infantry Fighting Vehicles
+Airborne Vehicles
+Tracked vehicles
+Wheeled Vehicles
+Main Battle Tanks
+Amphibious Tanks
+Light Tanks
+Main Battle tanks
+Missiles
+Ballistic Missiles
+Bombs
+Cruise missiles
+Hypersonic Missiles
+ICBM Intercontinental ballistic missiles
+Tactical Missiles
+Tactical and Logistic Vehicles
+Light Tactical Vehicles
+Logistic Trucks
+Security Vehicles
+Radars
+Air Defense Radars
+Counter battery radars
+Ground Radars
+Mobile Radar Systems
+Unmanned Systems
+Unmanned Aerial Vehicles
+Unmanned Ground Vehicles
+Weapons
+Assault rifles
+Field Equipment
+Grenade Launchers
+Machine Guns
+Pistols
+Sniper Rifles
+Sub-Machine Guns
+Turrets - Weapon Stations
+Navy
+Aircraft carriers
+Amphibious Warfare Ship
+Amphibious Assault ship
+Amphibious transport dock
+Landing Craft
+Auxiliary ships
+Corvettes
+Destroyers/Cruisers
+Frigates
+Minehunter
+Naval Aircraft
+Naval Combat Equipment
+Patrol vessels
+Rigid Inflatable Boat
+Submarines
+Attack submarines
+Cruise missile submarines
+Unmanned Systems
+UAV (Unmanned Aerial Vehicles)
+USV (Unmanned Surface Vessels)
+UUV (Unmanned Underwater Vehicles)
+Weapons & Systems
+Automatic Cannons
+Close In Weapon System
+Missiles
+Radars
+Air
+Air Weapons
+Air-to-Air Missiles
+Bombers
+Civil aircraft
+Fighter
+Helicopters
+Attack Helicopters
+Electronic Warfare Helicopters
+Transport Helicopters
+Other
+Command and control
+Electronic warfare
+Reconnaissance
+Tanker
+Trainer aircraft
+Transport aircraft
+Unmanned aircraft system
+Focus / Analysis / Conflicts
+Army
+Conflicts in the world
+Israel - Iran conflict 2025
+Pakistan - India Conflict 2025
+Russia Ukraine War 2022
+Libya conflict day by day
+HAMAS - Israel War 2023
+Operation Serval in Mali French Army
+Sangaris operation Central African Republic
+Sangaris opération militaire République Centreafrique
+Ukraine - Russia conflict
+Syria conflict news
+Armies in the world
+Analysis Defense and Security Industry
+Navy
+Naval Exercises
+Naval Technology
+Air
+Aviation defence industry technology
+Air Force in the world
+MEGA
+Home
+Contact
+News
+Land Defense News
+Defense Aerospace News
+Naval Defense News
+Defense Web TV
+Defense Expo News
+News Archives
+Land Defense News Archives
+Naval News Archives
+Defense Aerospace News Archives
+Advertising
+Contact advertising
+Contact Form
+Defense Industry
+Asia
+Europe
+East Europe
+Middle East
+North America
+Oceania
+Military Equipment Database
+Army
+Navy
+Air
+Focus / Analysis / Conflicts
+Army
+Navy
+Air
+MEGA
+Breaking news
+Comark will be exhibiting at the Surface Navy Sym…
+DRS Technologies Delivers First Hybrid Electric D…
+SNA 2016: Kongsberg Showcasing LCS, DDG 51 and LP…
+SNA 2016: Lockheed Martin Announces Top Side Conf…
+SNA 2016: General Atomics Unveils Multi Mission M…
+SNA 2016: Raytheon celebrates 20th year of CEC de…
+SNA 2016: Lockheed's Aegis Combat System Baseline…
+SNA 2016: Lockheed Martin Showcasing its LCS Frig…
+SNA 2016: Raytheon completes active seeker test f…
+SNA 2016: Raytheon's SPY-6 Air and Missile Defens…
+Archives
+Archives - Naval Defense
+Naval Defense - 2016
+First Project 20385 Corvette Gremyaschy has been fitted with Russian-made engines
+.
+25 May, 2016 8:43
+|
+2016
+a
+Naval Forces News - Russia
+First 
+          Project 20385 Corvette
+Gremyaschy
+has been fitted with Russian-made 
+          engines
+The 
+          first Project 20385 corvette (
+Steregushchy 
+          class)
+Gremyaschy
+has received indigenous turbine engines, 
+          according to a source in Russian defense industry.
+Gremyashchy 
+          class Corvette (Project 20385)
+artist impression for Russian Navy
+"We were originally planning to power the 
+          ship by diesel turbines produced by German MTU company. Then, the sanctions 
+          imposed by Western countries forced us to replace foreign engines by 
+          Russian-made ones. Now Project 20385 lead corvette (named Gremyashchiy) 
+          has received two indigenous 1DDA-12000 engines produced by Kolomna Plant. 
+          Saint Petersburg-based Northern Shipyard (Severnaya Verf, a subsidiary 
+          of the United Shipbuilding Corporation) has already installed both turbines,"
+the source said.
+According to open sources, Project 20385 lead corvette is to be launched 
+          in 2017. The ship has a displacement of 2,200 t, a length of 104 m, 
+          a speed of 27 knots and a range of 3,500 nautical miles. Project 20385 
+          is the upgraded variant of Project 20380/Project 20381 corvettes. All 
+          three projects are planned replace the ageing Project 1124/1124M (Grisha-class) 
+          ships. Project 1124/1124M corvettes are intended for anti-submarine 
+          warfare (ASW), while Project 20380/20381/20385 vessels are the multi-role 
+          ones.
+Project 20385 corvettes are armed with eight-cell vertical launch system 
+          (VLS) suitable for Kalibr-NK (SS-N-27 Sizzler) land-attack/anti-ship 
+          cruise missiles. The ships have received 16-cell Redut launching unit 
+          for naval variant of 9M96 surface-to-air missile (SAM) used in S-350 
+          and S-400 (SA-21 Growler) air defense systems (ADS). Project 20385 corvettes 
+          are also equipped with 100 mm A-190-01 naval gun, two 30 mm AK-630M 
+          close-in weapon systems (CIWS), Paket anti-submarine system and one 
+          Ka-27PL/PS (Helix-A) ASW or search-and-rescue (SAR) helicopter.
+As of early 2016, Russian shipyards laid down two Project 20385 multirole 
+          corvettes named Gremyashchiy and Provorniy respectively.
+© Copyright 2016 TASS. All rights reserved. This 
+          material may not be published, broadcast, rewritten or redistributed.
+Prev
+Next
+Copyright © 2026 Army Recognition
+Cookie policy
+Legal information
+×
+×

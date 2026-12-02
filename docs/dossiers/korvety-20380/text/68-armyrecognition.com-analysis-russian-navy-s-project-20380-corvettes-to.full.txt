@@ -1,0 +1,326 @@
+URL:         https://armyrecognition.com/focus-analysis-conflicts/navy/naval-technology/analysis-russian-navy-s-project-20380-corvettes-to-get-zaslon-radar
+Кінцевий:    https://www.armyrecognition.com/focus-analysis-conflicts/navy/naval-technology/analysis-russian-navy-s-project-20380-corvettes-to-get-zaslon-radar
+Заголовок:   Analysis: Russian Navy's Project 20380 corvettes to get Zaslon radar
+Дата публ.:  2026-10-25
+Завантажено: 2026-11-25 08:21 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 157671
+Оригінал:    raw/68-armyrecognition.com-analysis-russian-navy-s-project-20380-corvettes-to.html
+sha256:      ce81ffa988484e2db9f78fe8fdb161bb5117e2bf03570612fa1ece866eeb6fd4
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 32
+==============================================================================
+Defense Aerospace News Archives
+Man-Portable Air Defense Systems
+Self-propelled anti-aircraft guns
+Anti-tank systems and vehicles
+Amphibious All-Terrain Vehicles
+Artillery Vehicles and Weapons
+Artillery Reconnaissance Vehicles
+Multiple Launch Rocket Systems
+Communication Vehicles and Systems
+ICBM Intercontinental ballistic missiles
+Tactical and Logistic Vehicles
+UAV (Unmanned Aerial Vehicles)
+USV (Unmanned Surface Vessels)
+UUV (Unmanned Underwater Vehicles)
+Electronic Warfare Helicopters
+Pakistan - India Conflict 2025
+Operation Serval in Mali French Army
+Sangaris operation Central African Republic
+Sangaris opération militaire République Centreafrique
+Analysis Defense and Security Industry
+Aviation defence industry technology
+Norway Tests NSM Anti-Ship Missile Container Launcher With Twice the Capacity of U.S. Marines’ NMESIS
+UK Calls Industry to Shape Royal Navy’s Future Type 93 Extra-Large Uncrewed Submarine Force
+U.S. Navy Nears F/A-XX Sixth-Generation Fighter Decision as Boeing and Northrop Battle for Contract
+U.S. Navy Explores Underwater Drones to Resupply Nuclear Submarines While Fully Submerged
+How MQ-25A Unmanned Refueling Aircraft Could Transform U.S. Navy Carrier in Future Pacific War
+Ukraine Ready to Deploy New Marichka Underwater Drone for Combat Naval Strikes
+How U.S. Navy Nimitz-Class Carrier USS Abraham Lincoln Is Armed to Counter Drones and Swarm Boats
+INTEL: Japan Joins U.S. and UK Navies in Deploying Laser Weapons on Warships
+China’s Type 076 Amphibious Assault Carrier Outsizes France’s Aircraft Carrier to Conduct Attacks From Sea
+Exclusive Report: Top 10 Most Modern Attack Submarines in 2025 Ranked by Capability and Deployment
+Copyright © 2026 Army Recognition
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Analysis: Russian Navy's Project 20380 corvettes to get Zaslon radar
+Skip to main content
+Home
+Contact
+News
+Land Defense News
+2026
+Defense Aerospace News
+2026
+Naval Defense News
+2026
+Defense Web TV
+Defense Expo News
+News Archives
+Land Defense News Archives
+Naval News Archives
+Defense Aerospace News Archives
+Advertising
+Contact advertising
+Contact Form
+Defense Industry
+Asia
+China
+Thailand
+Europe
+Austria
+Belgium
+France
+Germany
+Lithuania
+Spain
+Turkey
+United Kingdom
+East Europe
+Bulgaria
+Serbia
+Middle East
+United Arab Emirates
+North America
+Canada
+United States
+Oceania
+Australia
+Military Equipment Database
+Army
+Air Defense Systems
+Air Defense Vehicles
+Man-Portable Air Defense Systems
+Self-propelled anti-aircraft guns
+Anti-tank systems and vehicles
+Anti-tank guided missiles
+Rocket launcher
+Tracked anti-tank vehicles
+Wheeled anti-tank vehicles
+Armored Vehicles
+Amphibious All-Terrain Vehicles
+Ambulance
+Fire Support Vehicles
+Multi-Role Armored Vehicles
+Reconnaissance Vehicles
+Tank Destroyer
+Armoured personnel carriers
+MRAP
+Tracked APC vehicles
+Wheeled APC Vehicles
+Artillery Vehicles and Weapons
+Artillery Reconnaissance Vehicles
+Mortar Carrier
+Multiple Launch Rocket Systems
+Non Categories
+Radar Vehicles
+Self-propelled howitzers
+Towed Howitzer|Guns
+Command Post
+Communication Vehicles and Systems
+Electronic Warfare
+Engineer | Maintenance Vehicles
+Armored Recovery Vehicles
+Bridge layer
+CBRN Vehicles
+Demining Vehicles
+Engineer Vehicles
+Mine Laying Systems
+Infantry Fighting Vehicles
+Airborne Vehicles
+Tracked vehicles
+Wheeled Vehicles
+Main Battle Tanks
+Amphibious Tanks
+Light Tanks
+Main Battle tanks
+Missiles
+Ballistic Missiles
+Bombs
+Cruise missiles
+Hypersonic Missiles
+ICBM Intercontinental ballistic missiles
+Tactical Missiles
+Tactical and Logistic Vehicles
+Light Tactical Vehicles
+Logistic Trucks
+Security Vehicles
+Radars
+Air Defense Radars
+Counter battery radars
+Ground Radars
+Mobile Radar Systems
+Unmanned Systems
+Unmanned Aerial Vehicles
+Unmanned Ground Vehicles
+Weapons
+Assault rifles
+Field Equipment
+Grenade Launchers
+Machine Guns
+Pistols
+Sniper Rifles
+Sub-Machine Guns
+Turrets - Weapon Stations
+Navy
+Aircraft carriers
+Amphibious Warfare Ship
+Amphibious Assault ship
+Amphibious transport dock
+Landing Craft
+Auxiliary ships
+Corvettes
+Destroyers/Cruisers
+Frigates
+Minehunter
+Naval Aircraft
+Naval Combat Equipment
+Patrol vessels
+Rigid Inflatable Boat
+Submarines
+Attack submarines
+Cruise missile submarines
+Unmanned Systems
+UAV (Unmanned Aerial Vehicles)
+USV (Unmanned Surface Vessels)
+UUV (Unmanned Underwater Vehicles)
+Weapons & Systems
+Automatic Cannons
+Close In Weapon System
+Missiles
+Radars
+Air
+Air Weapons
+Air-to-Air Missiles
+Bombers
+Civil aircraft
+Fighter
+Helicopters
+Attack Helicopters
+Electronic Warfare Helicopters
+Transport Helicopters
+Other
+Command and control
+Electronic warfare
+Reconnaissance
+Tanker
+Trainer aircraft
+Transport aircraft
+Unmanned aircraft system
+Focus / Analysis / Conflicts
+Army
+Conflicts in the world
+Israel - Iran conflict 2025
+Pakistan - India Conflict 2025
+Russia Ukraine War 2022
+Libya conflict day by day
+HAMAS - Israel War 2023
+Operation Serval in Mali French Army
+Sangaris operation Central African Republic
+Sangaris opération militaire République Centreafrique
+Ukraine - Russia conflict
+Syria conflict news
+Armies in the world
+Analysis Defense and Security Industry
+Navy
+Naval Exercises
+Naval Technology
+Air
+Aviation defence industry technology
+Air Force in the world
+MEGA
+Home
+Contact
+News
+Land Defense News
+Defense Aerospace News
+Naval Defense News
+Defense Web TV
+Defense Expo News
+News Archives
+Land Defense News Archives
+Naval News Archives
+Defense Aerospace News Archives
+Advertising
+Contact advertising
+Contact Form
+Defense Industry
+Asia
+Europe
+East Europe
+Middle East
+North America
+Oceania
+Military Equipment Database
+Army
+Navy
+Air
+Focus / Analysis / Conflicts
+Army
+Navy
+Air
+MEGA
+Naval Technology
+.
+Home
+Focus / Analysis / Conflicts
+Navy
+Naval Technology
+Analysis: Russian Navy's Project 20380 corvettes to get Zaslon radar
+Analysis: Russian Navy's Project 20380 corvettes to get Zaslon radar
+.
+14 September 2020
+In late August 2020, the Russian Defense Ministry signed a contract for the construction of close to ten project 20380 corvettes. They will be equipped with multifunctional Zaslon radars to detect air and sea targets at hundreds of kilometers. Experts said the radars will make the corvettes independently find and destroy the adversary without guidance from the air, the Izvestia daily writes.
+Follow Navy Recognition on Google News at this link
+The corvette Steregushchiy in 2018. (Picture source: Mil.ru)
+Defense Ministry and industry sources said all the new corvettes will be equipped with Zaslon. It can detect stealth craft at a distance of 75 km and easy targets at 300 km. It has been decided that most new project 20380 corvettes would operate in the Pacific Ocean.
+Zaslon antenna is installed in the mast basis and resembles a pyramid with numerous facets. Each of them hides a stationary receiver-transmitter to monitor moving objects. Radar operators can see an exact and uninterrupted picture of the air, surface and ground situation in real-time. Traditional radars interrupt it because of rotating receiver/transmitter. The new radar has a control panel and high-frequency radio-technical devices.
+Project 20380 corvettes were designed in post-Soviet time and are produced in big numbers. The Russian Navy operates six of them. The Steregushchy, the Soobrazitelny, the Boiky and the Stoiky serve in the Baltic fleet. The Sovershenny and the Gromky are in the Pacific fleet. The construction of the Retivy and the Strogy is nearing completion in St. Petersburg. The Aldar Tsydenzhapov and the Rezky will join the Pacific fleet in the coming years.
+Defense Ministry sources said it was decided in 2019 to suspend the construction of corvettes, but the decision was later revised. Defense Minister Sergey Shoigu visited Amur Shipyard on August 12 to inspect whether it can produce another six corvettes in eight years.
+A contract for continued construction was signed at Army-2020 forum. The number of corvettes was not disclosed. Those built by Amur Shipyard will join the Pacific fleet, expert Dmitry Boltenkov said.
+"In Soviet time, a powerful group of warships was deployed in Kamchatka. However, all big ships were decommissioned in the 1990s. It is necessary to reinforce the direction. Two project 20380 warships operate in the Pacific Ocean and another two will be added in the coming years. But they are clearly insufficient. Modern corvettes have to protect Primorye region, Kurile Islands and Kamchatka where Russian SSBN are deployed," he said.
+Corvettes of project 20380 are built with stealth technologies. The superstructure is made of composite materials to decrease the signature. The full displacement is close to 2.2 thousand tons, the speed is 27 knots and the cruising range is 4 thousand miles. The main armaments comprise antiship and antiaircraft Uran and Redut missile complexes, 100mm A-190 artillery gun with a rate of fire of 80 shots per minute, the Izvestia said.
+© Copyright 2020 TASS Navy Recognition. All rights reserved. This material may not be published, broadcast, rewritten or redistributed.
+Prev
+Next
+More Products
+Norway Tests NSM Anti-Ship Missile Container Launcher With Twice the Capacity of U.S. Marines’ NMESIS
+25 October 2026
+Naval Technology
+UK Calls Industry to Shape Royal Navy’s Future Type 93 Extra-Large Uncrewed Submarine Force
+15 October 2026
+Naval Technology
+U.S. Navy Nears F/A-XX Sixth-Generation Fighter Decision as Boeing and Northrop Battle for Contract
+20 August 2026
+Naval Technology
+U.S. Navy Explores Underwater Drones to Resupply Nuclear Submarines While Fully Submerged
+19 August 2026
+Naval Technology
+How MQ-25A Unmanned Refueling Aircraft Could Transform U.S. Navy Carrier in Future Pacific War
+29 May 2026
+Naval Technology
+Ukraine Ready to Deploy New Marichka Underwater Drone for Combat Naval Strikes
+03 February 2026
+Naval Technology
+How U.S. Navy Nimitz-Class Carrier USS Abraham Lincoln Is Armed to Counter Drones and Swarm Boats
+13 January 2026
+Naval Technology
+INTEL: Japan Joins U.S. and UK Navies in Deploying Laser Weapons on Warships
+20 December 2025
+Naval Technology
+China’s Type 076 Amphibious Assault Carrier Outsizes France’s Aircraft Carrier to Conduct Attacks From Sea
+28 November 2025
+Naval Technology
+Exclusive Report: Top 10 Most Modern Attack Submarines in 2025 Ranked by Capability and Deployment
+05 August 2025
+Naval Technology
+Copyright © 2026 Army Recognition
+Cookie policy
+Legal information
+×
+×

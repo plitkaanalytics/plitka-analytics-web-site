@@ -1,0 +1,28 @@
+URL:         https://theins.press/en/news/282394
+Кінцевий:    https://theins.press/en/news/282394
+Заголовок:   Russian warship escorts sanctioned “shadow fleet” tankers through the English Channel
+Дата публ.:  2025-06-23
+Завантажено: 2026-11-25 09:22 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 139152
+Оригінал:    raw/168-theins.press-282394.html
+sha256:      00516420a7a13e4bd3f6ac40014913666d6fb9fc7a5f3aa7e216347023358b96
+Витяг:       trafilatura
+
+==============================================================================
+For the first time, a Russian warship has openly escorted “shadow fleet” tankers through European waters. The unprecedented operation in the English Channel marks a significant development in Russia's efforts to shield its oil trade from international sanctions — now using military force.
+
+The escort was first [reported](https://www.linkedin.com/posts/mark-douglas-480953141_shadowfleet-russiannavy-sanctionsevasion-activity-7342422811191197696-1D9h?utm_medium=ios_app&rcm=ACoAAEdK5EUBxbcRd7Djxu0MdHYA8DTc5n5-OMI&utm_source=social_share_send&utm_campaign=copy_link) by Mark Douglas, a maritime domain awareness analyst at New Zealand-based Starboard Maritime Intelligence. Douglas [spoke](https://t.me/tribute/app?startapp=supf) with the *All Exclusive *project*, *explaining that automatic identification system (AIS) data revealed coordinated movements between three vessels starting June 16.
+
+The ships involved in the operation were: the Steregushchiy-class corvette *Boikiy*; the tanker *Selva* (also known under the aliases *Nostos* and *Naxos*), which is sanctioned by the UK; and the tanker *Sierra* (also known as the *Suvorovskiy Prospekt*), which is under both UK and EU sanctions.
+
+“Their movements suggest deliberate timing to allow all three vessels to transit simultaneously, en route to load oil in Russia,” Douglas wrote.
+
+AIS data initially indicated that the* Selva* was sailing under the Panamanian flag. New information from S&P suggests the vessel has since reflagged and is now operating under the flag of Palau.
+
+Finland’s defense minister Antti Häkkänen had previously [warned](https://www.lloydslist.com/LL1153663/Russian-naval-escorts-raise-stakes-in-Baltic-security-stand-off) about such military escorts, calling them “unprecedented and aggressive.” As noted by Douglas, the move confirms that following increased boardings by Estonia and growing scrutiny from the EU, Moscow has now begun overtly protecting its “shadow fleet” using Russian naval forces.
+
+The ships were first identified by open source intelligence (OSINT) experts including analyst Kristian Panton on the platform Bluesky. Starboard Maritime Intelligence continues to monitor these tankers and track changes in their behavior. According to Douglas, the operation serves as a test of the international community’s resolve in enforcing sanctions and its tolerance for escalation.
+
+Just days earlier, *The Insider* [reported](https://theins.press/en/news/282252) that the Russian shadow fleet tanker *Marathon* (also known as *Udaya*) had departed the port of Primorsk and entered Germany’s exclusive economic zone (EEZ), heading toward the Great Belt strait, which is part of Denmark’s EEZ. Danish maritime authorities stated they had contacted the ship’s crew but had been “misled” by their responses.
+
+Another incident [occurred](https://theins.press/en/news/281297) on May 14 in the Gulf of Finland involving the Gabon-flagged civilian vessel *Jaguar* and the Estonian Navy. Reports said Estonian forces twice attempted to board the ship via helicopter, but *Jaguar’s *crew evaded interception by maneuvering and altering course, continuing on its way to Primorsk in Russia’s Leningrad Region. According to pro-Russian Telegram channels, a Russian Su-35 fighter jet was dispatched to escort the vessel into Russian waters.

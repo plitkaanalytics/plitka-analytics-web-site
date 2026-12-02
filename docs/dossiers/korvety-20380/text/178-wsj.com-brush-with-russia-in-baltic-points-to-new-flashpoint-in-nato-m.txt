@@ -1,0 +1,21 @@
+URL:         https://www.wsj.com/world/europe/brush-with-russia-in-baltic-points-to-new-flashpoint-in-nato-moscow-shadow-war-08b5b182
+Кінцевий:    https://web.archive.org/web/20261004232406id_/https://www.wsj.com/world/europe/brush-with-russia-in-baltic-points-to-new-flashpoint-in-nato-moscow-shadow-war-08b5b182
+Заголовок:   Brush With Russia in Baltic Points to New Flashpoint in NATO-Moscow Shadow War
+Дата публ.:  2024-12-15
+Завантажено: 2026-11-25 09:26 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 667328
+Оригінал:    raw/178-wsj.com-brush-with-russia-in-baltic-points-to-new-flashpoint-in-nato-m.html
+sha256:      db4daa7a84b2e686be31b0f7703084e375cb7eb893862f86f4f2a1bb332e6429
+Витяг:       trafilatura
+Примітка:    оригінал недоступний (401), узято з Wayback
+
+==============================================================================
+The Merkuriy missile corvette, one of [Russia](https://www.wsj.com/topics/place/russia)’s most advanced naval assets, was escorting an oil tanker in the Baltic Sea when the German warship approached.
+
+The German frigate F223 had followed the two Russian ships up to a spot near the Danish island of Bornholm before it dispatched its Sea Lynx helicopter, armed with powerful surveillance equipment, to have a closer look after a series of incidents in the area had put security forces on edge.
+
+The Russian corvette responded by shooting flares at the aircraft, forcing the pilot to turn back. No one was hurt and the helicopter, designed to hunt and destroy submarines, wasn’t damaged, German officials said.
+
+This incident on Nov. 26, the details of which haven’t previously been reported, was part of an increasingly heated [standoff between Russia and the North Atlantic Treaty Organization](https://www.wsj.com/world/europe/as-russia-and-china-rewrite-rules-of-war-nato-adapts-its-game-plan-76432a2e?mod=article_inline) in Europe, with the Baltic region emerging as the key flashpoint in a confrontation unseen since the height of the Cold War.
+
+Copyright ©2026 Dow Jones & Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8

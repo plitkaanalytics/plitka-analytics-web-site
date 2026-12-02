@@ -1,0 +1,163 @@
+URL:         https://theins.press/en/news/282394
+Кінцевий:    https://theins.press/en/news/282394
+Заголовок:   Russian warship escorts sanctioned “shadow fleet” tankers through the English Channel
+Дата публ.:  2025-06-23
+Завантажено: 2026-11-25 09:22 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 139152
+Оригінал:    raw/168-theins.press-282394.html
+sha256:      00516420a7a13e4bd3f6ac40014913666d6fb9fc7a5f3aa7e216347023358b96
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 16
+==============================================================================
+Russian warship escorts sanctioned “shadow fleet” tankers through the English Channel — The Insider in English
+We depend on contributions from readers like you
+Sign up for regular contributions
+Russian warship escorts sanctioned “shadow fleet” tankers through the English Channel
+Russia’s Steregushchiy-class corvette Stoikiy (pennant number 545). Photo: Vitaly Spirin
+Estonia attempts to detain “civilian vessel” in Gulf of Finland, ship confirmed as member of Russia’s “shadow fleet”
+Unregistered “shadow fleet” tanker with 100,000 tons of oil nears Denmark, could face seizure under maritime law
+Add The Insider as a preferred source on Google to see our reporting more often in your Top Stories.
+Unraveling Havana Syndrome: New evidence links the GRU's assassination Unit 29155 to mysterious attacks on U.S. officials and their families
+Lost in translation: How Russia’s new elite hit squad was compromised by an idiotic lapse in tradecraft
+The Czech illegals: Husband and wife outed as GRU spies aiding bombings and poisonings across Europe
+A most wanted man: Fugitive Wirecard COO Jan Marsalek exposed as decade-long GRU spy
+The Lab: How FSB chemical weapons experts tried to poison Alexei Navalny
+Subscribe to our Sunday Digest
+By subscribing, you agree to The Insider's
+, as well as Google's reCAPTCHA terms
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russian warship escorts sanctioned “shadow fleet” tankers through the English Channel — The Insider in English
+Reports
+Analytics
+Investigations
+USD
+82.17 ₽
+rising
+EUR
+89.88 ₽
+falling
+BRENT
+$90.83
+rising
+Support us
+Русский
+РУ
+We depend on contributions from readers like you
+Sign up for regular contributions
+1757
+News
+Russian warship escorts sanctioned “shadow fleet” tankers through the English Channel
+The Insider
+June 23, 2025 at 12:51 PM
+Russia’s Steregushchiy-class corvette Stoikiy (pennant number 545). Photo: Vitaly Spirin
+For the first time, a Russian warship has openly escorted “shadow fleet” tankers through European waters. The unprecedented operation in the English Channel marks a significant development in Russia's efforts to shield its oil trade from international sanctions — now using military force.
+The escort was first
+reported
+by Mark Douglas, a maritime domain awareness analyst at New Zealand-based Starboard Maritime Intelligence. Douglas
+spoke
+with the
+All Exclusive
+project
+,
+explaining that automatic identification system (AIS) data revealed coordinated movements between three vessels starting June 16.
+The ships involved in the operation were: the Steregushchiy-class corvette
+Boikiy
+; the tanker
+Selva
+(also known under the aliases
+Nostos
+and
+Naxos
+), which is sanctioned by the UK; and the tanker
+Sierra
+(also known as the
+Suvorovskiy Prospekt
+), which is under both UK and EU sanctions.
+“Their movements suggest deliberate timing to allow all three vessels to transit simultaneously, en route to load oil in Russia,” Douglas wrote.
+AIS data initially indicated that the
+Selva
+was sailing under the Panamanian flag. New information from S&P suggests the vessel has since reflagged and is now operating under the flag of Palau.
+Finland’s defense minister Antti Häkkänen had previously
+warned
+about such military escorts, calling them “unprecedented and aggressive.” As noted by Douglas, the move confirms that following increased boardings by Estonia and growing scrutiny from the EU, Moscow has now begun overtly protecting its “shadow fleet” using Russian naval forces.
+The ships were first identified by open source intelligence (OSINT) experts including analyst Kristian Panton on the platform Bluesky. Starboard Maritime Intelligence continues to monitor these tankers and track changes in their behavior. According to Douglas, the operation serves as a test of the international community’s resolve in enforcing sanctions and its tolerance for escalation.
+Just days earlier,
+The Insider
+reported
+that the Russian shadow fleet tanker
+Marathon
+(also known as
+Udaya
+) had departed the port of Primorsk and entered Germany’s exclusive economic zone (EEZ), heading toward the Great Belt strait, which is part of Denmark’s EEZ. Danish maritime authorities stated they had contacted the ship’s crew but had been “misled” by their responses.
+Another incident
+occurred
+on May 14 in the Gulf of Finland involving the Gabon-flagged civilian vessel
+Jaguar
+and the Estonian Navy. Reports said Estonian forces twice attempted to board the ship via helicopter, but
+Jaguar’s
+crew evaded interception by maneuvering and altering course, continuing on its way to Primorsk in Russia’s Leningrad Region. According to pro-Russian Telegram channels, a Russian Su-35 fighter jet was dispatched to escort the vessel into Russian waters.
+SEE ALSO
+Estonia attempts to detain “civilian vessel” in Gulf of Finland, ship confirmed as member of Russia’s “shadow fleet”
+May 14, 2025
+Unregistered “shadow fleet” tanker with 100,000 tons of oil nears Denmark, could face seizure under maritime law
+June 18, 2025
+We depend on contributions from readers like you
+Sign up for regular contributions
+Support
+Another way to support us
+Add The Insider as a preferred source on Google to see our reporting more often in your Top Stories.
+Want to share it?
+Publication:
+“
+Russian warship escorts sanctioned “shadow fleet” tankers through the English Channel
+”
+Popular
+Unraveling Havana Syndrome: New evidence links the GRU's assassination Unit 29155 to mysterious attacks on U.S. officials and their families
+Lost in translation: How Russia’s new elite hit squad was compromised by an idiotic lapse in tradecraft
+The Czech illegals: Husband and wife outed as GRU spies aiding bombings and poisonings across Europe
+A most wanted man: Fugitive Wirecard COO Jan Marsalek exposed as decade-long GRU spy
+The Lab: How FSB chemical weapons experts tried to poison Alexei Navalny
+Subscribe to our Sunday Digest
+By subscribing, you agree to The Insider's
+Terms of Service
+and
+Privacy Policy
+, as well as Google's reCAPTCHA terms
+(
+Privacy Policy
+,
+Terms of Service
+).
+2026
+Follow Us:
+18+
+User agreement
+Privacy policy
+About the project
+Newsletter
+RSS
+Support us
+News
+Investigations
+Dispatch
+ECONOMICS
+Antifake
+SOCIETY
+OPINION
+CORRUPTION
+POLITICS
+Confession
+History
+Books
+Investigation Topics
+Fakesperts
+Subscribe to our Sunday Digest
+Subscribe to RSS Feed
+Follow Us:
+About the project

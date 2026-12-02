@@ -1,0 +1,431 @@
+URL:         https://www.forsvaret.dk/da/nyheder/2026/forsvarets-helikopter-beskudt-med-flares-fra-russisk-fregat/
+Кінцевий:    https://www.forsvaret.dk/da/nyheder/2026/forsvarets-helikopter-beskudt-med-flares-fra-russisk-fregat/
+Заголовок:   Forsvarets helikopter beskudt med flares fra russisk fregat
+Дата публ.:  2026-09-14
+Завантажено: 2026-11-25 09:22 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 124922
+Оригінал:    raw/155-forsvaret.dk-forsvarets-helikopter-beskudt-med-flares-fra-russisk-freg.html
+sha256:      d1515cd0853fa10a6fd1af537dbdc88c017ff8441ee6d8b3a62f7240968a0730
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 24
+==============================================================================
+Forsvarets helikopter beskudt med flares fra russisk fregat
+Vis ikke denne meddelelse igen
+Reportager om  Forsvarets aktiviteter
+Forsvarets aktiviteter i det nationale beredskab de seneste 24 timer
+Droneflyvning over Forsvarets etablissementer
+Se listen med udgivelser fra Forsvaret
+Forsvarets opgaver i Grønland og Færøerne
+Afsluttede internationale operationer
+Etablissement- og Terrænkommandoen
+Forsvarets Nationale Maritime Operationscenter
+Forsvarets Vedligeholdelsestjeneste
+Overblik over Forsvarets tjenester
+Forsvarets whistleblowerordning
+Forsvarsakademiet - til for Forsvaret
+Ledige stillinger i Flyvevåbnet
+Lærlinge- og elevpladser i Forsvaret
+Uddannelser, job og karriereveje i Forsvaret
+Forsvarets Whistleblowerordning
+Styrelser og myndigheder under Forsvarsministeriet
+Her kan du se en oversigt over de styrelser og myndigheder, der ligger under Forsvarsministeriet.
+Forsvarets Efterretningstjeneste
+Forsvarsministeriets Materiel- og Indkøbsstyrelse
+Forsvarsministeriets Regnskabsstyrelse
+Forsvarsministeriets Auditørkorps
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Forsvarets helikopter beskudt med flares fra russisk fregat
+Flyt til indhold
+Vis ikke denne meddelelse igen
+Søg
+Søg
+Aktuelt
+(current)
+Nyheder
+Reportager om  Forsvarets aktiviteter
+Forlig
+Forsvarsforliget (fmn.dk)
+Døgnrapport
+Forsvarets aktiviteter i det nationale beredskab de seneste 24 timer
+Arrangementer
+Arrangementer
+Følg Forsvaret
+X (Twitter)
+Bluesky
+YouTube
+Facebook
+Forsvarets arealer
+Støjvarsling
+Offentlig adgang
+Droneflyvning over Forsvarets etablissementer
+Publikationer
+Se listen med udgivelser fra Forsvaret
+Opgaver
+(current)
+Opgaver i Danmark og Rigsfællesskabet
+Forsvarets opgaver i Danmark
+Forsvarets opgaver i Grønland og Færøerne
+Internationale opgaver og samarbejde
+NATO
+Internationale opgaver
+Internationalt samarbejde
+Multinational Division North
+Afsluttede internationale operationer
+Organisation
+(current)
+Værn og kommandoer
+Forsvarskommandoen
+Hæren
+Søværnet
+Flyvevåbnet
+Arktisk Kommando
+Specialoperationskommandoen
+Personelkommandoen
+Etablissement- og Terrænkommandoen
+Operativ Støttekommando
+Værnsfælles Tjenester
+Forsvarets Operationscenter
+Forsvarets Nationale Maritime Operationscenter
+Forsvarets Vedligeholdelsestjeneste
+Forsvarsakademiet
+Militærpolitiet
+Overblik over Forsvarets tjenester
+Overblik
+Organisation
+Ledelse
+Tjenestesteder
+Skoler
+Relaterede hjemmesider
+Soldater og medarbejdere
+(current)
+Alle medarbejdere
+Forsvarets whistleblowerordning
+Respektforhinanden.dk
+Uddannelse
+Efteruddannelse
+Sundhed
+Mediekontakt
+HR-portal
+Mangfoldighed
+Værnepligt
+Udsendelse
+Før udsendelse
+Under udsendelse
+Efter udsendelse
+Tjeneste i udlandet
+Veterankort
+Pårørende til veteraner
+Post til udsendte
+Veteranpolitik
+Reservestyrken
+Reserven (HR-portalen)
+Reservestyrken.dk
+Forsvarsakademiet
+Forsvarsakademiet - til for Forsvaret
+Karriere
+(current)
+Job i Forsvaret
+Ledige stillinger i Hæren
+Ledige stillinger i Søværnet
+Ledige stillinger i Flyvevåbnet
+Ledige stillinger Værnfælles
+Lærlinge- og elevpladser i Forsvaret
+Uddannelse
+Forsvarets uddannelser
+Hærens uddannelser
+Søværnets uddannelser
+Flyvevåbnets uddannelser
+Værnepligt
+Værnepligtsuddannelsen
+Hvordan kommer jeg ind?
+Forsvarets dag
+Inspiration til karriereveje
+Karriere i Forsvaret
+Muligheder i Hjemmeværnet
+Karriere i reserven
+Forsvarets karrieresite
+Uddannelser, job og karriereveje i Forsvaret
+Nyheder
+Om Forsvaret
+Kontakt
+English
+Nyheder
+Om Forsvaret
+Kontakt
+English
+Aktuelt
+(current)
+Opgaver
+(current)
+Organisation
+(current)
+Soldater og medarbejdere
+(current)
+Karriere
+(current)
+Aktuelt
+Nyheder
+Reportager om  Forsvarets aktiviteter
+Forlig
+Forsvarsforliget (fmn.dk)
+Døgnrapport
+Forsvarets aktiviteter i det nationale beredskab de seneste 24 timer
+Arrangementer
+Arrangementer
+Følg Forsvaret
+X (Twitter)
+Bluesky
+YouTube
+Facebook
+Forsvarets arealer
+Støjvarsling
+Offentlig adgang
+Droneflyvning over Forsvarets etablissementer
+Publikationer
+Se listen med udgivelser fra Forsvaret
+Opgaver
+Opgaver i Danmark og Rigsfællesskabet
+Forsvarets opgaver i Danmark
+Forsvarets opgaver i Grønland og Færøerne
+Internationale opgaver og samarbejde
+NATO
+Internationale opgaver
+Internationalt samarbejde
+Multinational Division North
+Afsluttede internationale operationer
+Organisation
+Værn og kommandoer
+Forsvarskommandoen
+Hæren
+Søværnet
+Flyvevåbnet
+Arktisk Kommando
+Specialoperationskommandoen
+Personelkommandoen
+Etablissement- og Terrænkommandoen
+Operativ Støttekommando
+Værnsfælles Tjenester
+Forsvarets Operationscenter
+Forsvarets Nationale Maritime Operationscenter
+Forsvarets Vedligeholdelsestjeneste
+Forsvarsakademiet
+Militærpolitiet
+Overblik over Forsvarets tjenester
+Overblik
+Organisation
+Ledelse
+Tjenestesteder
+Skoler
+Relaterede hjemmesider
+Soldater og medarbejdere
+Alle medarbejdere
+Forsvarets whistleblowerordning
+Respektforhinanden.dk
+Uddannelse
+Efteruddannelse
+Sundhed
+Mediekontakt
+HR-portal
+Mangfoldighed
+Værnepligt
+Udsendelse
+Før udsendelse
+Under udsendelse
+Efter udsendelse
+Tjeneste i udlandet
+Veterankort
+Pårørende til veteraner
+Post til udsendte
+Veteranpolitik
+Reservestyrken
+Reserven (HR-portalen)
+Reservestyrken.dk
+Forsvarsakademiet
+Forsvarsakademiet - til for Forsvaret
+Karriere
+Job i Forsvaret
+Ledige stillinger i Hæren
+Ledige stillinger i Søværnet
+Ledige stillinger i Flyvevåbnet
+Ledige stillinger Værnfælles
+Lærlinge- og elevpladser i Forsvaret
+Uddannelse
+Forsvarets uddannelser
+Hærens uddannelser
+Søværnets uddannelser
+Flyvevåbnets uddannelser
+Værnepligt
+Værnepligtsuddannelsen
+Hvordan kommer jeg ind?
+Forsvarets dag
+Inspiration til karriereveje
+Karriere i Forsvaret
+Muligheder i Hjemmeværnet
+Karriere i reserven
+Forsvarets karrieresite
+Uddannelser, job og karriereveje i Forsvaret
+Søg
+Søg
+Forsvaret
+Nyheder
+Forsvarets helikopter beskudt med flares fra russisk fregat
+En af Flyvevåbnets Fennec-helikoptere er i dag blevet beskudt med flares i forbindelse med en rutinemæssig fotodækning af en russisk fregat, som befandt sig i internationalt farvand ud for Gedser.
+14. september, 2026 - Kl. 23.02
+Arkivfoto: Rune Dyrholm / Forsvaret
+Læs hele artiklen
+Af Forsvarskommandoen
+Den russiske fregat affyrede to flares mod helikopteren. Den ene afskudte flare passerede på kort afstand af helikopteren.
+Forsvaret har for nuværende ikke yderligere kommentarer.
+Fakta:
+Flares er pyroteknik. De anvendes normalt som opmærksomhedssignal til søs.
+Del på Facebook
+Del på X
+Del på LinkedIn
+Del på Bluesky
+Når du deler indhold på sociale medier forlader du hjemmesiden og er dermed ikke længere omfattet af vores privatlivspolitik.
+Kontakt
+Forsvarskommandoen
+Holmens Kanal 9
+1060 København K
+Telefon: +45 7284 0000
+E-mail:
+fko@mil.dk
+Kontakt
+Genveje
+Nyheder
+Kontakt
+Om os
+Forsvarets Whistleblowerordning
+English Edition
+Følg Forsvaret
+Facebook
+X
+Instagram
+Bluesky
+LinkedIn
+Styrelser og myndigheder under Forsvarsministeriet
+Styrelser og myndigheder under Forsvarsministeriet
+Her kan du se en oversigt over de styrelser og myndigheder, der ligger under Forsvarsministeriet.
+Forsvarsministeriet
+Forsvaret
+Etablissement- og Terrænkommandoen
+Personelkommandoen
+Forsvarsakademiet
+Veterancentret
+HR-portalen
+Hjemmeværnet
+Forsvarets Efterretningstjeneste
+Forsvarsministeriets Materiel- og Indkøbsstyrelse
+Forsvarsministeriets Regnskabsstyrelse
+Forsvarsministeriets Auditørkorps
+Databeskyttelse og ansvar
+Cookiepolitik
+Tilgængelighedserklæring
+Vi bruger cookies på hjemmesiden.
+Vælg selv, om vi må bruge dine data til statistik for at forbedre brugeroplevelsen, og om du ønsker at kunne se fx feeds fra sociale medier. Du kan til hver en tid ændre dit samtykke ved at klikke på det lille cookie-ikon i venstre side af skærmen.
+Læs mere om cookies
+Kun nødvendige
+Tillad valgte
+Tillad alle cookies
+Nødvendige
+(vis detaljer)
+Systemcookies | Nødvendige | Kaltura
+Intern statistik
+(vis detaljer)
+Siteimprove
+Tredjeparts
+(vis detaljer)
+Facebook | x | Google
+Nødvendige
+Vi benytter enkelte cookies, som er nødvendige for at hjemmesidens system kan fungere. For eksempel sættes der en cookie, som husker dine cookievalg.
+Navn:
+ASP.Net_SessionId og volumeControl_volumeValue
+Udbyder:
+Systemcookies
+Formål:
+ASP.Net_SessionId er en cookie, som bruges til at identificere brugerens session på web-serveren. Sessionen er et område på serveren, som kan bruges til at gemme sessionstilstand mellem http-anmodninger.
+Udløb:
+Når sessionen udløber
+Privatlivs politik:
+Vores cookiepolitik
+Navn:
+necessaryCookie og cookiebanner
+Udbyder:
+Nødvendige
+Formål:
+NecessaryCookie sættes for at markere accept af nødvendige cookies.
+Cookiebanner sættes for at gemme cookieindstillingerne.
+Udløb:
+30 dage
+Privatlivs politik:
+Vores cookiepolitik
+Navn:
+volumeControl_volumeValue
+Udbyder:
+Kaltura
+Formål:
+Dette er en cookie som er nødvendigt ved afspilning af videoklip.
+Udløb:
+Session
+Privatlivs politik:
+Cookiepolitik
+Intern statistik
+Vi benytter webanalyse-programmet Siteimprove, som for eksempel giver os mulighed for at få overblik over, hvor mange der besøger de forskellige dele af vores hjemmeside. Oplysningerne er anonyme og bliver ikke koblet til dig som bruger.
+Navn:
+nmstat og AWSALBCORS
+Udbyder:
+Siteimprove
+Formål:
+Disse cookies bruges kun under det aktuelle besøg. Der indsamles udelukkende ikke-personlig information omkring hvilke undersider der besøges. Formålet er at følge, hvor mange besøgende vi har, og hvilke sider der er mest besøgte.
+Udløb:
+Op til 1.000 dage, men oftere kortere afhængig af browser.
+Privatlivs politik:
+Siteimproves information
+Tredjeparts
+Vi bruger dele-funktion til sociale medier og indlejrede feeds, men du skal være opmærksom på, at du teknisk set forlader forsvaret.dk og er omfattet af det sociale medies datapolitik, når du klikker på en sådan funktion. Feeds og kortelementer vises kun for brugere, der accepterer cookies fra tredjepart.
+Navn:
+Facebook
+Udbyder:
+Facebook
+Formål:
+Facebook datapolitik:
+Denne politik beskriver de oplysninger, vi behandler for at understøtte Facebook, Instagram, Messenger og andre produkter og funktioner, der tilbydes af Facebook (Facebook-produkter eller produkter). Du kan finde flere værktøjer og oplysninger i Facebook-indstillingerne og Instagram-indstillingerne.
+Udløb:
+30 dage
+Privatlivs politik:
+Facebook datapolitik
+Navn:
+X
+Udbyder:
+x
+Formål:
+X s brug af cookies og lignende teknologier:
+Vores tjenester bruger cookies og andre lignende teknologier, såsom pixels eller lokal lagring, til at hjælpe med at give dig en bedre, hurtigere og sikrere oplevelse. Her er nogle af de måder, hvorpå vores tjenester, herunder vores forskellige websteder, SMS, API'er, e-mail-meddelelser, applikationer, knapper, widgets og annoncer, bruger disse teknologier: at logge dig ind på Twitter og Periscope, gemme dine præferencer, tilpasse det indhold, du ser, beskytte mod spam og misbrug og vise dig mere relevante annoncer.
+Udløb:
+Cookien udløber om 30 dage
+Privatlivs politik:
+Twitters cookiepolitik
+Navn:
+Google Maps
+Udbyder:
+Google
+Formål:
+Googles privatlivspolitik:
+Når du bruger vores tjenester, betror du os dine oplysninger. Vi forstår, at det er et stort ansvar og arbejder hårdt på at beskytte dine oplysninger og give dig kontrol over dem.
+Denne privatlivspolitik er beregnet som en hjælp til at forstå, hvilke oplysninger vi indsamler, hvorfor vi indsamler dem, og hvordan du kan opdatere, administrere, eksportere og slette dine oplysninger.
+Læs mere hos udbyderen.
+Udløb:
+Cookien udløber om 30 dage
+Privatlivs politik:
+Google privacy policy
+Advarsel
+×
+Vi er glade for at du deler vores indhold! Vi skal blot gøre opmærksom på, at du dermed teknisk set forlader forsvaret.dk og er omfattet af det sociale medies datapolitik.
+Fortsæt ikke
+Fortsæt

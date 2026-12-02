@@ -1,0 +1,43 @@
+URL:         https://maritime-executive.com/article/russian-navy-struggles-to-maintain-a-mediterranean-presence
+Кінцевий:    https://maritime-executive.com/article/russian-navy-struggles-to-maintain-a-mediterranean-presence
+Заголовок:   Russian Navy Struggles to Maintain a Mediterranean Presence
+Дата публ.:  2025-09-29
+Завантажено: 2026-11-25 09:20 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 168617
+Оригінал:    raw/143-maritime-executive.com-russian-navy-struggles-to-maintain-a-mediterran.html
+sha256:      99175be009724c74fc3f6faf3d149c46d2ab10b8520908233f48e48ece4db1dd
+Витяг:       trafilatura
+
+==============================================================================
+# Russian Navy Struggles to Maintain a Mediterranean Presence
+
+For a short period last week, the Russian Navy may have been without a presence in the Mediterranean.
+
+After a port visit to Algiers, which ended on September 18, the Russian Kilo Class submarine RFS *Novorossiksk *(B261), escorted by the Goryn-class tug* Yakov Grebelskiy, *have now both left the Mediterranean. The vessels were spotted by [@key2med](https://x.com/key2med)’s Gibraltar Coast Watchers sailing westwards through the Straits on September 26.
+
+There had been reports by the often-accurate Russian Telegram channel VChK-OGPU that the submarine had been disabled by a fuel leak. But in imagery from atop the Rock, the submarine was clearly making the transit at speed under its own power.
+
+????ALGERIA | RUSSIA | NAVY |
+
+— AlgeriaWorld (@AlgerieWorld)
+
+
+As part of the Algerian-Russian military cooperation, the Russian Black Sea and Baltic fleets, featuring the submarine "Novorossiisk" and the rescue tug "Iakov Grebelskii," are currently docked at the Port of Algiers, with their stay scheduled to…[pic.twitter.com/YsTugo0XBp](https://t.co/YsTugo0XBp)[September 15, 2025](https://twitter.com/AlgerieWorld/status/1967529749837685227?ref_src=twsrc%5Etfw)
+
+*Social media reporting of the Russian Navy port visit to Algiers*
+
+As the submarine left the Mediterranean, the Steregushchy-class corvette RFS *Boiky *(F532) entered, escorting the well-known arms carrier* Sparta IV *(IMO 9743033). The *Sparta IV’s *declared destination is Port Said, scheduled to arrive on October 4, but Russian arms runners habitually declare a false destination to disguise their true intentions.
+
+At the beginning of
+
+— itamilradar (@ItaMilRadar)[#Russia](https://twitter.com/hashtag/Russia?src=hash&ref_src=twsrc%5Etfw)’s invasion of Ukraine, there were 10 Russian warships in the Mediterranean, including two cruisers and two submarines. Today, we are seeing only a single corvette escorting a cargo ship.[https://t.co/cB5Er1hu4u](https://t.co/cB5Er1hu4u)[September 27, 2025](https://twitter.com/ItaMilRadar/status/1971981011283333219?ref_src=twsrc%5Etfw)
+
+If the *Sparta IV* makes it to Tartus, it will be an indication that recent discussions between the Russians and the Syrian government have reached some understanding about future cooperation. Potential terms could involve deliveries of oil and spare parts for Russian military equipment, the mainstay of what remains of Syria’s armed forces.
+
+that matters most
+
+Get the latest maritime news delivered to your inbox daily.
+
+The [@italmilradar](https://x.com/ItaMilRadar) website noted that the two Russian movements through the Straits of Gibraltar in opposite directions had been monitored by a US Navy Poseidon P-8A maritime surveillance aircraft operating out of Sigonella in Sicily.
+
+As an indication of a Russian intent to maintain a presence in the Mediterranean, the Russian Northern Fleet tanker *Kama* (MMSI 273540290) entered the Mediterranean in the middle of September. On the basis of AIS data, it looks to have replaced its sister oiler *Vyazma *on station in the Al Hoceima anchorage off the Moroccan coast.

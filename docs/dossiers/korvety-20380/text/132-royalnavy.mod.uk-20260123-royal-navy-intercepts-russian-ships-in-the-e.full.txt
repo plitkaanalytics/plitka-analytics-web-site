@@ -1,0 +1,96 @@
+URL:         https://www.royalnavy.mod.uk/news/2026/january/23/20260123-royal-navy-intercepts-russian-ships-in-the-english-channel
+Кінцевий:    https://www.royalnavy.mod.uk/news/2026/january/23/20260123-royal-navy-intercepts-russian-ships-in-the-english-channel
+Заголовок:   Royal Navy intercepts Russian ships in the English Channel
+Дата публ.:  2026-01-23
+Завантажено: 2026-11-25 09:20 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 148087
+Оригінал:    raw/132-royalnavy.mod.uk-20260123-royal-navy-intercepts-russian-ships-in-the-e.html
+sha256:      ccf40e5736662954612622df5dee5113673afe238ba568f515070dd42589d609
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 7
+==============================================================================
+Royal Navy intercepts Russian ships in the English Channel
+Minister for the Armed Forces Al Carns MP
+Thank you for visiting the Royal Navy website. Help us improve your experience by
+Currently serving in the Royal Navy or Royal Marines? Or have a friend or loved one who is?
+Sign up to the Royal Navy Forum today and take part in our online community.
+Find the contacts you need for recruitment, media enquiries and more.
+International Defence Training
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Royal Navy intercepts Russian ships in the English Channel
+Skip to content
+Recruiting now.
+Explore navy careers
+Recruiting now.
+Explore navy careers
+Royal Navy News
+/
+Operational activity
+/
+Security at Sea
+Royal Navy intercepts Russian ships in the English Channel
+23 January 2026
+Topic
+:
+Operational activity
+Security at Sea
+Royal Navy warships and aircraft were activated to shadow Russian vessels in the English Channel during a two-day operation in coordination with NATO allies.
+Portsmouth-based patrol ships HMS Mersey and HMS Severn were dispatched alongside a Wildcat helicopter from 815 Naval Air Squadron to intercept Russian corvette Boikiy and accompanying oil tanker MT General Skobelev as they sailed towards the North Sea.
+Mersey first intercepted the Russian vessels on entry to the Channel, taking over shadowing duties from NATO allies after they monitored them through the Bay of Biscay.
+Near the Isle of Wight, Severn and Mersey combined with the Wildcat to monitor the group in close coordination, utilising powerful sensors to gather valuable information and report on their movements.
+Severn continued to keep watch on the Russians as they sailed into the North Sea, before handing over responsibility of the group to a NATO ally as they continued their journey north.
+With this operation, our sailors have once again sent a message to Putin - we know exactly what his navy is doing. Every time a Russian ship comes near the UK, the Navy is ready to track, deter, and defend. I want to pay tribute to the professionalism of our personnel who work 24/7, 365 days a year to keep our nation safe.
+Minister for the Armed Forces Al Carns MP
+Lieutenant Commander Dan Wardle, Commanding Officer of HMS Mersey, said: “In what has been a busy start to the year, this operation provided another opportunity for my Ship’s Company to demonstrate their continued readiness and ability to safeguard the United Kingdom’s maritime interests.
+“Operating in close coordination with our sister vessel HMS Severn and alongside other NATO allies has enabled the sharing of experience and best practice, further highlighting the strength and unique nature of the relationships between our nations.”
+Lieutenant Commander Ross Gallagher, Senior Observer and Executive Officer of 815 NAS, added: “This activation once again demonstrated the extremely high readiness and professionalism that defines 815 Naval Air Squadron.
+“I am immensely proud of our engineers who keep our aircraft at peak performance, and our aircrew who deliver precise surveillance, rapid reporting, and tactical clarity at pace.
+“As Russian vessels transited the Channel, we kept the operational picture clear and seamlessly integrated with our colleagues in HMS Mersey and HMS Severn.
+“815 Naval Air Squadron is built for this level of responsiveness — highly trained, tightly coordinated, and always prepared to deliver the aviation capability that protects and safeguards the nation's interests all whilst supporting our NATO partners.”
+The Russian vessels were returning from a deployment in the Mediterranean and were closely watched throughout their voyage by NATO warships.
+In a separate operation in the Mediterranean, patrol boat HMS Dagger monitored the movements of the tanker Grinch which was boarded by French forces.
+The Royal Navy Gibraltar Squadron vessel tracked the tanker – one of 544 vessels in Russia’s shadow fleet which are subject to UK and European sanctions for their role in facilitating trade in sanctioned oil – through the Strait and also took photographs of the Grinch.
+Britain’s Armed Forces routinely track and monitor suspected Russian shadow fleet activity in the vicinity of the UK and UK waters – and shares this information with our Allies and partners.
+Defence Secretary John Healey MP said:
+“Deterring, disrupting and degrading the Russian shadow fleet is a priority for this government.
+“
+I can confirm that the UK has provided tracking and monitoring in support of the French operation to board the tanker Grinch. This support included HMS Dagger monitoring the vessel through the Strait of Gibraltar.
+"Alongside our allies, we are stepping up our response to shadow vessels – to choke off the funds that fuel Putin's illegal invasion of Ukraine.”
+The Royal Navy’s activations come just two weeks after HMS Mersey and a Wildcat from 815 NAS intercepted Russian Udaloy-class destroyer Severomorsk and the merchant vessels, Sparta IV and MYS Zhelaniya, in the North Sea.
+The Royal Navy monitored the ships as they sailed through the Strait of Dover and the English Channel, before handing over monitoring duties to a NATO ally near the island of Ushant off the coast of France as the Russians continued a southbound voyage.
+Related news
+Navy News
+Direct from the front-line, the official newspaper of the Royal Navy, Navy News, brings you the latest news, features and award winning photos every month.
+Read or Subscribe
+Thank you for visiting the Royal Navy website. Help us improve your experience by
+taking our quick survey
+.
+Follow Royal Navy
+Forum
+Currently serving in the Royal Navy or Royal Marines? Or have a friend or loved one who is?
+Sign up to the Royal Navy Forum today and take part in our online community.
+Register now
+|
+Login
+Contact
+Find the contacts you need for recruitment, media enquiries and more.
+Contact us
+Useful Links
+International Defence Training
+Media Centre
+Public relations
+Resources & Information
+©
+Crown copyright
+Accessibility
+Privacy
+Cookies
+Terms and Conditions
+Recently viewed
+Levels/Roles

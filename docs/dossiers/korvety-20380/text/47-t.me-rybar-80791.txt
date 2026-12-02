@@ -1,0 +1,13 @@
+URL:         https://t.me/rybar/80791
+Кінцевий:    https://t.me/rybar/80791?embed=1&single=1
+Заголовок:   Telegram Widget
+Дата публ.:  не вказана на сторінці
+Завантажено: 2026-11-24 08:35 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 12869
+Оригінал:    raw/47-t.me-rybar-80791.html
+sha256:      dc7897d9587cfabc14c85ca5446ec4a38647042a031df6f777bc5de5c179b7be
+Витяг:       bs4-full
+
+==============================================================================
+Telegram Widget
+This channel can’t be displayed because it violated local laws.

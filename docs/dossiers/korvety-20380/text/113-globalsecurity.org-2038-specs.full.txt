@@ -1,0 +1,226 @@
+URL:         https://www.globalsecurity.org/military/world/russia/2038-specs.htm
+Кінцевий:    https://www.globalsecurity.org/military/world/russia/2038-specs.htm
+Заголовок:   Military
+Дата публ.:  2026-10-08
+Завантажено: 2026-11-25 08:35 UTC
+HTTP:        200   Тип: text/html   Байтів: 29842
+Оригінал:    raw/113-globalsecurity.org-2038-specs.html
+sha256:      d128da0e79df88dc54bf653d4e294eb1b208291e2b74b52cb5063fad83500e0b
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 5
+==============================================================================
+Project 2038.0 Steregushchy Corvette
+Join the GlobalSecurity.org mailing list
+Do Not Sell My Personal Information
+Add us as a preferred source on Google
+© 2000-2024 GlobalSecurity.org All rights reserved.
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Project 2038.0 Steregushchy Corvette
+Site Map
+Military
+Introduction
+World Wide Military
+Weapon Systems
+Facilities
+Agencies
+Operations
+News & Reports
+WMD
+Introduction
+World Wide WMD
+Weapon Systems
+Facilities
+Agencies
+Operations
+News & Reports
+Intelligence
+Introduction
+World Wide Intelligence
+Intelligence Systems
+Operations
+News & Reports
+Space
+Introduction
+World Wide Space
+Space Systems
+Facilities
+News & Reports
+Homeland Security
+Systems
+Operations
+News & Reports
+About GlobalSecurity.org
+Search
+AI Answers
+Home
+::
+Military
+::
+World
+::
+Russia
+::
+Ship
+::
+Project 20381 Steregushchy
+::
+Military Menu
+Introduction
+Systems
+Facilities
+Agencies
+Industry
+Operations
+Countries
+Hot Documents
+News
+Reports
+Policy
+Budget
+Congress
+Links
+WMD
+Intelligence
+Homeland Security
+Space
+Military
+Project 20381 Steregushchy - Specifications
+Designer:
+Almaz Central Marine Design bureau
+Project 20381
+Steregushchy
+Project 20385
+Gremyaschy
+Project 20386
+Derzkii
+Displacement (std)
+1,800-1,900 tons
+1,900 tons
+Displacement (full)
+2,200 tons
+3400-3500 tons
+Length, overall
+93.9-104.5 meters / 340 feet
+343 ft (104.5 m)
+Length, waterline
+84.6-94 meters
+109 meters
+width
+13 meter
+Beam at deck
+13.0m
+Beam
+11.1 meters
+36 ft (11.0 m)
+Draft
+3.7 meters
+Powerplant
+Twin shaft CODOG
+2 x 10,000 kw gasturbines
+2 x 3,650kw diesel engine
+2 shaft CODAD
+4 Kolomna 16D49 diesels
+4x630 kw diesel genset
+CODLOG
+Main propulsion diesel
+gazoturboelectric installation (DGTEU) 2 x 27,500 shp
+electric motors x 2.200 ship
+power
+23,664 hp (17.6 MW)
+Screws
+Speed
+26-28 knots [30 knots??]
+main cruising range
+4000 miles @ 14 knots
+5000 nautical miles
+independence
+15 days
+Armor
+none
+Armament
+8 x SS-N-25 Swichblade (3K60 Uran)
+two quad KT-184 launchers  [First Unit]
+8 x UVP PKR SS-N-27/3M54 KLUB or
+2 x UVP PKR SS-N-26 Oniks [later units]
+Kortik-M ZAK/ZRK CHESTNUT  antiaircraft artillery missiles or
+2 x 8 UVP ZRK SHTIL 1 antiaircraft artillery missiles
+2kh' 30 mm ZAK AK-630M artillery:
+1 x 1 100 mm AU A-190
+2 x 4 PU plur MEDVEDKA antisubmarine or
+2 x 2 533 mm  PLUR VODOPAD (16 unit.)
+Paket-NK anti-ship/anti-torpedo complex
+1 x Arsenal A-190 100mm
+2 x MTPU pedestal machine gun 14.5 mm
+1 x Kashtan CIWS-M CADS or
+12x Redut VLS cells
+2 x AK-630 CIWS
+2x4 VL P-800 Oniks or
+1x6 VL 3M-54 Klub(91RE2) or
+1x8 VL Kh-35 missiles
+1x6 SS-N-29 /Medvedka-VE anti-sub missile
+8 x 324mm torpedo tubes (for Paket-NK) or
+2x2  533mm torpedo tubes
+1 x 1 100 mm Universal Gun Mount Type A-190 �stelsovskoy� turret,
+2 � 6 30 mm machine-type AK-630M,
+2 x 8 TLU SAM type �Redoubt�,
+2 x4 PU 3S24 RCC �Uranus� or �Uranium-U�,
+2 x 4 RK �package� Aircraft: helicopter
+Systems
+RLS Fregat-mA-yak (OVTS/OF ONTS) or
+new RLS from 4 HEADLIGHTS
+RLS Garpun-B HARPOON- MARK (PKR);
+RLS UO au 5p-10 PUMA OF RTR and REB:
+4 PU Pk-10 e
+HOOK ZARYA ME02 (GAS UNDERKEEL + PBA) hydroacoustic stations
+HOOK CENTAUR hydroacoustic stations
+Air search radar: Furke-E 3D, E/F band
+Surface search radar: Granit Central Scientific Institute Garpun-B/3Ts-25E/PLANK SHAVE radar
+Monument targeting radar
+Fire control radar: Ratep 5P-10E Puma for A-190 HOT FLASH radar
+Sonar: Zarya-ME suite, bow mounted. Vinyetka low frequency active/passive towed array
+Navigation: GORIZONT-25 integrated navigation system
+Electronic warfare and decoys
+unmanned radar systems with flat phased antenna arrays (PAA)
+CICS Sigma 20380 in implementing the functions of products, �track-NK� and �Route -KP
+navigation radar MR-231-3
+gyro-stabilized optoelectronic system �Sphere-05�
+sonar system �Minotaur ISPN-M� with antenna based on the CIM 335
+EM-03 launcher interference CT-216-06.04-SM01
+navigation complex and stabilization by hydrogenation such as �Czardas� system
+joint use of weapons secure �lock�
+Aircraft
+Aft pad for Ka-27L anti-ship helicopter
+Ka-27M w/ hangar
+Complement
+85, 117
+90
+80 people
+unit cost
+$55 million.
+NEWS
+LETTER
+Join the GlobalSecurity.org mailing list
+Enter Your Email Address
+Do Not Sell My Personal Information
+Advertise with Us
+|
+About Us
+|
+Site Map
+|
+Privacy
+Share this story
+Add us as a preferred source on Google
+Copyright
+© 2000-2024 GlobalSecurity.org All rights reserved.
+Site maintained by:
+John Pike
+Page last modified:
+    
+    31-10-2016 22:55:09 ZULU
