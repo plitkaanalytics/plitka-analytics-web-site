@@ -1,0 +1,38 @@
+URL:         https://roe.ru/pdfs/pdf_6245.pdf
+Кінцевий:    https://web.archive.org/web/20240609135634id_/http://roe.ru/pdfs/pdf_6245.pdf
+Заголовок:   Project 20382 Tiger — Rosoboronexport datasheet (PDF, 2 стор.)
+Дата публ.:  — (знімок Wayback 2024-06-09)
+Завантажено: 2026-11-25 UTC
+Оригінал:    raw/201-roe.ru-pdf_6245-20382-tigr-brochure.pdf
+sha256:      855d967b6b064038f1243a2252349176499828008aaca1e7105fa4ef2c16f09d
+Витяг:       вручну (текст PDF переписано дослівно); roe.ru напряму не віддає (TLS-ланцюг), узято з Wayback
+Примітка:    схем/креслень у брошурі немає — лише текст і QR-код
+
+==============================================================================
+Project 20382 Tiger
+Primus inter pares
+Proved effectiveness against surface ships, submarines and aerial targets
+►Multipurpose, compact. Control over the ship is highly automated;
+►Powerful and well-balanced armament;
+►Build using composite materials and stealth technologies;
+►Modular design.
+Karakurt ensures effective defence of large surface ships, vessels and convoys from aerial, submarine and surface ship attacks.
+The ship is capable of destroying critical land facilities, combat surface ships including those with a strong air defence.
+Project 20382 as well can provide effective fire support for the Army and landing troops on the coast.
+Armament
+Club – N integrated missile system: Range of fire, km – 300; Missile load, missiles – 8.
+RIF-M multichannel ADMS: Range of fire, km – 40; Ammunition load, missiles – 16.
+А-190E artillery gun mount 1х1 100 mm: Range of fire, km – 22.
+Two АK-630М 1х6 30 mm artillery gun mounts: Range of fire, km – 5.
+Two Paket E/NK anti-submarine systems with 327 mm torpedoes: Range of fire, km – 20;
+Zaslon-MFR multipurpose radar: Detection range, km: active channel – 200; passive channel – 300.
+Zaria ME – 03 sonar.
+A hangar and a helipad for a 12 t helicopter.
+Due to brand new technologies the combat potential of Project 20382 is not inferior to frigate class.
+Main characteristics:
+• Full displacement, t: 2430
+• Main dimensions (length, beam, draft), m: 104,5х13,0х3,7
+• Maximum speed/economical, kts.: 26/14
+• Range, miles: 4000
+• Seaworthiness, points: 8
+Russian Federation, ROSOBORONEXPORT, 27 Stromynka str., 107076, Moscow

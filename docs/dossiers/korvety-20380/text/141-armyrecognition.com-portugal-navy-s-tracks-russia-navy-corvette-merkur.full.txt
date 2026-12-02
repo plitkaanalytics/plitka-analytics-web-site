@@ -1,0 +1,335 @@
+URL:         https://armyrecognition.com/news/navy-news/2023/portugal-navy-s-tracks-russia-navy-corvette-merkury-in-atlantic-ocean
+Кінцевий:    https://web.archive.org/web/20250512171235id_/https://www.armyrecognition.com/news/navy-news/2023/portugal-navy-s-tracks-russia-navy-corvette-merkury-in-atlantic-ocean
+Заголовок:   Portugal Navy's tracks Russia Navy corvette Merkury in Atlantic Ocean
+Дата публ.:  2023-08-21
+Завантажено: 2026-11-25 09:20 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 94662
+Оригінал:    raw/141-armyrecognition.com-portugal-navy-s-tracks-russia-navy-corvette-merkur.html
+sha256:      13793042c6bbad3bb80e2181261c58f17f38937f62d75520570f5d5569688a9f
+Витяг:       trafilatura
+Примітка:    оригінал недоступний (404), узято з Wayback
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 26
+==============================================================================
+Man-Portable Air Defense Systems
+Self-propelled anti-aircraft guns
+Anti-tank systems and vehicles
+Amphibious All-Terrain Vehicles
+Artillery Vehicles and Weapons
+Artillery Reconnaissance Vehicles
+Multiple Launch Rocket Systems
+Communication Vehicles and Systems
+ICBM Intercontinental ballistic missiles
+Tactical and Logistic Vehicles
+UAV (Unmanned Aerial Vehicles)
+USV (Unmanned Surface Vessels)
+UUV (Unmanned Underwater Vehicles)
+Electronic Warfare Helicopters
+Pakistan - India Conflict 2025
+Operation Serval in Mali French Army
+Sangaris operation Central African Republic
+Sangaris opération militaire République Centreafrique
+Defence & Security Industry Technology
+Analysis Defense and Security Industry
+Aviation defence industry technology
+7th Edition of NAVDEX 2023 to kick off with gre...
+IDEX & NAVDEX 2023 to showcase impressive exhib...
+NAVDEX will be the most largest Naval Exhibitio...
+NAVDEX 2023: BAE Systems displays Herne XLAUV
+Copyright © 2019 - 2024 Army Recognition | Webdesign by Zzam
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Portugal Navy's tracks Russia Navy corvette Merkury in Atlantic Ocean
+Skip to main content
+Home
+Contact
+News
+Army News
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+2016
+2015
+2014
+2013
+2012
+2011
+Archives
+Aerospace News
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+2016
+2015
+2014
+2013
+2012
+2011
+Archives
+Naval News
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+2016
+2015
+2014
+2013
+2012
+2011
+Archives
+Defense Web TV
+Advertising
+Contact advertising
+Send Press Release
+Defense Industry
+Asia
+China
+Thailand
+Europe
+Austria
+Belgium
+France
+Germany
+Lithuania
+Spain
+Turkey
+United Kingdom
+East Europe
+Bulgaria
+Serbia
+Middle East
+United Arab Emirates
+North America
+Canada
+United States
+Oceania
+Australia
+Military Equipment Database
+Army
+Air Defense Systems
+Air Defense Vehicles
+Man-Portable Air Defense Systems
+Self-propelled anti-aircraft guns
+Anti-tank systems and vehicles
+Anti-tank guided missiles
+Rocket launcher
+Tracked anti-tank vehicles
+Wheeled anti-tank vehicles
+Armored Vehicles
+Amphibious All-Terrain Vehicles
+Ambulance
+Fire Support Vehicles
+Multi-Role Armored Vehicles
+Reconnaissance Vehicles
+Tank Destroyer
+Armoured personnel carriers
+MRAP
+Tracked APC vehicles
+Wheeled APC Vehicles
+Artillery Vehicles and Weapons
+Artillery Reconnaissance Vehicles
+Mortar Carrier
+Multiple Launch Rocket Systems
+Non Categories
+Radar Vehicles
+Self-propelled howitzers
+Towed Howitzer|Guns
+Command Post
+Communication Vehicles and Systems
+Electronic Warfare
+Engineer | Maintenance Vehicles
+Armored Recovery Vehicles
+Bridge layer
+CBRN Vehicles
+Demining Vehicles
+Engineer Vehicles
+Mine Laying Systems
+Infantry Fighting Vehicles
+Airborne Vehicles
+Tracked vehicles
+Wheeled Vehicles
+Main Battle Tanks
+Amphibious Tanks
+Light Tanks
+Main Battle tanks
+Missiles
+Ballistic Missiles
+Bombs
+Cruise missiles
+Hypersonic Missiles
+ICBM Intercontinental ballistic missiles
+Tactical Missiles
+Tactical and Logistic Vehicles
+Light Tactical Vehicles
+Logistic Trucks
+Security Vehicles
+Radars
+Air Defense Radars
+Counter battery radars
+Ground Radars
+Mobile Radar Systems
+Unmanned Systems
+Unmanned Aerial Vehicles
+Unmanned Ground Vehicles
+Weapons
+Assault rifles
+Field Equipment
+Grenade Launchers
+Machine Guns
+Pistols
+Sniper Rifles
+Sub-Machine Guns
+Turrets - Weapon Stations
+Navy
+Aircraft carriers
+Amphibious Warfare Ship
+Amphibious Assault ship
+Amphibious transport dock
+Landing Craft
+Auxiliary ships
+Corvettes
+Destroyers/Cruisers
+Frigates
+Minehunter
+Naval Aircraft
+Naval Combat Equipment
+Patrol vessels
+Rigid Inflatable Boat
+Submarines
+Attack submarines
+Cruise missile submarines
+Unmanned Systems
+UAV (Unmanned Aerial Vehicles)
+USV (Unmanned Surface Vessels)
+UUV (Unmanned Underwater Vehicles)
+Weapons & Systems
+Automatic Cannons
+Close In Weapon System
+Missiles
+Radars
+Air
+Bombers
+Civil aircraft
+Fighter
+Helicopters
+Attack Helicopters
+Electronic Warfare Helicopters
+Transport Helicopters
+Other
+Command and control
+Electronic warfare
+Reconnaissance
+Tanker
+Trainer aircraft
+Transport aircraft
+Unmanned aircraft system
+Focus / Analysis / Conflicts
+Army
+Conflicts in the world
+Pakistan - India Conflict 2025
+Russia Ukraine War 2022
+Libya conflict day by day
+HAMAS - Israel War 2023
+Operation Serval in Mali French Army
+Sangaris operation Central African Republic
+Sangaris opération militaire République Centreafrique
+Ukraine - Russia conflict
+Syria conflict news
+Defence & Security Industry Technology
+Armies in the world
+Analysis Defense and Security Industry
+Navy
+Naval Exercises
+Naval Technology
+Air
+Aviation defence industry technology
+Air Force in the world
+MEGA
+Home
+Contact
+News
+Army News
+Aerospace News
+Naval News
+Defense Web TV
+Advertising
+Contact advertising
+Send Press Release
+Defense Industry
+Asia
+Europe
+East Europe
+Middle East
+North America
+Oceania
+Military Equipment Database
+Army
+Navy
+Air
+Focus / Analysis / Conflicts
+Army
+Navy
+Air
+MEGA
+Breaking news
+Leopard 2A5
+T-72B3M
+T-72B
+LMV 2
+Eitan
+DT-30
+7th Edition of NAVDEX 2023 to kick off with gre...
+IDEX & NAVDEX 2023 to showcase impressive exhib...
+NAVDEX will be the most largest Naval Exhibitio...
+NAVDEX 2023: BAE Systems displays Herne XLAUV
+News
+Naval News
+2023
+Portugal Navy's tracks Russia Navy corvette Merkury in Atlantic Ocean
+.
+21 Aug, 2023 14:57
+|
+2023
+According to information published by the Portugal News on August 20, 2023, the Portuguese Navy has been closely monitoring the movement of the Russian Steregushchiy-class corvette Mercury as it transits off the coast of Portugal.
+Follow Navy Recognition on Google News at this link
+Russian Project 20380 corvette Merkury. (Picture source: Portuguese Navy)
+The Navy's vessels, the Viana do Castelo class patrol vessel NRP 'Figueira da Foz' and NRP 'Dragão', have been assigned to oversee the Steregushchiy class ship's journey.
+About the corvette
+With a standard displacement of 1,800 tons and a full load displacement of 2,200 tons, the ship measures 104.5 meters in length. Its beam is 13 meters overall, narrowing to 11.6 meters at the waterline, and it has a draught of 3.7 meters.
+Powering the Merkury are four Kolomna 16D49 diesel engines, delivering a combined 23,664 hp (17.6 MW) through a 2-shaft CODAD propulsion system.
+This allows the ship to achieve speeds of up to 27 knots (50 km/h; 31 mph). With a range of 3,800 nautical miles at 14 knots, the vessel can sustain operations for up to 15 days, accommodating a crew of 90.
+In terms of sensors and processing systems, the Merkury is equipped with the Furke 2 air search radar, with later models featuring the multi-purpose Zaslon radar in X- and S-bands.
+For surface search, it utilizes the Granit Central Scientific Institute Garpun-B/3Ts-25E/PLANK SHAVE radar and the Monument targeting radar. The ship's fire control is managed by the Ratep 5P-10E Puma system for its A-190 gun.
+Its sonar capabilities include the Zarya-M suite, with a bow-mounted configuration and the Vinyetka low-frequency active/passive towed array. For navigation, the ship relies on the Gorizont-25 integrated system.
+The Merkury's electronic warfare suite, the TK-25E-5 ECM, is complemented by four PK-10 decoy launchers for countermeasures.
+When it comes to armament, the ship is heavily equipped. It features either a 100 mm A-190 Arsenal or a 130 mm A-192 naval gun. For close-in defense, it has the Kashtan CIWS-M or two AK-630М CIWS, depending on the project variant.
+The ship can launch Kh-35 missiles from its 2x4 launchers and has 12 Redut VLS cells, which can be quad-packed with the 9M100 variant. For anti-submarine warfare and defense against torpedoes, it has 2x4 330 mm torpedo tubes for the Paket-NK system. Additionally, the ship is armed with 2x14.5 mm MTPU pedestal machine guns.
+The Merkury also boasts aviation capabilities with a hangar designed for the Ka-27 Helicopter and a launch pad suitable for the UAV Orlan-10.
+Prev
+Next
+Copyright © 2019 - 2024 Army Recognition | Webdesign by Zzam
+Cookie policy
+Legal information
+x

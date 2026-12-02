@@ -1,0 +1,57 @@
+URL:         https://www.themoscowtimes.com/2015/06/16/russian-firm-designs-new-warship-to-replace-sanctions-slain-model-a47425
+Кінцевий:    https://www.themoscowtimes.com/2015/06/16/russian-firm-designs-new-warship-to-replace-sanctions-slain-model-a47425
+Заголовок:   Russian Firm Designs New Warship to Replace Sanctions-Slain Model
+Дата публ.:  2015-06-16
+Завантажено: 2026-11-25 08:37 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 52171
+Оригінал:    raw/118-themoscowtimes.com-russian-firm-designs-new-warship-to-replace-sanctio.html
+sha256:      674c7ef161f3f4066b60453b743308dbd9ac2e4132c8fbb50175e729290b6bcb
+Витяг:       trafilatura
+
+==============================================================================
+A Russian naval design bureau is creating a new class of military vessels, news agency TASS reported Tuesday, in effect replacing a design that was recently scrapped because of its dependence on foreign components.
+
+The new design will be based on the Tiger-class (Project 20382) corvette, a family of small warships built in Russian shipyards for export to customers in Southeast Asia. The Russian navy is now interested in the vessels, which were designed by the St. Petersburg-based Almaz design bureau, said Alexander Shlyakhtenko, the company's CEO.
+
+But rather than offering the navy the existing design, "[w]e are now using [the Tiger-class] to create an entirely new vessel," TASS quoted Shlyakhtenko as saying. "This corvette will be a breakthrough," he said, adding that construction of the first new corvette will begin in St. Petersburg in 2017, with the first ship to join the navy by 2019.
+
+Shlyakhtenko did not specify which shipyard would build the vessel or whether any specific orders had been placed by the navy. Other Russian corvettes have been built at the Northern Wharf shipyards in St. Petersburg.
+
+Shlyakhtenko's announcement comes after a shipbuilding official admitted in May that Russia has been forced to completely abandon its most recently designed class of corvettes: stealth ships known as the Gremyashchy-class (Project 20385) corvettes.
+
+The Gremyashchy-class ships were based on the same Project 20380 corvettes as the Tiger-class ships, but incorporated a variety of high-tech Western-made components.
+
+Western sanctions imposed on Moscow over the Ukraine crisis cut off Russia's access to the components before the first two Gremyashchy ships were completed. They are still being built with Russian components, but plans to build another eight for the navy have been scrapped.
+
+The Almaz bureau's new corvette appears to be a replacement for the lost Gremyashchy-class ships. However, it will be nearly twice their size, displacing up to 4000 tons.
+
+"This ship is very seaworthy due to a new hydrodynamic design — the hull will be new," Shlyakhtenko said, adding that the ship will feature a Russian-built power plant, as opposed to a Ukrainian-built one.
+
+Ukraine last year banned export of certain military and dual-use goods to Russia, cutting Russian shipbuilders off from complex gas turbines and power plants and forcing shipyards to delay construction of most new ships. Deputy Prime Minister Dmitry Rogozin said earlier this month that Russian equivalents will start rolling off assembly lines in two to three years.
+
+Construction of Russia's larger Admiral Gorshkov- and Admiral Grigorovich-class frigates has been temporarily halted while Russia replaces Ukrainian engine imports.
+
+Contact the author at [[email protected]](/cdn-cgi/l/email-protection#8de0a3efe2e9e3e8ffcde4e0e8e9e4eca3fff8) 
+      
+
+     
+
+**A Message from The Moscow Times:**
+
+Dear readers,
+
+We are facing unprecedented challenges. Russia's Prosecutor General's Office has designated The Moscow Times as an "undesirable" organization, criminalizing our work and putting our staff at risk of prosecution. This follows our earlier unjust labeling as a "foreign agent."
+
+These actions are direct attempts to silence independent journalism in Russia. The authorities claim our work "discredits the decisions of the Russian leadership." We see things differently: we strive to provide accurate, unbiased reporting on Russia.
+
+We, the journalists of The Moscow Times, refuse to be silenced. But to continue our work, [we need your help](https://www.themoscowtimes.com/contribute?utm_source=contribute&utm_medium=article).
+
+Your support, no matter how small, makes a world of difference. If you can, please support us monthly starting from just $2. It's quick to set up, and every contribution makes a significant impact.
+
+By supporting The Moscow Times, you're defending open, independent journalism in the face of repression. Thank you for standing with us.
+
+Remind me later.
+
+**Remind me next month**
+
+		[Privacy Policy](https://www.themoscowtimes.com/page/privacy-policy).

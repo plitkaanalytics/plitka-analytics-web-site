@@ -1,0 +1,227 @@
+URL:         https://www.maritime-executive.com/article/russian-warship-spotted-escorting-two-inbound-stateless-tankers
+Кінцевий:    https://maritime-executive.com/article/russian-warship-spotted-escorting-two-inbound-stateless-tankers
+Заголовок:   Russian Warship Spotted Escorting Two Inbound Stateless Tankers
+Дата публ.:  2025-06-23
+Завантажено: 2026-11-25 09:20 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 170186
+Оригінал:    raw/136-maritime-executive.com-russian-warship-spotted-escorting-two-inbound-s.html
+sha256:      bee2c20abd0ac1fa1cf361b7e18e99bbabc2995045f84da55a801e2eb5e1b974
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 22
+==============================================================================
+Turkish Seismic Research Ship to Restart Pakistan’s Oil Exploration Efforts
+Skiff Shoots at Bulker as Pirates Renewed Efforts in Gulf of Aden
+Op-Ed: A Bridge Crew's AI Alert Must Become a Judgment Drill
+India Rolls Back Age Restrictions on Commercial Ships
+Russian corvettes have been seen sailing near merchant ships appearing to provide protection (Russian MOD file photo)
+Stay on Top of the Daily Maritime News
+Cruise Ship Detained and Cited as Brazilian Startup Struggles
+Darwin Port Arbitration Proceeds as Landbridge Denies Lease Negotiations
+Houthis Threaten the Port City of Aden
+Reports Claim Iran Is Preparing Oil Convoy to Test U.S. Blockade
+Can an IMO Circular Override Basel Consent for Ship Recycling?
+When a Ship Is Arrested or Detained, Should Its Crew Pay the Price?
+Can a US-Approved Sale Clean a Shadow Fleet Tanker?
+The Hardest Part of Maritime Regulation Begins After the Rule Is Written
+Standardization is Key to Boosting Economies of Scale
+When a Swedish Program to Investigate Engine Room Fires was Launched
+Seafarers Must Adapt to the Rapid Evolution of Piracy
+Understanding Trim back in 1972
+The latest news in your inbox daily.
+© Copyright 2026 The Maritime Executive, LLC. All rights reserved.
+You're in. Thanks for subscribing.
+If you're new, check your inbox to confirm your subscription.
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russian Warship Spotted Escorting Two Inbound Stateless Tankers
+Go
+SUBSCRIBE FREE
+Saturday, November 21, 2026
+Media Kit
+news
+Features
+Podcasts
+Magazine
+Newsletter
+Advertise
+Directory
+Subscribe
+News
+Piracy News
+Shipbuilding News
+Cruise Ship News
+Ports News
+Salvage News
+Training News
+Government News
+Environment News
+Corporate News
+Features
+Podcasts
+Magazine
+Newsletter
+Advertise
+Directory
+Media Kit
+Contact
+TOP
+STORIES
+Turkish Seismic Research Ship to Restart Pakistan’s Oil Exploration Efforts
+Published
+				by
+The Maritime Executive
+Skiff Shoots at Bulker as Pirates Renewed Efforts in Gulf of Aden
+Published
+				by
+The Maritime Executive
+Op-Ed: A Bridge Crew's AI Alert Must Become a Judgment Drill
+Published
+				by
+Gleb Tsipursky, PhD
+India Rolls Back Age Restrictions on Commercial Ships
+Published
+				by
+The Maritime Executive
+132741
+Views
+Russian Warship Spotted Escorting Two Inbound Stateless Tankers
+Russian corvettes have been seen sailing near merchant ships appearing to provide protection (Russian MOD file photo)
+By
+The Maritime Executive
+2025-06-23 13:47:04
+Two stateless tankers inbound to the Russian oil operations in the Baltic were spotted traveling with a Russian warship. Russia in the past has been seen escorting some of its military cargo ships, and in May appeared to be escorting outbound shadow fleet tankers in the Baltic following the increasing effort by the Baltic nations and the EU to crack down on the shadow fleet.
+The latest move was called “A major step in sanctions evasion,” in a LinkedIn posting from Mark Douglas, a maritime domain awareness analyst at Starboard Maritime Intelligence. He reported the escort using data from open-source intelligence on Bluesky. Douglas suggested it was “deliberate timing” for the tankers to meet up with the Russian corvette
+Boikiy
+as they reached the English Channel and headed to the Baltic. The vessels are now in the Kattegat, but neither tanker is showing an accurate destination on its AIS signal.
+The two tankers have each been sanctioned by the UK and one also by the EU. The Equasis database lists both with unknown flags and links them to companies in Dubai and India.
+The tanker
+Naxos
+(105,827 dwt) is alternately using the name
+Selva
+and is displaying Palau as its flag after previously showing Panama. In 2022, it reported registry first in the Marshall Islands and later in St. Kitts and Nevis.
+The tanker
+Sierra
+(113,905 dwt) is displaying a flag of Malawi after having been registered in São Tomé & Principe in 2023 and before that Barbados and Gabon. Until 2022, the vessel was known as
+Suvorovsky Prospect
+and was managed by Russia’s SCF (Sovcomflot).
+They were spotted traveling with the
+Boikiy
+(2,100 displacement tons), a Steregushchy-class corvette that appears to be employed for various escort duties of merchant ships. The vessel was commissioned in 2013 and, in mid-May, was spotted accompanying the Russian-flagged cargo vessels MV
+Siyanie Severa
+and MV
+Patria
+as they headed south into the Atlantic Ocean, according to Itamilradar. In March and again in early May, the UK's Royal Navy reported tracking the same warship along with merchant ships on transits of the English Channel.
+Finland’s Defense Minister Antti Häkkänen said in a TV interview in late May that tankers crossing the Gulf of Finland from Russia had a naval escort. It came after Estonia attempted to inspect another tanker that was suspected of being stateless. A Russian fighter jet briefly appeared as Estonia was attempting to contact the tanker, but the tanker refused to be directed into local waters and continued on its course.
+Stay on Top of the Daily Maritime News
+The maritime news
+that matters most
+Get the latest maritime news delivered to your inbox daily.
+Subscribe Free
+Last week, Denmark identified another stateless tanker inbound to Russia. The Danish Maritime Authority reported that the tanker had misled the authorities, reporting it was registered in Comoros. Denmark tracked the vessel into and out of the Baltic but did not attempt to stop it.
+Other countries, including Sweden, have vowed to increase their efforts if the stateless tankers enter their territories. The EU and UK have also increased the number of tankers they have listed, seeking to further crack down on the shadow fleet and Russia’s oil exports.
+MORE
+TOP STORIES
+Cruise Ship Detained and Cited as Brazilian Startup Struggles
+Darwin Port Arbitration Proceeds as Landbridge Denies Lease Negotiations
+Houthis Threaten the Port City of Aden
+Reports Claim Iran Is Preparing Oil Convoy to Test U.S. Blockade
+TRENDING
+STORIES
+Turkish Seismic Research Ship to Restart Pakistan’s Oil Exploration Efforts
+Skiff Shoots at Bulker as Pirates Renewed Efforts in Gulf of Aden
+India Rolls Back Age Restrictions on Commercial Ships
+Op-Ed: A Bridge Crew's AI Alert Must Become a Judgment Drill
+EDITORIALS
+Op-Ed: A Bridge Crew's AI Alert Must Become a Judgment Drill
+Can an IMO Circular Override Basel Consent for Ship Recycling?
+When a Ship Is Arrested or Detained, Should Its Crew Pay the Price?
+Can a US-Approved Sale Clean a Shadow Fleet Tanker?
+The Hardest Part of Maritime Regulation Begins After the Rule Is Written
+BLOGS
+Standardization is Key to Boosting Economies of Scale
+When a Swedish Program to Investigate Engine Room Fires was Launched
+Seafarers Must Adapt to the Rapid Evolution of Piracy
+Understanding Trim back in 1972
+The Maritime News
+That Matters Most
+The latest news in your inbox daily.
+Subscribe Free
+SUBSCRIPTIONS
+SUBSCRIBE
+Print
+Digital
+Newsletter
+Renew
+Subscribe Now
+RELATED
+STORIES
+‹
+Offshore
+News
+Turkish Seismic Research Ship to Restart Pakistan’s Oil Exploration Efforts
+Shipping
+News
+Skiff Shoots at Bulker as Pirates Renewed Efforts in Gulf of Aden
+Training
+News
+Op-Ed: A Bridge Crew's AI Alert Must Become a Judgment Drill
+Shipping
+News
+India Rolls Back Age Restrictions on Commercial Ships
+Cruise Ships
+News
+Cruise Ship Detained and Cited as Brazilian Startup Struggles
+Ports
+News
+Darwin Port Arbitration Proceeds as Landbridge Denies Lease Negotiations
+Ports
+News
+Houthis Threaten the Port City of Aden
+Shipping
+News
+Reports Claim Iran Is Preparing Oil Convoy to Test U.S. Blockade
+›
+SUBSCRIPTIONS
+SUBSCRIBE
+Print
+Digital
+Newsletter
+Renew
+Subscribe Now
+Show Comments
+About Us
+Advertise
+Media Kit
+Newsletter
+Contact Us
+Privacy Policy
+Site Map
+News
+Features
+Podcasts
+Magazine
+Newsletter
+Blogs
+Directory
+Jobs
+Shipping
+Offshore
+Piracy
+Shipbuilding
+Cruise Ship
+Ports
+Tug & Salvage
+Training
+Government
+Environment
+Business
+Subscribe
+© Copyright 2026 The Maritime Executive, LLC. All rights reserved.
+×
+You're in. Thanks for subscribing.
+If you're new, check your inbox to confirm your subscription.

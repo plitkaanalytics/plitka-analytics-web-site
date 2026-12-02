@@ -1,0 +1,17 @@
+URL:         https://armyrecognition.com/news/navy-news/2018/russian-gas-turbine-for-first-project-20386-corvette-to-be-supplied-in-2020
+Кінцевий:    https://www.armyrecognition.com/news/navy-news/2018/russian-gas-turbine-for-first-project-20386-corvette-to-be-supplied-in-2020
+Заголовок:   404: Not Found
+Дата публ.:  2024-01-01
+Завантажено: 2026-11-25 08:33 UTC
+HTTP:        404   Тип: text/html; charset=utf-8   Байтів: 19040
+Оригінал:    raw/108-armyrecognition.com-russian-gas-turbine-for-first-project-20386-corvet.html
+sha256:      ced9d383ad88dd2e2e28a8589dcab7f7785220949c84008c9ad1f4a550f2ba06
+Витяг:       bs4-full
+Примітка:    оригінал 404; знімка немає в Wayback
+
+==============================================================================
+404 - Page not found
+News
+Naval Defense News
+404: Not Found
+Sorry, but the content you requested could not be found

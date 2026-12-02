@@ -1,0 +1,179 @@
+URL:         https://www.themoscowtimes.com/2015/06/16/russian-firm-designs-new-warship-to-replace-sanctions-slain-model-a47425
+Кінцевий:    https://www.themoscowtimes.com/2015/06/16/russian-firm-designs-new-warship-to-replace-sanctions-slain-model-a47425
+Заголовок:   Russian Firm Designs New Warship to Replace Sanctions-Slain Model
+Дата публ.:  2015-06-16
+Завантажено: 2026-11-25 08:37 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 52171
+Оригінал:    raw/118-themoscowtimes.com-russian-firm-designs-new-warship-to-replace-sanctio.html
+sha256:      674c7ef161f3f4066b60453b743308dbd9ac2e4132c8fbb50175e729290b6bcb
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 22
+==============================================================================
+Russian Firm Designs New Warship to Replace Sanctions-Slain Model
+Sign up for our free weekly newsletter
+Our weekly newsletter contains a hand-picked selection of news, features, analysis and more from The Moscow Times. You will receive it in your mailbox every Friday. Never miss the latest news from Russia.
+We sent a confirmation to your email. Please confirm your subscription.
+Thank you! Your reminder is set.
+We will send you one reminder email a month from now. For details on the personal data we collect and how it is used, please see our
+Putin Says Ukraine Hits Russian Oil Plants Despite Trump's Requests, Promises Retaliation
+Putin Removes Filmmaker Alexander Sokurov From Presidential Human Rights Council
+Kadyrov’s Son Granted Serbian Citizenship Under an Alias – FBK
+What Andrey Zvyagintsev’s ‘Minotaur’ Gets Wrong About Wartime Russia
+Zelensky Confirms Ukraine Was Behind Drone Attack on Russian Cargo Ship in Gulf of Finland
+St. Petersburg Offers to Help Build Hanoi Metro as Projects at Home Lag
+State Duma Approves 2027-29 Budget With Record Military Spending
+South Korea Says Russian Military Planes Entered Its Air Defense Zone
+Gas Explosion in Altai Region Kills At Least One
+Latvia Mulls Possible Border Closure With Russia
+Several Russian regions have introduced restrictions on retail sales of gasoline and diesel following a renewed spate of Ukrainian attacks on oil refineries...
+The acclaimed director had been among the few remaining members of the Kremlin’s Council for Civil Society and Human Rights to openly challenge government...
+Ali Kadyrov, using the alias Ali Ramzanovich Musayev, was naturalized per a decree signed by Serbia’s prime minister and published on July 10, 2025,...
+Volodymyr Zelensky said the cargo ship Sparta II and "every vessel with a Russian flag" are legitimate targets for Ukrainian strikes.
+Belarusian Investigative Center
+© The Moscow Times, all rights reserved.
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russian Firm Designs New Warship to Replace Sanctions-Slain Model
+Support The Moscow Times!
+Contribute today
+My account
+Signout
+×
+Sections
+Home
+Ukraine War
+News
+Opinion
+Business
+Arts and Life
+Regions
+Podcasts
+Galleries
+Newsletters
+TMT Lecture Series
+Archive
+Multimedia projects
+Mothers & Daughters
+Generation P
+News
+Ukraine War
+Regions
+Business
+Opinion
+Arts & Life
+Podcasts
+Archive
+RU
+My account
+Signout
+Support The Moscow Times!
+Contribute today
+Russian Firm Designs New Warship to Replace Sanctions-Slain Model
+By
+Matthew Bodner
+June 16, 2015
+The Almaz bureau's new corvette appears to be a replacement for the lost Gremyashchy-class ships.
+A Russian naval design bureau is creating a new class of military vessels, news agency TASS reported Tuesday, in effect replacing a design that was recently scrapped because of its dependence on foreign components.
+The new design will be based on the Tiger-class (Project 20382) corvette, a family of small warships built in Russian shipyards for export to customers in Southeast Asia. The Russian navy is now interested in the vessels, which were designed by the St. Petersburg-based Almaz design bureau, said Alexander Shlyakhtenko, the company's CEO.
+But rather than offering the navy the existing design, "[w]e are now using [the Tiger-class] to create an entirely new vessel," TASS quoted Shlyakhtenko as saying. "This corvette will be a breakthrough," he said, adding that construction of the first new corvette will begin in St. Petersburg in 2017, with the first ship to join the navy by 2019.
+Shlyakhtenko did not specify which shipyard would build the vessel or whether any specific orders had been placed by the navy. Other Russian corvettes have been built at the Northern Wharf shipyards in St. Petersburg.
+Shlyakhtenko's announcement comes after a shipbuilding official admitted in May that Russia has been forced to completely abandon its most recently designed class of corvettes: stealth ships known as the Gremyashchy-class (Project 20385) corvettes.
+The Gremyashchy-class ships were based on the same Project 20380 corvettes as the Tiger-class ships, but incorporated a variety of high-tech Western-made components.
+Western sanctions imposed on Moscow over the Ukraine crisis cut off Russia's access to the components before the first two Gremyashchy ships were completed. They are still being built with Russian components, but plans to build another eight for the navy have been scrapped.
+The Almaz bureau's new corvette appears to be a replacement for the lost Gremyashchy-class ships. However, it will be nearly twice their size, displacing up to 4000 tons.
+"This ship is very seaworthy due to a new hydrodynamic design — the hull will be new," Shlyakhtenko said, adding that the ship will feature a Russian-built power plant, as opposed to a Ukrainian-built one.
+Ukraine last year banned export of certain military and dual-use goods to Russia, cutting Russian shipbuilders off from complex gas turbines and power plants and forcing shipyards to delay construction of most new ships. Deputy Prime Minister Dmitry Rogozin said earlier this month that Russian equivalents will start rolling off assembly lines in two to three years.
+Construction of Russia's larger Admiral Gorshkov- and Admiral Grigorovich-class frigates has been temporarily halted while Russia replaces Ukrainian engine imports.
+Contact the author at
+[email protected]
+Sign up for our free weekly newsletter
+Our weekly newsletter contains a hand-picked selection of news, features, analysis and more from The Moscow Times. You will receive it in your mailbox every Friday. Never miss the latest news from Russia.
+Preview
+Subscribe
+Subscribers agree to the
+Privacy Policy
+We sent a confirmation to your email. Please confirm your subscription.
+A Message from The Moscow Times:
+Dear readers,
+We are facing unprecedented challenges. Russia's Prosecutor General's Office has designated The Moscow Times as an "undesirable" organization, criminalizing our work and putting our staff at risk of prosecution. This follows our earlier unjust labeling as a "foreign agent."
+These actions are direct attempts to silence independent journalism in Russia. The authorities claim our work "discredits the decisions of the Russian leadership." We see things differently: we strive to provide accurate, unbiased reporting on Russia.
+We, the journalists of The Moscow Times, refuse to be silenced. But to continue our work,
+we need your help
+.
+Your support, no matter how small, makes a world of difference. If you can, please support us monthly starting from just
+$
+2.
+It's quick to set up, and every contribution makes a significant impact.
+By supporting The Moscow Times, you're defending open, independent journalism in the face of repression. Thank you for standing with us.
+Once
+Monthly
+Annual
+Continue
+Not ready to support today?
+Remind me later
+.
+×
+Remind me next month
+Remind me
+Thank you! Your reminder is set.
+We will send you one reminder email a month from now. For details on the personal data we collect and how it is used, please see our
+Privacy Policy
+.
+Most read
+Just in
+Nov. 24, 2026
+Putin Says Ukraine Hits Russian Oil Plants Despite Trump's Requests, Promises Retaliation
+Nov. 24, 2026
+Putin Removes Filmmaker Alexander Sokurov From Presidential Human Rights Council
+Nov. 24, 2026
+Kadyrov’s Son Granted Serbian Citizenship Under an Alias – FBK
+Nov. 24, 2026
+What Andrey Zvyagintsev’s ‘Minotaur’ Gets Wrong About Wartime Russia
+Nov. 24, 2026
+Zelensky Confirms Ukraine Was Behind Drone Attack on Russian Cargo Ship in Gulf of Finland
+Nov. 24, 2026
+St. Petersburg Offers to Help Build Hanoi Metro as Projects at Home Lag
+Nov. 24, 2026
+State Duma Approves 2027-29 Budget With Record Military Spending
+1
+South Korea Says Russian Military Planes Entered Its Air Defense Zone
+2
+Gas Explosion in Altai Region Kills At Least One
+3
+Latvia Mulls Possible Border Closure With Russia
+4
+Zelensky Confirms Ukraine Was Behind Drone Attack on Russian Cargo Ship in Gulf of Finland
+5
+State Duma Approves 2027-29 Budget With Record Military Spending
+Read more
+Putin Says Ukraine Hits Russian Oil Plants Despite Trump's Requests, Promises Retaliation
+Several Russian regions have introduced restrictions on retail sales of gasoline and diesel following a renewed spate of Ukrainian attacks on oil refineries...
+2 Min read
+Putin Removes Filmmaker Alexander Sokurov From Presidential Human Rights Council
+The acclaimed director had been among the few remaining members of the Kremlin’s Council for Civil Society and Human Rights to openly challenge government...
+1 Min read
+Kadyrov’s Son Granted Serbian Citizenship Under an Alias – FBK
+Ali Kadyrov, using the alias Ali Ramzanovich Musayev, was naturalized per a decree signed by Serbia’s prime minister and published on July 10, 2025,...
+2 Min read
+Zelensky Confirms Ukraine Was Behind Drone Attack on Russian Cargo Ship in Gulf of Finland
+Volodymyr Zelensky said the cargo ship Sparta II and "every vessel with a Russian flag" are legitimate targets for Ukrainian strikes.
+1 Min read
+The Moscow Times
+About us
+Privacy Policy
+Privacy Manager
+Podcasts
+Videos
+Galleries
+Newsletters
+Archive
+Follow us
+Media Partners
+bne IntelliNews
+Belarusian Investigative Center
+© The Moscow Times, all rights reserved.

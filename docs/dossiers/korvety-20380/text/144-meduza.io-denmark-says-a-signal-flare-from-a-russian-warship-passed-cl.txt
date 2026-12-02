@@ -1,0 +1,30 @@
+URL:         https://meduza.io/en/news/2026/09/16/denmark-says-a-signal-flare-from-a-russian-warship-passed-close-to-one-of-its-military-helicopters-over-the-baltic-sea-russia-decorated-the-ship-s-commander
+Кінцевий:    https://meduza.io/en/news/2026/09/16/denmark-says-a-signal-flare-from-a-russian-warship-passed-close-to-one-of-its-military-helicopters-over-the-baltic-sea-russia-decorated-the-ship-s-commander
+Заголовок:   Denmark says a signal flare from a Russian warship passed close to one of its military helicopters over the Baltic Sea. Russia decorated the ship’s commander. — Meduza
+Дата публ.:  2026-09-16
+Завантажено: 2026-11-25 09:20 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 102093
+Оригінал:    raw/144-meduza.io-denmark-says-a-signal-flare-from-a-russian-warship-passed-cl.html
+sha256:      097bd24cde38cf728c86bdef9f5d072710a772813fcc4b3311a55599bf038da5
+Витяг:       trafilatura
+
+==============================================================================
+# Denmark says a signal flare from a Russian warship passed close to one of its military helicopters over the Baltic Sea. Russia decorated the ship’s commander.
+
+Russian Defense Minister Andrey Belousov awarded the Medal for Distinction in Combat to the commander of the corvette *Soobrazitelny* after the ship’s crew fired signal flares toward a Danish military helicopter over the Baltic Sea, Russia’s Defense Ministry said.
+
+According to the ministry, the Danish Air Force helicopter “was heading toward the Russian warship and did not respond to calls over an international communications channel.” The corvette’s commander fired two signal flares “to prevent a provocation by the Danish helicopter,” after which the helicopter “left the vicinity of the Russian warship.”
+
+The Defense Ministry called the commander’s actions “skillful and decisive.”
+
+On September 15, [Denmark said](https://www.bbc.com/news/articles/cwn8mjl31p5yo) a Russian warship had fired two signal flares toward a Danish helicopter conducting a “routine” operation to monitor the vessel in the Baltic Sea. Prime Minister Mette Frederiksen called Russia’s actions “reckless” and said they were intended to “intimidate and sow division.”
+
+Danish officials said the incident occurred on Monday, September 14. [Denmark’s armed forces said](https://www.forsvaret.dk/da/nyheder/2026/forsvarets-helikopter-beskudt-med-flares-fra-russisk-fregat/) that “one of the flares passed close to the helicopter.” The country’s Foreign Ministry summoned the Russian ambassador.
+
+The Russian Embassy in Denmark [called](https://www.rbc.ru/politics/15/09/2026/6aa93d9fc6ca73234085b89e) the Danish helicopter’s actions provocative. “The Danish side’s attempts to explain the helicopter’s provocative actions toward the Russian frigate by calling them ‘routine practice’ raise serious concerns about the possible consequences of such recklessness,” the embassy said.
+
+At Meduza, we are committed to transparency about our use of artificial intelligence in the newsroom. The story you’re reading was written by one of our living, breathing journalists and translated from Russian using an AI model configured to follow our strict editorial standards. This translation process is the result of extensive testing and refinements to ensure our English-language coverage is timely and accurate. A Meduza editor reviews every draft before publication.
+
+If you find any errors in this translation, please contact us at [[email protected]](/cdn-cgi/l/email-protection#88faedf8e7fafcfbc8e5edecfdf2e9a6e1e7).
+
+To read Meduza’s exclusive content in English, please [subscribe to our newsletter](https://meduza.io/en/pages/newsletter).

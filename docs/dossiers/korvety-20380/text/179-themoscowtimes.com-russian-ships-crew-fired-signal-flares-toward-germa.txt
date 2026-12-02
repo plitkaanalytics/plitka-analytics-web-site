@@ -1,0 +1,54 @@
+URL:         https://themoscowtimes.com/2024/12/05/russian-ships-crew-fired-signal-flares-toward-german-helicopter-2-a87237
+Кінцевий:    https://www.themoscowtimes.com/2024/12/05/russian-ships-crew-fired-signal-flares-toward-german-helicopter-2-a87237
+Заголовок:   Russian Ship's Crew Fired Signal Flares Toward German Helicopter - The Moscow Times
+Дата публ.:  2024-12-05
+Завантажено: 2026-11-25 09:26 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 50503
+Оригінал:    raw/179-themoscowtimes.com-russian-ships-crew-fired-signal-flares-toward-germa.html
+sha256:      1d5431c912facb65a396f12c3e22627d19e6c318c1d15839fbb13eb57260a909
+Витяг:       trafilatura
+
+==============================================================================
+Germany's defense minister voiced concern Thursday about a Russian cargo ship firing a signal flare toward a German military helicopter in the Baltic Sea.
+
+The incident, which comes as the Ukraine war has sharply heightened regional tensions, evokes the “classic provocative behavior that we know from the time of the Cold War,” said Defense Minister Boris Pistorius.
+
+AFP understands the incident, which occurred last week, involved the crew of a Russian cargo ship firing red signal flares at a German helicopter without hitting it.
+
+Pistorius did not go into detail about the incident but said “In this case no one was hurt and no one was in danger.”
+
+“We have repeatedly had incidents in the Baltic where it turned out that Russian ships were firing warning shots into the air or into the water,” Pistorius told public broadcaster Deutschlandfunk.
+
+While Germany “can never exclude” the possibility that such incidents would lead to direct escalation, Pistorius said that German vessels “and those of our allies are behaving prudently and with foresight.”
+
+“They report these incidents, they respond with de-escalatory measures and don’t let themselves get taken in” by such behavior, he said.
+
+Worries about sabotage in the Baltic Sea were recently heightened after undersea data cables were cut, with suspicion falling on a Chinese vessel.
+
+Foreign Minister Annalena Baerbock also hinted at the most recent incident in comments on Wednesday in which she referred to "helicopters from Germany suddenly being fired upon by tankers.”
+
+Germany is Ukraine’s second-biggest supplier of military aid and German officials have repeatedly raised the alarm in recent months about Russian “hybrid warfare,” including acts of sabotage.
+
+Russian Foreign Minister Sergei Lavrov on Thursday blamed the West for triggering a new Cold War, and warned it risked turning into an East-West conflict, the state-run RIA Novosti news agency reported.
+
+In remarks to an OSCE summit in Malta, RIA Novosti quoted Lavrov as saying that the West was behind a “reincarnation of the Cold War, only now with a much greater risk of a transition to a hot one.”
+
+**A Message from The Moscow Times:**
+
+Dear readers,
+
+We are facing unprecedented challenges. Russia's Prosecutor General's Office has designated The Moscow Times as an "undesirable" organization, criminalizing our work and putting our staff at risk of prosecution. This follows our earlier unjust labeling as a "foreign agent."
+
+These actions are direct attempts to silence independent journalism in Russia. The authorities claim our work "discredits the decisions of the Russian leadership." We see things differently: we strive to provide accurate, unbiased reporting on Russia.
+
+We, the journalists of The Moscow Times, refuse to be silenced. But to continue our work, [we need your help](https://www.themoscowtimes.com/contribute?utm_source=contribute&utm_medium=article).
+
+Your support, no matter how small, makes a world of difference. If you can, please support us monthly starting from just $2. It's quick to set up, and every contribution makes a significant impact.
+
+By supporting The Moscow Times, you're defending open, independent journalism in the face of repression. Thank you for standing with us.
+
+Remind me later.
+
+**Remind me next month**
+
+		[Privacy Policy](https://www.themoscowtimes.com/page/privacy-policy).

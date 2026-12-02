@@ -1,0 +1,304 @@
+URL:         https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2020/russian-navy-gremyashchy-corvette-project-20385-conducts-live-firing-redut-air-defense-missile-system
+Кінцевий:    https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2020/russian-navy-gremyashchy-corvette-project-20385-conducts-live-firing-redut-air-defense-missile-system
+Заголовок:   Russian Navy Gremyashchy corvette Project 20385 conducts live-firing w
+Дата публ.:  2020-12-11
+Завантажено: 2026-11-25 08:35 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 129449
+Оригінал:    raw/112-armyrecognition.com-russian-navy-gremyashchy-corvette-project-20385-co.html
+sha256:      610a1cb8e7ec396eb39fb5f552b95202f9ecf1ed7a62c147d4679bcd276d5855
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 32
+==============================================================================
+Defense Aerospace News Archives
+Man-Portable Air Defense Systems
+Self-propelled anti-aircraft guns
+Anti-tank systems and vehicles
+Amphibious All-Terrain Vehicles
+Artillery Vehicles and Weapons
+Artillery Reconnaissance Vehicles
+Multiple Launch Rocket Systems
+Communication Vehicles and Systems
+ICBM Intercontinental ballistic missiles
+Tactical and Logistic Vehicles
+UAV (Unmanned Aerial Vehicles)
+USV (Unmanned Surface Vessels)
+UUV (Unmanned Underwater Vehicles)
+Electronic Warfare Helicopters
+Pakistan - India Conflict 2025
+Operation Serval in Mali French Army
+Sangaris operation Central African Republic
+Sangaris opération militaire République Centreafrique
+Analysis Defense and Security Industry
+Aviation defence industry technology
+Malaysia Receives First of 4 Large Patrol Ships B…
+Marinha do Brasil to sign contract in February fo…
+In 2019 the Baltic Fleet was replenished with shi…
+Khulna Shipyard lays keel for five more Padma-cla…
+J-15 Fighter takes off from new China's aircraft…
+Armstrong Marine delivers catamaran research vess…
+Puget Sound Naval Shipyard dry docks busy in 2020…
+BAE Norfolk Ship Repair wins $175 million cruiser…
+Navy of Japan plans to commission Atago-class gui…
+U.S. Navy, Air Force, Army conduct first real wor…
+Copyright © 2026 Army Recognition
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russian Navy Gremyashchy corvette Project 20385 conducts live-firing with Redut air defense missile system
+Skip to main content
+Home
+Contact
+News
+Land Defense News
+2026
+Defense Aerospace News
+2026
+Naval Defense News
+2026
+Defense Web TV
+Defense Expo News
+News Archives
+Land Defense News Archives
+Naval News Archives
+Defense Aerospace News Archives
+Advertising
+Contact advertising
+Contact Form
+Defense Industry
+Asia
+China
+Thailand
+Europe
+Austria
+Belgium
+France
+Germany
+Lithuania
+Spain
+Turkey
+United Kingdom
+East Europe
+Bulgaria
+Serbia
+Middle East
+United Arab Emirates
+North America
+Canada
+United States
+Oceania
+Australia
+Military Equipment Database
+Army
+Air Defense Systems
+Air Defense Vehicles
+Man-Portable Air Defense Systems
+Self-propelled anti-aircraft guns
+Anti-tank systems and vehicles
+Anti-tank guided missiles
+Rocket launcher
+Tracked anti-tank vehicles
+Wheeled anti-tank vehicles
+Armored Vehicles
+Amphibious All-Terrain Vehicles
+Ambulance
+Fire Support Vehicles
+Multi-Role Armored Vehicles
+Reconnaissance Vehicles
+Tank Destroyer
+Armoured personnel carriers
+MRAP
+Tracked APC vehicles
+Wheeled APC Vehicles
+Artillery Vehicles and Weapons
+Artillery Reconnaissance Vehicles
+Mortar Carrier
+Multiple Launch Rocket Systems
+Non Categories
+Radar Vehicles
+Self-propelled howitzers
+Towed Howitzer|Guns
+Command Post
+Communication Vehicles and Systems
+Electronic Warfare
+Engineer | Maintenance Vehicles
+Armored Recovery Vehicles
+Bridge layer
+CBRN Vehicles
+Demining Vehicles
+Engineer Vehicles
+Mine Laying Systems
+Infantry Fighting Vehicles
+Airborne Vehicles
+Tracked vehicles
+Wheeled Vehicles
+Main Battle Tanks
+Amphibious Tanks
+Light Tanks
+Main Battle tanks
+Missiles
+Ballistic Missiles
+Bombs
+Cruise missiles
+Hypersonic Missiles
+ICBM Intercontinental ballistic missiles
+Tactical Missiles
+Tactical and Logistic Vehicles
+Light Tactical Vehicles
+Logistic Trucks
+Security Vehicles
+Radars
+Air Defense Radars
+Counter battery radars
+Ground Radars
+Mobile Radar Systems
+Unmanned Systems
+Unmanned Aerial Vehicles
+Unmanned Ground Vehicles
+Weapons
+Assault rifles
+Field Equipment
+Grenade Launchers
+Machine Guns
+Pistols
+Sniper Rifles
+Sub-Machine Guns
+Turrets - Weapon Stations
+Navy
+Aircraft carriers
+Amphibious Warfare Ship
+Amphibious Assault ship
+Amphibious transport dock
+Landing Craft
+Auxiliary ships
+Corvettes
+Destroyers/Cruisers
+Frigates
+Minehunter
+Naval Aircraft
+Naval Combat Equipment
+Patrol vessels
+Rigid Inflatable Boat
+Submarines
+Attack submarines
+Cruise missile submarines
+Unmanned Systems
+UAV (Unmanned Aerial Vehicles)
+USV (Unmanned Surface Vessels)
+UUV (Unmanned Underwater Vehicles)
+Weapons & Systems
+Automatic Cannons
+Close In Weapon System
+Missiles
+Radars
+Air
+Air Weapons
+Air-to-Air Missiles
+Bombers
+Civil aircraft
+Fighter
+Helicopters
+Attack Helicopters
+Electronic Warfare Helicopters
+Transport Helicopters
+Other
+Command and control
+Electronic warfare
+Reconnaissance
+Tanker
+Trainer aircraft
+Transport aircraft
+Unmanned aircraft system
+Focus / Analysis / Conflicts
+Army
+Conflicts in the world
+Israel - Iran conflict 2025
+Pakistan - India Conflict 2025
+Russia Ukraine War 2022
+Libya conflict day by day
+HAMAS - Israel War 2023
+Operation Serval in Mali French Army
+Sangaris operation Central African Republic
+Sangaris opération militaire République Centreafrique
+Ukraine - Russia conflict
+Syria conflict news
+Armies in the world
+Analysis Defense and Security Industry
+Navy
+Naval Exercises
+Naval Technology
+Air
+Aviation defence industry technology
+Air Force in the world
+MEGA
+Home
+Contact
+News
+Land Defense News
+Defense Aerospace News
+Naval Defense News
+Defense Web TV
+Defense Expo News
+News Archives
+Land Defense News Archives
+Naval News Archives
+Defense Aerospace News Archives
+Advertising
+Contact advertising
+Contact Form
+Defense Industry
+Asia
+Europe
+East Europe
+Middle East
+North America
+Oceania
+Military Equipment Database
+Army
+Navy
+Air
+Focus / Analysis / Conflicts
+Army
+Navy
+Air
+MEGA
+Breaking news
+Malaysia Receives First of 4 Large Patrol Ships B…
+Marinha do Brasil to sign contract in February fo…
+In 2019 the Baltic Fleet was replenished with shi…
+Khulna Shipyard lays keel for five more Padma-cla…
+J-15 Fighter takes off from new China's aircraft…
+Armstrong Marine delivers catamaran research vess…
+Puget Sound Naval Shipyard dry docks busy in 2020…
+BAE Norfolk Ship Repair wins $175 million cruiser…
+Navy of Japan plans to commission Atago-class gui…
+U.S. Navy, Air Force, Army conduct first real wor…
+Archives
+Archives - Naval Defense
+Naval Defense - 2020
+Russian Navy Gremyashchy corvette Project 20385 conducts live-firing with Redut air defense missile system
+.
+11 Dec, 2020 18:17
+|
+2020
+According to information published by the Russian press agency on December 11, 2020, Russian Navy Project 20385 lead corvette, Gremyashchy has conducted missile and artillery live-firing using Redut air defense missile system against a practice target at a Baltic Fleet sea range, the Russian Defense Ministry’s press office said.
+Follow Navy Recognition on Google News at this link
+Russian Navy Gremyashchy corvette Project 20385 has conducted missile and artillery live-firing using Redut air defense missile system. (Picture source Print Screen video footage Russian MoD)
+“Under the program of the final stage of the state trials at a range in the Baltic Sea, the crew fired the Redut air defense missile system, A-190 and AK-630 artillery systems against a practice target imitating an adversary anti-ship cruise missile,” the press office said.
+The anti-ship cruise missile was launched by the Baltic Fleet’s R-257 missile boat. The missile was hit with air defense missiles and dense artillery fire delivered by the corvette. The live-firing was conducted in an active electronic countermeasures environment.
+According to video footage posted by the Russian Ministry of Defense, the Gremyashchy corvette launched a 9M96-family air defense missile during trials and hit a target missile with it. The AD missile was fired with a 3S.97 vertical launcher of the Redut system with its two modules installed in the stern.
+The exercise area was cordoned off by more than 10 ships and support vessels of the fleet.
+Earlier, the Gremyashchy corvette fired Kalibr (NATO reporting name: SS-N-27 Sizzler) and Oniks (SS-N-26 Strobile) cruise missiles against a coastal and seaborne target in the White Sea. It conducted artillery and torpedo live-firing in the Barents Sea.
+Trials of advanced hardware designed for the Russian Navy and foreign states are regularly held at Baltic Fleet sea ranges and are supported by ships, vessels, rescue forces and aircraft of the Baltic Fleet.
+The Gremyashchy corvette (side No. 337) is the Project 20385 lead ship laid down by the Severnaya Verf Shipyard on February 1, 2012, and launched in June 2017. The ship is designed for the Pacific Fleet.
+© Copyright 2020 TASS Navy Recognition. All rights reserved. This material may not be published, broadcast, rewritten or redistributed.
+Prev
+Next
+Copyright © 2026 Army Recognition
+Cookie policy
+Legal information
+×
+×

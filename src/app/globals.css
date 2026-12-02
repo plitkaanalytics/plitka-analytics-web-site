@@ -1491,6 +1491,14 @@ p {
   padding: 0 12px 0 0;
   color: var(--orange);
 }
+/* Буквиця — лише в першому абзаці ліду; наступні абзаци ліду без неї. */
+.article-body p.lede ~ p.lede::first-letter,
+.lede-block p.lede ~ p.lede::first-letter {
+  float: none;
+  font: inherit;
+  padding: 0;
+  color: inherit;
+}
 .article-body strong {
   color: var(--navy);
   font-weight: 700;

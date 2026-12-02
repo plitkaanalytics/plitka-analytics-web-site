@@ -1,0 +1,166 @@
+URL:         https://theins.ru/en/news/282883
+Кінцевий:    https://theins.press/en/news/282883
+Заголовок:   Russian Navy corvette escorts MoD-owned ships through Baltic and English Channel towards the Mediterranean
+Дата публ.:  2025-07-08
+Завантажено: 2026-11-25 09:22 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 202306
+Оригінал:    raw/167-theins.ru-282883.html
+sha256:      550675fb6965bf40fc9191b4e3ef35973cae8eaf5dc990197861a00263b5cd16
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 19
+==============================================================================
+Russian Navy corvette escorts MoD-owned ships through Baltic and English Channel towards the Mediterranean — The Insider in English
+We depend on contributions from readers like you
+Sign up for regular contributions
+Russian Navy corvette escorts MoD-owned ships through Baltic and English Channel towards the Mediterranean
+The Russia-flagged oil tanker General Skobelev making its way through Denmark’s Great Belt strait. Photo: Anders Dyhrberg Bruun
+“Buoy jumps” from Chinese and Gulf waters to the North Sea
+Image: Starboard Maritime Intelligence
+Russian vessel Ursa Major sinks in Mediterranean, reportedly while en route to withdraw military assets from Syria
+Research vessel attached to secret Russian Navy unit arrives at site of Ursa Major shipwreck in the Mediterranean
+Russian warship escorts sanctioned “shadow fleet” tankers through the English Channel
+Add The Insider as a preferred source on Google to see our reporting more often in your Top Stories.
+Unraveling Havana Syndrome: New evidence links the GRU's assassination Unit 29155 to mysterious attacks on U.S. officials and their families
+Lost in translation: How Russia’s new elite hit squad was compromised by an idiotic lapse in tradecraft
+The Czech illegals: Husband and wife outed as GRU spies aiding bombings and poisonings across Europe
+A most wanted man: Fugitive Wirecard COO Jan Marsalek exposed as decade-long GRU spy
+The Lab: How FSB chemical weapons experts tried to poison Alexei Navalny
+Subscribe to our Sunday Digest
+By subscribing, you agree to The Insider's
+, as well as Google's reCAPTCHA terms
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russian Navy corvette escorts MoD-owned ships through Baltic and English Channel towards the Mediterranean — The Insider in English
+Reports
+Analytics
+Investigations
+USD
+82.17 ₽
+rising
+EUR
+89.88 ₽
+falling
+BRENT
+$90.83
+rising
+Support us
+Русский
+РУ
+We depend on contributions from readers like you
+Sign up for regular contributions
+885
+News
+Russian Navy corvette escorts MoD-owned ships through Baltic and English Channel towards the Mediterranean
+The Insider
+July 8, 2025 at 10:07 AM
+The Russia-flagged oil tanker General Skobelev making its way through Denmark’s Great Belt strait. Photo: Anders Dyhrberg Bruun
+Доступно на русском
+The Russian Navy corvette
+Boikiy
+, a Steregushchiy-class warship, has once again taken on escort duty, this time
+shepherding
+the tanker General Skobelev and the roll-on/roll-off cargo ship Sparta from the Baltic into the North Sea and through the English Channel.
+Both vessels are owned by
+Oboronlogistika
+, a company that is part of the Russian Defense Ministry's military logistics operations. They were spotted off the coast of Syria earlier this year during Russia’s drawdown of personnel and equipment from Tartus. The current voyage appears to be aimed less at avoiding detention than at deterring sabotage: each ship listed an Egyptian port as its destination — Port Said for the tanker, and Alexandria for the freighter. Oboronlogistika’s
+Ursa Major
+was
+destroyed
+by an explosion in the Mediterranean in December 2024.
+Boikiy
+is masking its position by broadcasting a generic Maritime Mobile Service Identity (MMSI) number, causing tracking systems to label it as various “objects,” such as buoys that suddenly “jump” from China’s coast or the Persian Gulf to the Channel’s northern approach.
+“Buoy jumps” from Chinese and Gulf waters to the North Sea
+Image: Starboard Maritime Intelligence
+On July 1, open source intelligence (OSINT) analyst Anders Dyhrberg Bruun
+published
+photos of the group transiting Denmark’s Great Belt strait, with a Danish Royal Navy patrol visible alongside.
+❮
+❯
+In late June,
+Boikiy
+accompanied two “shadow fleet” tankers through the English Channel in the first clear sign Moscow has turned to naval escorts to shield its commercial traffic. On June 22,
+Boikiy
+guided the UK-sanctioned tanker
+Selva
+(also known as
+Nostos
+or
+Naxos
+) and
+Sierra
+(also known as
+Suvorovskiy Prospekt
+) through the strait.
+Sierra
+has been sanctioned by both the UK and the EU.
+The move followed Estonia’s failed attempt at
+detaining
+an unregistered tanker, an attempt thwarted by the appearance of a Russian fighter jet.
+The General Skobelev is not under sanctions and sails openly under the Russian flag, meaning it technically falls outside the “shadow fleet.” Sparta is sanctioned, though only by the United States, not by the UK or EU, whose exclusive economic zones it just transited.
+With Egypt’s Alexandria and Port Said listed as end points, the convoy is expected to pass Gibraltar soon, likely to be captured on the strait’s live-stream cameras.
+SEE ALSO
+Russian vessel Ursa Major sinks in Mediterranean, reportedly while en route to withdraw military assets from Syria
+December 24, 2024
+Research vessel attached to secret Russian Navy unit arrives at site of Ursa Major shipwreck in the Mediterranean
+January 15, 2025
+Russian warship escorts sanctioned “shadow fleet” tankers through the English Channel
+June 23, 2025
+We depend on contributions from readers like you
+Sign up for regular contributions
+Support
+Another way to support us
+Add The Insider as a preferred source on Google to see our reporting more often in your Top Stories.
+Want to share it?
+Publication:
+“
+Russian Navy corvette escorts MoD-owned ships through Baltic and English Channel towards the Mediterranean
+”
+Popular
+Unraveling Havana Syndrome: New evidence links the GRU's assassination Unit 29155 to mysterious attacks on U.S. officials and their families
+Lost in translation: How Russia’s new elite hit squad was compromised by an idiotic lapse in tradecraft
+The Czech illegals: Husband and wife outed as GRU spies aiding bombings and poisonings across Europe
+A most wanted man: Fugitive Wirecard COO Jan Marsalek exposed as decade-long GRU spy
+The Lab: How FSB chemical weapons experts tried to poison Alexei Navalny
+Subscribe to our Sunday Digest
+By subscribing, you agree to The Insider's
+Terms of Service
+and
+Privacy Policy
+, as well as Google's reCAPTCHA terms
+(
+Privacy Policy
+,
+Terms of Service
+).
+2026
+Follow Us:
+18+
+User agreement
+Privacy policy
+About the project
+Newsletter
+RSS
+Support us
+News
+Investigations
+Dispatch
+ECONOMICS
+Antifake
+SOCIETY
+OPINION
+CORRUPTION
+POLITICS
+Confession
+History
+Books
+Investigation Topics
+Fakesperts
+Subscribe to our Sunday Digest
+Subscribe to RSS Feed
+Follow Us:
+About the project

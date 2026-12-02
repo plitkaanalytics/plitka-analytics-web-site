@@ -1,0 +1,18 @@
+URL:         https://www.naval-technology.com/?p=15804
+Кінцевий:    https://www.naval-technology.com/?p=15804
+Заголовок:   Error 403 Forbidden
+Дата публ.:  не вказана на сторінці
+Завантажено: 2026-11-25 09:25 UTC
+HTTP:        403   Тип: text/html; charset=utf-8   Байтів: 424
+Оригінал:    raw/173-naval-technology.com-index.html
+sha256:      ca41e21129b6436bd809b6746878889decdf34ee5effb7dcdb4498f19d60f960
+Витяг:       bs4-full
+Примітка:    оригінал 403; знімка немає в Wayback
+
+==============================================================================
+403 Forbidden
+Error 403 Forbidden
+Forbidden
+Error 54113
+Details: cache-fra-eddf8230072-FRA 1795598713 985124849
+Varnish cache server

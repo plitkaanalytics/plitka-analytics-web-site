@@ -1,0 +1,234 @@
+URL:         https://maritime-executive.com/article/lone-russian-corvette-flies-the-st-andrew-s-flag-in-the-med
+Кінцевий:    https://maritime-executive.com/article/lone-russian-corvette-flies-the-st-andrew-s-flag-in-the-med
+Заголовок:   Lone Russian Corvette Flies the St. Andrew’s Flag in the Med
+Дата публ.:  2026-04-05
+Завантажено: 2026-11-25 09:20 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 170065
+Оригінал:    raw/142-maritime-executive.com-lone-russian-corvette-flies-the-st-andrew-s-fla.html
+sha256:      31e4d85a7f7ded1d395a3bbd36b88d07b3078eef2a673d1570a9983523fe601b
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 22
+==============================================================================
+Russian Navy Back in the Mediterranean Escorting a Cargo Flotilla
+Turkish Seismic Research Ship to Restart Pakistan’s Oil Exploration Efforts
+Skiff Shoots at Bulker as Pirates Renewed Efforts in Gulf of Aden
+Op-Ed: A Bridge Crew's AI Alert Must Become a Judgment Drill
+RFS Stoykiy (Russian Ministry of Defense file image)
+Stay on Top of the Daily Maritime News
+India Rolls Back Age Restrictions on Commercial Ships
+Cruise Ship Detained and Cited as Brazilian Startup Struggles
+Darwin Port Arbitration Proceeds as Landbridge Denies Lease Negotiations
+Houthis Threaten the Port City of Aden
+Can an IMO Circular Override Basel Consent for Ship Recycling?
+When a Ship Is Arrested or Detained, Should Its Crew Pay the Price?
+Can a US-Approved Sale Clean a Shadow Fleet Tanker?
+The Hardest Part of Maritime Regulation Begins After the Rule Is Written
+Standardization is Key to Boosting Economies of Scale
+When a Swedish Program to Investigate Engine Room Fires was Launched
+Seafarers Must Adapt to the Rapid Evolution of Piracy
+Understanding Trim back in 1972
+The latest news in your inbox daily.
+© Copyright 2026 The Maritime Executive, LLC. All rights reserved.
+You're in. Thanks for subscribing.
+If you're new, check your inbox to confirm your subscription.
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Lone Russian Corvette Flies the St. Andrew’s Flag in the Med
+Go
+SUBSCRIBE FREE
+Sunday, November 22, 2026
+Media Kit
+news
+Features
+Podcasts
+Magazine
+Newsletter
+Advertise
+Directory
+Subscribe
+News
+Piracy News
+Shipbuilding News
+Cruise Ship News
+Ports News
+Salvage News
+Training News
+Government News
+Environment News
+Corporate News
+Features
+Podcasts
+Magazine
+Newsletter
+Advertise
+Directory
+Media Kit
+Contact
+TOP
+STORIES
+Russian Navy Back in the Mediterranean Escorting a Cargo Flotilla
+Published
+				by
+The Maritime Executive
+Turkish Seismic Research Ship to Restart Pakistan’s Oil Exploration Efforts
+Published
+				by
+The Maritime Executive
+Skiff Shoots at Bulker as Pirates Renewed Efforts in Gulf of Aden
+Published
+				by
+The Maritime Executive
+Op-Ed: A Bridge Crew's AI Alert Must Become a Judgment Drill
+Published
+				by
+Gleb Tsipursky, PhD
+37479
+Views
+Lone Russian Corvette Flies the St. Andrew’s Flag in the Med
+RFS Stoykiy (Russian Ministry of Defense file image)
+By
+The Maritime Executive
+2026-04-05 17:45:00
+At a time of active conflict involving both Lebanon and Israel, and when the French Navy has deployed at full strength to prevent further attacks on the British Sovereign Base Area in Cyprus, the strength of the Mediterranean Flotilla has sunk to a single ship flying the St. Andrew’s Flag of the Russian Navy.
+On March 31, the Improved Kilo (Project 636.6) class submarine RFS
+Krasnodar
+(B-265) and its shadowing tug
+Altay
+(IMO 4622404) passed westwards back through the Strait of Gibraltar, having transited the English Channel on entry in mid-December last year. In its three month stint in the Mediterranean,
+Krasnodar
+first made a port call in Algiers, and passed back through Algiers with the
+Altay
+on its return journey.
+On the basis of NATO anti-submarine patrol paths tracking the submarine, the
+Krasnodar
+appears to have spent most of its time in the central Mediterranean, where in December the dark fleet Omani-flagged tanker
+Qendil
+(IMO 9310525) was attacked, as was the Russian-flagged LNG carrier
+Arctic Metagaz
+(IMO 9243148) later on March 3. A Kilo-class submarine is not well suited to helping deter or react to such attacks.
+The
+Krasnodar
+has conducted previous patrols in the Mediterranean. Although now based in the Baltic, the boat was formerly assigned to the Black Sea Fleet – and in effect may still therefore be nominally assigned to the Mediterranean Flotilla.
+The sole Russian naval vessel remaining in the Mediterranean is the Steregushchiy-class corvette RFS
+Stoykiy
+(F545), last identified off Tartus at the end of March, but seen west of Cyprus and alongside in Tartus earlier in the month. The
+Stoykiy
+has had an eventful patrol, passing through the English Channel in late November, circumnavigating Africa, participating in Exercise Mosi-26 in Cape Town in early January, then making a port call in the Seychelles. It was next scheduled to exercise with the Chinese and Iranian navies in Exercise Maritime Security Belt 2026 off Bandar Abbas.
+Clearly aware something was afoot, the Chinese 48th Flotilla did not turn up, and the
+Stoykiy
+stayed only one night on February 18, conducting a very brief exercise with the Iranian Navy as it left the next day - a gesture which was clearly much appreciated by the Iranians. Most of the Iranian vessels participating in this short passage exercise were sunk days later as the
+Stoykiy
+was beating a retreat through the Red Sea to Tartus.
+The Russian Navy, contrary to predictions, appears to have retained some restricted visiting rights in Tartus, and the Russian airfield at Khmeimim further up the Syrian coast remains active. The Russians appear not to have sought a new facility, with the port of Tobruk in Libya considered a strong candidate.  Instead, the Russians are leveraging their long-term training presence to make more frequent port calls in Algiers. Algiers is some distance away from the technical support which might be available at the Algerian naval base of Mers el Kebir, where a Russian team help maintain Algeria’s six Kilo-class submarines.
+Stay on Top of the Daily Maritime News
+The maritime news
+that matters most
+Get the latest maritime news delivered to your inbox daily.
+Subscribe Free
+Algerian Navy Kilo Class submarines alongside at their base in Mers al Kebir, March 2025 (Google Earth/Airbus)
+MORE
+TOP STORIES
+India Rolls Back Age Restrictions on Commercial Ships
+Cruise Ship Detained and Cited as Brazilian Startup Struggles
+Darwin Port Arbitration Proceeds as Landbridge Denies Lease Negotiations
+Houthis Threaten the Port City of Aden
+TRENDING
+STORIES
+Russian Navy Back in the Mediterranean Escorting a Cargo Flotilla
+Turkish Seismic Research Ship to Restart Pakistan’s Oil Exploration Efforts
+Skiff Shoots at Bulker as Pirates Renewed Efforts in Gulf of Aden
+India Rolls Back Age Restrictions on Commercial Ships
+EDITORIALS
+Op-Ed: A Bridge Crew's AI Alert Must Become a Judgment Drill
+Can an IMO Circular Override Basel Consent for Ship Recycling?
+When a Ship Is Arrested or Detained, Should Its Crew Pay the Price?
+Can a US-Approved Sale Clean a Shadow Fleet Tanker?
+The Hardest Part of Maritime Regulation Begins After the Rule Is Written
+BLOGS
+Standardization is Key to Boosting Economies of Scale
+When a Swedish Program to Investigate Engine Room Fires was Launched
+Seafarers Must Adapt to the Rapid Evolution of Piracy
+Understanding Trim back in 1972
+The Maritime News
+That Matters Most
+The latest news in your inbox daily.
+Subscribe Free
+SUBSCRIPTIONS
+SUBSCRIBE
+Print
+Digital
+Newsletter
+Renew
+Subscribe Now
+RELATED
+STORIES
+‹
+Government
+News
+Russian Navy Back in the Mediterranean Escorting a Cargo Flotilla
+Offshore
+News
+Turkish Seismic Research Ship to Restart Pakistan’s Oil Exploration Efforts
+Shipping
+News
+Skiff Shoots at Bulker as Pirates Renewed Efforts in Gulf of Aden
+Training
+News
+Op-Ed: A Bridge Crew's AI Alert Must Become a Judgment Drill
+Shipping
+News
+India Rolls Back Age Restrictions on Commercial Ships
+Cruise Ships
+News
+Cruise Ship Detained and Cited as Brazilian Startup Struggles
+Ports
+News
+Darwin Port Arbitration Proceeds as Landbridge Denies Lease Negotiations
+Ports
+News
+Houthis Threaten the Port City of Aden
+›
+SUBSCRIPTIONS
+SUBSCRIBE
+Print
+Digital
+Newsletter
+Renew
+Subscribe Now
+Show Comments
+About Us
+Advertise
+Media Kit
+Newsletter
+Contact Us
+Privacy Policy
+Site Map
+News
+Features
+Podcasts
+Magazine
+Newsletter
+Blogs
+Directory
+Jobs
+Shipping
+Offshore
+Piracy
+Shipbuilding
+Cruise Ship
+Ports
+Tug & Salvage
+Training
+Government
+Environment
+Business
+Subscribe
+© Copyright 2026 The Maritime Executive, LLC. All rights reserved.
+×
+You're in. Thanks for subscribing.
+If you're new, check your inbox to confirm your subscription.

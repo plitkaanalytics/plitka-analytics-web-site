@@ -1,0 +1,32 @@
+URL:         https://defensemirror.com/news/13552/Russian_Navy_s_New_Corvette_Equipped_With_KRET_Electronic_Warfare_Systems
+Кінцевий:    https://defensemirror.com/news/13552/Russian_Navy_s_New_Corvette_Equipped_With_KRET_Electronic_Warfare_Systems
+Заголовок:   Russian Navy's New Corvette Equipped With KRET Electronic Warfare Systems
+Дата публ.:  2015-07-24
+Завантажено: 2026-11-25 08:37 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 58535
+Оригінал:    raw/120-defensemirror.com-russian_navy_s_new_corvette_equipped_with_kret_elect.html
+sha256:      052052a264097d51ffc481aa42e24aa92f68888a21482d50c61e3077a20153a2
+Витяг:       trafilatura
+
+==============================================================================
+The Russian Navy commissions its latest corvette at the Amur Shipbuilding Plant, outfitted with electronic warfare systems developed by KRET enterprises.
+
+The corvette will join the Pacific Fleet's naval forces and is equipped with guided missiles.
+
+This ship is the third Project 20380 corvette to be built at the Amur Shipbuilding Plant for the Pacific Fleet. As stated by Roman Martov, head of the Pacific Fleet’s press service, the plant will commission another Project 20380 corvette by the end of this year.
+
+The Russian Navy’s combat forces already have four ships from this project: Steregushchy, Soobrazitelny, Boiky, and Stoiky. All of these are part of the Baltic Sea Fleet. Two months ago, the corvette Sovershenny was also commissioned. The ship is currently being outfitted with equipment. After completing tests, the ship will become part of the Pacific Fleet. The new corvettes will serve as the foundation of the Russian Navy in the near maritime zone.
+
+Project 20380 corvettes are designed to combat the enemy’s surface ships and submarines, as well as to support amphibious assaults during special operations. They have a displacement of about 2,000 tons and a length of 100 meters, can reach speeds up to 27 knots, and can travel autonomously up to 4,000 miles.
+
+The ships have a flush steel hull and superstructure made from laminated composite materials to enable stealth technology.
+
+Also Read 
+
+    July 16, 2015 @ 08:42 AM
+
+                                            
+                    February 8, 2015 @ 01:40 PM
+
+                                            
+                    November 11, 2014 @ 10:21 AM

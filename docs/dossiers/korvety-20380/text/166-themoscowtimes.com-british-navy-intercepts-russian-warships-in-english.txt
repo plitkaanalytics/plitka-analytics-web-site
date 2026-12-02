@@ -1,0 +1,48 @@
+URL:         https://www.themoscowtimes.com/2025/11/24/british-navy-intercepts-russian-warships-in-english-channel-a91219
+Кінцевий:    https://www.themoscowtimes.com/2025/11/24/british-navy-intercepts-russian-warships-in-english-channel-a91219
+Заголовок:   British Navy Intercepts Russian Warships in English Channel - The Moscow Times
+Дата публ.:  2025-11-24
+Завантажено: 2026-11-25 09:22 UTC
+HTTP:        200   Тип: text/html; charset=UTF-8   Байтів: 51148
+Оригінал:    raw/166-themoscowtimes.com-british-navy-intercepts-russian-warships-in-english.html
+sha256:      fd260adc385ec6032eea314000fcc5f230710c302285233cf0500df1d2015b82
+Витяг:       trafilatura
+
+==============================================================================
+The British Royal Navy intercepted two Russian warships transiting through the English Channel sometime in the past two weeks, British media [reported](https://www.bbc.com/news/articles/c997vm74ydvo) Sunday, citing the U.K. Defense Ministry.
+
+The corvette RFN Stoikiy and the tanker Yelnya, which are both part of Russia’s Black Sea Fleet, were traveling west through the Dover Strait when they were tracked by HMS Severn, an offshore patrol vessel.
+
+After the initial interception, Severn handed off monitoring duties to an unnamed NATO ally off the coast of northwestern France, the BBC reported.
+
+The U.K. Defense Ministry said Severn continued to observe the Russian ships “from a distance” and remained ready to respond to “any unexpected activity.”
+
+The encounter comes amid what British officials describe as a sharp increase in Russian naval movements near the United Kingdom. Defense Secretary John Healey said last week that such activity has risen 30% over the past two years.
+
+On Wednesday, Healey [announced](https://www.themoscowtimes.com/2025/11/19/britain-warns-putin-as-russian-military-ship-enters-its-waters-a91182) the deployment of a Royal Navy frigate and Royal Air Force aircraft to track the Russian vessel Yantar north of Scotland, accusing the ship of using “deeply dangerous” lasers to disrupt RAF pilots.
+
+Russia’s Embassy in London [dismissed](https://www.facebook.com/RussianEmbassy/posts/pfbid02qH425MJLeGvWeCQatHzFh8ZPKXAqjvrVthmdhVFZJqXWZjm7ys3RhuXBghAAFCWgl?__cft__%5B0%5D=AZWOXzcn3XiqwJGx--33YnDZHO842LxRt0_HUkLC50mB7gA_S5jod_xkmGXq2vQD-jQBhU0lSd2UVIPKfpQQ7edcBTm8QN4L4-3wM7vWGV2wYqTj09RxcTRVQ9taalo1iMenuH6aO-JQFJw5Wy7S5bFUBCPs3wRYslJU0sUQeO6arA&__tn__=%252CO%252CP-R) the accusations as “provocative,” insisting its ships operate legally in international waters and “pose no threat to Britain’s security.”
+
+The embassy urged the British government to “refrain from taking destructive steps that would only aggravate the crisis on the European continent.”
+
+Britain and other NATO countries have expressed growing concern over the past year about potential threats that Russia poses to sensitive offshore infrastructure, coming amid alleged sabotage of undersea telecommunications and power cables.
+
+**A Message from The Moscow Times:**
+
+Dear readers,
+
+We are facing unprecedented challenges. Russia's Prosecutor General's Office has designated The Moscow Times as an "undesirable" organization, criminalizing our work and putting our staff at risk of prosecution. This follows our earlier unjust labeling as a "foreign agent."
+
+These actions are direct attempts to silence independent journalism in Russia. The authorities claim our work "discredits the decisions of the Russian leadership." We see things differently: we strive to provide accurate, unbiased reporting on Russia.
+
+We, the journalists of The Moscow Times, refuse to be silenced. But to continue our work, [we need your help](https://www.themoscowtimes.com/contribute?utm_source=contribute&utm_medium=article).
+
+Your support, no matter how small, makes a world of difference. If you can, please support us monthly starting from just $2. It's quick to set up, and every contribution makes a significant impact.
+
+By supporting The Moscow Times, you're defending open, independent journalism in the face of repression. Thank you for standing with us.
+
+Remind me later.
+
+**Remind me next month**
+
+		[Privacy Policy](https://www.themoscowtimes.com/page/privacy-policy).

@@ -1,0 +1,217 @@
+URL:         https://www.shephardmedia.com/news/naval-warfare/analysis-russias-multiple-corvette-programmes/
+Кінцевий:    https://www.shephardmedia.com/news/naval-warfare/analysis-russias-multiple-corvette-programmes/
+Заголовок:   Analysis: Russia’s multiple corvette programmes
+Дата публ.:  2017-09-01
+Завантажено: 2026-11-25 08:21 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 181748
+Оригінал:    raw/67-shephardmedia.com-analysis-russias-multiple-corvette-programmes.html
+sha256:      23fbdc43ed80a2a8b8e3d05e46a20ecaca7a676d612d5091d7675fdafb9ad68e
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 17
+==============================================================================
+Analysis: Russia’s multiple corvette programmes | Shephard
+Not yet a subscriber? Get market intelligence
+This content now requires a Defence Insight® subscription to access
+Our Executive Outlook content requires a Basic-level or higher Defence Insight® subscription to access.
+[[ isSubmitting ? 'Please wait...' : 'Continue' ]]
+[[ isSubmitting ? 'Logging in...' : 'Log in' ]]
+Please enter the four-digit pin below that has been emailed to you.
+[[ isSubmitting ? 'Confirming...' : 'Confirm' ]]
+This pin expires in 20 minutes.
+1st September 2017 - 14:20 GMT
+by Alexander Mladenov, Krassimir Grozev in Sofia
+From Chokepoints to the Deep: ASELSAN’s Naval Vision at EURONAVAL
+All paths lead to autonomy: what Euronaval’s uncrewed market is telling us
+Alexander Mladenov is a Shephard correspondent based in Sofia, Bulgaria.
+Krassimir is a journalist based in Sofia, Bulgaria
+Chinese maritime militia puts naval surveillance to the test
+© 2026 Shephard Press Limited (The), All rights reserved.
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Analysis: Russia’s multiple corvette programmes | Shephard
+Contact us
+News & Analysis
+▼
+All News
+Air Warfare
+Land Warfare
+Naval Warfare
+Training
+Defence Notes
+Digital Battlespace
+Defence Helicopter
+Special Operations
+Uncrewed Vehicles
+Industry Spotlights
+Studio Content
+Videos
+Podcasts
+Show News Portals
+Market Intelligence
+▼
+All Products
+Access Shephard News
+Defence Insight
+Newsletters
+Market Insights
+Technology Reports
+Industry White Papers
+Marketing Solutions
+▼
+All Solutions
+Advertise with us
+Studio
+Case Studies
+Existing Users
+▼
+Defence Insight Dashboard
+My Subscriptions
+Manage Account
+About
+Search
+Not yet a subscriber? Get market intelligence
+Log In
+Menu
+Not yet a subscriber? Get market intelligence
+Log In
+This content now requires a Defence Insight® subscription to access
+Our Executive Outlook content requires a Basic-level or higher Defence Insight® subscription to access.
+Not a subscriber?
+Explore your options here
+Email Address
+[[ isSubmitting ? 'Please wait...' : 'Continue' ]]
+Password
+[[ isSubmitting ? 'Logging in...' : 'Log in' ]]
+Forgot your password? Reset
+by clicking here
+Confirm your account
+Please enter the four-digit pin below that has been emailed to you.
+Didn't receive the pin yet?
+Resend the email
+[[ isSubmitting ? 'Confirming...' : 'Confirm' ]]
+This pin expires in 20 minutes.
+[[ error ]]
+Home
+>
+News
+>
+Naval Warfare
+>
+Analysis: Russia’s multiple corvette programmes
+Analysis: Russia’s multiple corvette programmes
+1st September 2017 - 14:20 GMT
+|
+by Alexander Mladenov, Krassimir Grozev in Sofia
+RSS
+Most Viewed
+Most Shared
+GMF 140: Rheinmetall’s transatlantic ambitions for NATO’s future surface fleet
+From Chokepoints to the Deep: ASELSAN’s Naval Vision at EURONAVAL
+Schiebel sees progress in South Korea and Greece despite cautious shipbuilders
+US Navy explores 3D-printed parts for Growler, Poseidon and Arleigh Burke destroyers
+GMF 140: Rheinmetall’s transatlantic ambitions for NATO’s future surface fleet
+Schiebel sees progress in South Korea and Greece despite cautious shipbuilders
+US Navy explores 3D-printed parts for Growler, Poseidon and Arleigh Burke destroyers
+All paths lead to autonomy: what Euronaval’s uncrewed market is telling us
+The Russian Navy is running multiple ship procurement programmes in the corvette class with the current fleet recapitalisation covering the simultaneous procurement of four different types – Project 20380 (with its sub variants known as 20385 and 20386), 21631, 22800 and 22160.
+Our news & analysis is now part of Defence Insight®
+A Basic-level or higher Defence Insight subscription is now required to view this content.
+LEARN MORE
+Author
+Alexander Mladenov
+Alexander Mladenov is a Shephard correspondent based in Sofia, Bulgaria.
+Read full bio
+Author
+Krassimir Grozev
+Krassimir is a journalist based in Sofia, Bulgaria
+Read full bio
+Share to
+Facebook
+X
+Linkedin
+Most Viewed
+Most Shared
+GMF 140: Rheinmetall’s transatlantic ambitions for NATO’s future surface fleet
+From Chokepoints to the Deep: ASELSAN’s Naval Vision at EURONAVAL
+Schiebel sees progress in South Korea and Greece despite cautious shipbuilders
+US Navy explores 3D-printed parts for Growler, Poseidon and Arleigh Burke destroyers
+GMF 140: Rheinmetall’s transatlantic ambitions for NATO’s future surface fleet
+Schiebel sees progress in South Korea and Greece despite cautious shipbuilders
+US Navy explores 3D-printed parts for Growler, Poseidon and Arleigh Burke destroyers
+All paths lead to autonomy: what Euronaval’s uncrewed market is telling us
+You may also like
+All paths lead to autonomy: what Euronaval’s uncrewed market is telling us
+Chinese maritime militia puts naval surveillance to the test
+More from Naval Warfare
+GMF 140: Rheinmetall’s transatlantic ambitions for NATO’s future surface fleet
+Pitched to the US, the guided missile frigate may find its first orders in Germany, Denmark or Belgium as the company seeks a standard design for allied navies.
+Schiebel sees progress in South Korea and Greece despite cautious shipbuilders
+The Camcopter S-300 remains on track for South Korea and was in the hunt in France, but shipbuilders remain guarded, a cooler mood than at Eurosatory.
+US Navy explores 3D-printed parts for Growler, Poseidon and Arleigh Burke destroyers
+USN procurement notices point to potential uses for additive manufacturing in naval aviation and shipbuilding.
+Who commands the uncrewed systems when the mothership goes down?
+In October 2026, the US Navy sent an uncrewed surface vessel to sea with a carrier strike group for the first time. It is a step forward for hybrid operations, but it raises an awkward question: what happens to the drones if the ship controlling them is lost?
+Greece’s $8.1 billion naval pipeline signals opportunities beyond frigates
+Defence Insight has identified 14 upcoming Greek naval programmes, with submarine replacement, uncrewed systems and longer-term fleet renewal offering potential opportunities for suppliers.
+Connect with us on socials
+News
+Latest news
+Subscribe
+Contact us
+Shephard
+Our mission
+Marketing solutions
+Terms and Conditions
+|
+Privacy Policy
+|
+© 2026 Shephard Press Limited (The), All rights reserved.
+News & Analysis
+▼
+All News
+Air Warfare
+Land Warfare
+Naval Warfare
+Training
+Defence Notes
+Digital Battlespace
+Defence Helicopter
+Special Operations
+Uncrewed Vehicles
+Industry Spotlights
+Studio Content
+Videos
+Podcasts
+Show News Portals
+Market Intelligence
+▼
+All Products
+Access Shephard News
+Defence Insight
+Newsletters
+Market Insights
+Technology Reports
+Whitepapers
+Marketing Solutions
+▼
+All Solutions
+Advertise with us
+Studio
+Case Studies
+Existing Users
+▼
+Defence Insight Dashboard
+My Subscriptions
+Manage Account
+About
+Contact Us
+Start your 14 day trial
+Or
+login
+Stay up to date with our
+Newsletter

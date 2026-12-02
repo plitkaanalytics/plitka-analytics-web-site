@@ -1,0 +1,89 @@
+URL:         https://www.royalnavy.mod.uk/news/2025/june/25/20250625-russian-navy-warships-shadowed-by-royal-navy-in-uk-waters
+Кінцевий:    https://www.royalnavy.mod.uk/news/2025/june/25/20250625-russian-navy-warships-shadowed-by-royal-navy-in-uk-waters
+Заголовок:   Russian Navy warships shadowed by Royal Navy in UK waters
+Дата публ.:  2025-06-25
+Завантажено: 2026-11-25 09:20 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 139481
+Оригінал:    raw/133-royalnavy.mod.uk-20250625-russian-navy-warships-shadowed-by-royal-navy.html
+sha256:      e76bfc5d85eaea93a87e9f933053943192ef9ad2ae9f0f394fe4e32e40487ea7
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 6
+==============================================================================
+Russian Navy warships shadowed by Royal Navy in UK waters
+Thank you for visiting the Royal Navy website. Help us improve your experience by
+Currently serving in the Royal Navy or Royal Marines? Or have a friend or loved one who is?
+Sign up to the Royal Navy Forum today and take part in our online community.
+Find the contacts you need for recruitment, media enquiries and more.
+International Defence Training
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russian Navy warships shadowed by Royal Navy in UK waters
+Skip to content
+Recruiting now.
+Explore navy careers
+Recruiting now.
+Explore navy careers
+Royal Navy News
+/
+Fighting arms
+/
+Surface Fleet
+Russian Navy warships shadowed by Royal Navy in UK waters
+25 June 2025
+Topic
+:
+Fighting arms
+Surface Fleet
+Royal Navy warships and helicopters have been activated to shadow Russian activity in the English Channel and North Sea during a concentrated four-day operation.
+Portsmouth-based destroyer HMS Duncan and patrol ship HMS Mersey worked in tandem as they reported on the movements of RFN Boikiy as the corvette sailed eastwards through the English Channel.
+This operation came soon after patrol ship HMS Trent and Wildcat helicopters from 815 Naval Air Squadron shadowed RFN Admiral Grigorovich as part of joint NATO efforts as the Russian frigate sailed past Gibraltar, through the English Channel and into the North Sea.
+Type 45 destroyer Duncan met the Steregushchiy-class corvette near the island of Ushant at the southwestern end of the Channel on the French coast on 20 June.
+HMS Mersey took over duties off the Isle of Wight on 21 June, with Duncan returning to training ahead of operations.
+Luke Pollard, Minister for the Armed Forces, said: “Russian warships are increasingly sailing through the English Channel, and every time they do, a Royal Navy vessel will be keeping an eye on them. I have every confidence, as should the British public, that our Royal Navy will continue to defend our waters and keep our undersea cables safe.”
+Commander Daniel Lee, Commanding Officer of HMS Duncan, said: “Escorting foreign warships through waters near the UK is a vital part of our mission to protect our nation and uphold international maritime law.
+“It’s a clear demonstration of our commitment to ensuring the safety and security of our seas, which are so important to the lives and livelihoods of the British people.
+“As a ship’s company, we are proud to carry out this duty on behalf of the nation, showcasing our professionalism and readiness to respond to any task required of us.”
+Utilising cutting-edge sensors and powerful radar, Duncan reported on Boikiy’s movements as the Russian ship continued its journey back from deployment in the Gulf of Guinea.
+Boikiy was last tracked by the Royal Navy in May by HMS Tyne – with the main difference being that the Russian vessel was now missing an anchor.
+HMS Mersey took over duties off the Isle of Wight on 21 June, with Duncan returning to training ahead of operations.
+For patrol ship Mersey, also based in Portsmouth, this is the fifth activation this year to track Russian warships in UK waters.
+Lieutenant Commander Daniel Wardle, Commanding Officer of HMS Mersey, said: “This operation is routine business for the Royal Navy and demonstrates our ongoing commitment to safeguarding the integrity of UK waters.
+“Monitoring the movement of transiting naval vessels through the region is a fundamental task, and I am immensely proud of my ship’s company for the professionalism, teamwork, and vigilance they consistently display.”
+HMS Trent was tasked to track the Admiral Grigorovich on her journey back to the UK for essential training after more than four years away from home on missions in the Mediterranean, off West Africa and the Caribbean.
+The patrol ship began shadowing the frigate in waters near Gibraltar and closely watched movements through the Channel and into the North Sea.
+Commander Gavin Lowe, Commanding Officer HMS Trent, said: “The Royal Navy is at sea every day safeguarding UK waters and I’m very proud of the professionalism and skill my team displayed while providing this vital assurance.”
+Related news
+Navy News
+Direct from the front-line, the official newspaper of the Royal Navy, Navy News, brings you the latest news, features and award winning photos every month.
+Read or Subscribe
+Thank you for visiting the Royal Navy website. Help us improve your experience by
+taking our quick survey
+.
+Follow Royal Navy
+Forum
+Currently serving in the Royal Navy or Royal Marines? Or have a friend or loved one who is?
+Sign up to the Royal Navy Forum today and take part in our online community.
+Register now
+|
+Login
+Contact
+Find the contacts you need for recruitment, media enquiries and more.
+Contact us
+Useful Links
+International Defence Training
+Media Centre
+Public relations
+Resources & Information
+©
+Crown copyright
+Accessibility
+Privacy
+Cookies
+Terms and Conditions
+Recently viewed
+Levels/Roles

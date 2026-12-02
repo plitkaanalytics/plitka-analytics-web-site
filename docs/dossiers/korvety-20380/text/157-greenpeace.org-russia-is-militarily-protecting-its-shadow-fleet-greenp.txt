@@ -1,0 +1,31 @@
+URL:         https://www.greenpeace.org/ukraine/en/novyny/6292/russia-is-militarily-protecting-its-shadow-fleet-greenpeace-activists-document-russian-warship-escorting-sanctioned-oil-tanker/
+Кінцевий:    https://www.greenpeace.org/ukraine/en/%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8/6292/russia-is-militarily-protecting-its-shadow-fleet-greenpeace-activists-document-russian-warship-escorting-sanctioned-oil-tanker/
+Заголовок:   Page not found
+Дата публ.:  2026-06-01
+Завантажено: 2026-11-25 09:22 UTC
+HTTP:        404   Тип: text/html; charset=UTF-8   Байтів: 141702
+Оригінал:    raw/157-greenpeace.org-russia-is-militarily-protecting-its-shadow-fleet-greenp.html
+sha256:      e758c2f116dac53332bd377ee7e91de440ad0946af63927874f9446529a3bbf1
+Витяг:       trafilatura
+Примітка:    оригінал 404; знімка немає в Wayback
+
+==============================================================================
+Please select which cookies you are willing to store.
+
+Necessary cookies Always enabled
+
+These cookies are required for technical reasons so that you can visit our website and use the functions we offer. These cookies are used to recognise you between successive visits and thus provide you with a better experience, storing your consent preferences and the last Greenpeace.org website visited.
+
+Performance cookies
+
+We use tracking and analysis tools to ensure continuous optimisation and demand-oriented design of our website. These cookies will allow us to collect statistical and anonymised data, such as how visitors use our website or which pages are accessed most frequently, to ultimately improve Greenpeace.org and provide you with a better experience of our website.
+
+Marketing cookies
+
+In addition to the Performance cookies mentioned above, we may also place in your browser cookies from third-party services (e.g. Facebook or Google) to track the effectiveness of our online marketing strategies and to deliver adverts more relevant to you and your interests. These cookies may also be used to serve advertising to you after you have left our site (retargeting cookies).
+
+Reject all
+Allow all
+Save preferences
+
+We use cookies to enhance your experience. By clicking "Accept all cookies" you agree to our Privacy & Cookies Policy. You can change your cookies settings anytime.

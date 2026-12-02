@@ -1,0 +1,213 @@
+URL:         https://www.bairdmaritime.com/?p=282382
+Кінцевий:    https://www.bairdmaritime.com/?p=282382
+Заголовок:   Baird Maritime - Leading News, Insights, Opinion and Analysis for the Global Maritime Industry
+Дата публ.:  2026-11-25
+Завантажено: 2026-11-25 08:21 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 940644
+Оригінал:    raw/66-bairdmaritime.com-index.html
+sha256:      ba0c0207da3a7ebb941b8d3b1fa6f2d2d24c889b876e70bf0582c24c67493077
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 0
+==============================================================================
+
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Home - Baird Maritime
+SECURITY
+SHIPPING
+OFFSHORE
+WORKBOATS
+PAX/CRUISE
+UNMANNED
+FISHING
+TUGS
+DREDGE/CIVILS
+REGIONS
+REGIONS
+Ausmarine (OCEANIA)
+USA/CANADA
+EUROPE
+ASIA
+MIDDLE EAST/NORTH AFRICA
+LATIN AMERICA
+AFRICA
+POLAR
+MORE
+MORE
+NEWSLETTERS
+SHIPBUILDING
+INLAND WATERS
+BUSINESS & FINANCE
+VESSEL REVIEWS
+YACHTS
+TAXPAYER ABUSE
+GEAR & SERVICES
+SHOP
+Baird Maritime / Work Boat World
+Crime & Piracy
+COLUMN | Stand by for Black Friday action! Hong Kong drops Newnew Polar Bear charge (part two of two) [Offshore Accounts]
+Hieronymus Bosch
+24 minutes ago
+Offshore Tugs and Operations
+VESSEL REVIEW | Tim Azima 1 – Offshore platform support tug to be operated in Gulf of Suez
+Baird Maritime
+25 minutes ago
+Other Workboats
+VESSEL REVIEW | Hiro 48 – Fast utility boat for anchorage supply work in Singapore
+Baird Maritime
+26 minutes ago
+Naval Submersibles
+OPINION | Collins-class submarine refurbishment looks like overrunning, hitting availability
+Peter Briggs
+27 minutes ago
+Pilotage
+French yard tapped for new combined pilot boat and tug
+Jens Karsten
+2 hours ago
+Naval Ships
+BOOK REVIEW | The Sailing Frigate: A History in Ship Models
+Dr Neil Baird
+2 hours ago
+Dredging
+Baltimore builder to supply new lake dredger to Ohio Department of Natural Resources
+Gareth Havelock
+3 hours ago
+Accidents
+Wellboat refloated after grounding in Norway's Nordland County
+Jens Karsten
+3 hours ago
+Maritime Tourism
+Japanese real estate firm unveils 12-passenger canal and bay charter vessel
+Gareth Havelock
+4 hours ago
+Dry Cargo
+Dry Cargo Vessel News Roundup | November 25 – Australia's new Bass Strait Ro-Ro, Chinese-built dual-fuel PCTCs and more
+Baird Maritime
+4 hours ago
+Fishing Regulation & Enforcement
+Foreign vessel with 25-tonne catch seized for suspected illegal fishing in Australia's EEZ
+Will Xavier
+5 hours ago
+More Articles
+Vessel Reviews
+Offshore Tugs and Operations
+VESSEL REVIEW | Tim Azima 1 – Offshore platform support tug to be operated in Gulf of Suez
+25 minutes ago
+Other Workboats
+VESSEL REVIEW | Hiro 48 – Fast utility boat for anchorage supply work in Singapore
+26 minutes ago
+Dredging
+VESSEL REVIEW | Excavator dredging barge to be deployed at Canada's Magdalen Islands
+24 Nov 2026
+Container Shipping
+VESSEL REVIEW | TS Kelang – TS Lines' 7,000TEU newbuild for Far East-Indian Subcontinent service
+24 Nov 2026
+Dry Cargo
+VESSEL REVIEW | Triton – Diesel-electric, ice class cargo ship for Dutch shortsea operator
+23 Nov 2026
+Naval Submersibles
+VESSEL REVIEW | CAMD – Turkish mini-submarine also used as equipment testbed
+23 Nov 2026
+Gas
+VESSEL REVIEW | Yangze LNG 01 – Chinese builder delivers 175,000cbm membrane-type LNG carrier
+20 Nov 2026
+Other Workboats
+VESSEL REVIEW | Amanda Joe – Florida shipyard expands repair capacity via 800-ton floating dock
+20 Nov 2026
+Dredging
+VESSEL REVIEW | Magdalena – Baggerbedrijf De Boer acquires coastal and inland hopper dredger
+20 Nov 2026
+Aquaculture
+VESSEL REVIEW | Guangdong-Zhuhai Fisheries and Aquaculture 20003 – Aquaculture support ship with live fish transport capability
+20 Nov 2026
+Container Shipping
+VESSEL REVIEW | ONE Symphony – Neo
+-Panamax 13,000TEU newbuild for Asia–Latin America service
+19 Nov 2026
+PSVs
+VESSEL REVIEW | Halul 54 – DP2-capable PSV equipped for pipeline repair and facilities maintenance
+19 Nov 2026
+More Vessel Reviews
+The Latest From Our Columnists
+Hieronymus Bosch
+COLUMN | Stand by for Black Friday action! Hong Kong drops Newnew Polar Bear charge (part two of two) [Offshore Accounts]
+24 minutes ago
+Hieronymus Bosch
+COLUMN | Stand by for Black Friday action! North Star joins Vroon Offshore and (potentially Cyan) on the block (part one of two) [Offshore Accounts]
+23 Nov 2026
+Hieronymus Bosch
+COLUMN | Naughty, naughty: Turkish shipyard in eye of Fonzi scandal, shadow fleet shenanigans and fake flag seller sanctioned at last [Offshore Accounts]
+16 Nov 2026
+Michael Grey
+BOOK REVIEW | Forgotten Ships: The Second World War in Trawlers and Tugs
+16 Nov 2026
+Michael Grey
+COLUMN | Two worlds collide in Turkey: Antalya hosts COP31 amid global energy realities [Grey Power]
+12 Nov 2026
+Hieronymus Bosch
+COLUMN | All the deals: Chouest and Horizon; OceanPact CBO and someone foreign; LD Armateurs and the Greeks [Offshore Accounts]
+09 Nov 2026
+More Columns
+Latest Features
+Crime & Piracy
+COLUMN | Stand by for Black Friday action! Hong Kong drops Newnew Polar Bear charge (part two of two) [Offshore Accounts]
+Hieronymus Bosch
+24 minutes ago
+Naval Submersibles
+OPINION | Collins-class submarine refurbishment looks like overrunning, hitting availability
+Peter Briggs
+27 minutes ago
+Naval Ships
+BOOK REVIEW | The Sailing Frigate: A History in Ship Models
+Dr Neil Baird
+2 hours ago
+Tankers
+OPINION | Oil market's bet on an Iran stalemate overlooks sliding Middle East crude shipments
+Reuters
+15 hours ago
+Marine Infrastructure
+FEATURE | Curacao's 138-year-old Queen Emma Bridge undergoes electric refit and modernisation
+Baird Maritime
+24 Nov 2026
+More Features
+Maritime Security & Emergency Response
+Ships & Ports
+Offshore Energy
+Workboats
+Cruise, Ferry & Tourism
+Fishing & Aquaculture
+Tugs & Towage
+Dredging & Marine Projects
+Unmanned Craft
+Superyachts
+Crime & Piracy
+COLUMN | Stand by for Black Friday action! Hong Kong drops Newnew Polar Bear charge (part two of two) [Offshore Accounts]
+Hieronymus Bosch
+24 minutes ago
+Naval Submersibles
+OPINION | Collins-class submarine refurbishment looks like overrunning, hitting availability
+Peter Briggs
+27 minutes ago
+Naval Ships
+BOOK REVIEW | The Sailing Frigate: A History in Ship Models
+Dr Neil Baird
+2 hours ago
+Naval
+US commits $400m to Philippine defence; $40m Subic Bay fuel depot planned
+Alan Bosworth
+22 hours ago
+Security
+Solomon Islands tells China it will terminate 2022 security deal while strengthening Australia ties
+Reuters
+22 hours ago
+Security
+Security Vessel News Roundup | November 24 – US Navy frigate procurement, new Italian patrol ship design and more
+Baird Maritime
+24 Nov 2026
+Read More
+Baird Maritime

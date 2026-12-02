@@ -1,0 +1,232 @@
+URL:         https://www.shephardmedia.com/news/naval-warfare/russia-cancels-project-20386-stealth-corvette-programme/
+Кінцевий:    https://www.shephardmedia.com/news/naval-warfare/russia-cancels-project-20386-stealth-corvette-programme/
+Заголовок:   Russia Cancels Project 20386 Stealth Corvette Programme
+Дата публ.:  2023-07-07
+Завантажено: 2026-11-25 08:33 UTC
+HTTP:        200   Тип: text/html; charset=utf-8   Байтів: 181320
+Оригінал:    raw/102-shephardmedia.com-russia-cancels-project-20386-stealth-corvette-progra.html
+sha256:      f206d9cfbd599aadef59d1388820f61dd4f489fb596d7b10d45fd5e70f1c7a3c
+Витяг:       trafilatura
+Файл:        повний дамп сторінки (bs4)
+
+==============================================================================
+РЯДКИ ПОЗА ОСНОВНИМ ВИТЯГОМ (≥30 зн.): 18
+==============================================================================
+Russia Cancels Project 20386 Stealth Corvette Programme | Shephard
+Not yet a subscriber? Get market intelligence
+This content now requires a Defence Insight® subscription to access
+Our Executive Outlook content requires a Basic-level or higher Defence Insight® subscription to access.
+[[ isSubmitting ? 'Please wait...' : 'Continue' ]]
+[[ isSubmitting ? 'Logging in...' : 'Log in' ]]
+Please enter the four-digit pin below that has been emailed to you.
+[[ isSubmitting ? 'Confirming...' : 'Confirm' ]]
+This pin expires in 20 minutes.
+by Shephard News Team in London
+The Merkuriy-class (Project 20386) multipurpose corvettes were developed by the Almaz Design Bureau as a follow-on variant to the Steregushchiy-class (Project 20380) pictured. (Photo: WRK)
+Russia has reportedly cancelled its Project 20386 stealth corvette programme, with no further ships of the class to be laid down. The lead ship will reportedly enter service in a modified form.
+GMF 140: Rheinmetall’s transatlantic ambitions for NATO’s future surface fleet
+From Chokepoints to the Deep: ASELSAN’s Naval Vision at EURONAVAL
+Schiebel sees progress in South Korea and Greece despite cautious shipbuilders
+US Navy explores 3D-printed parts for Growler, Poseidon and Arleigh Burke destroyers
+As part of our promise to deliver comprehensive coverage to Premium News and Defence Insight …
+© 2026 Shephard Press Limited (The), All rights reserved.
+
+==============================================================================
+ПОВНИЙ ДАМП
+==============================================================================
+Russia Cancels Project 20386 Stealth Corvette Programme | Shephard
+Contact us
+News & Analysis
+▼
+All News
+Air Warfare
+Land Warfare
+Naval Warfare
+Training
+Defence Notes
+Digital Battlespace
+Defence Helicopter
+Special Operations
+Uncrewed Vehicles
+Industry Spotlights
+Studio Content
+Videos
+Podcasts
+Show News Portals
+Market Intelligence
+▼
+All Products
+Access Shephard News
+Defence Insight
+Newsletters
+Market Insights
+Technology Reports
+Industry White Papers
+Marketing Solutions
+▼
+All Solutions
+Advertise with us
+Studio
+Case Studies
+Existing Users
+▼
+Defence Insight Dashboard
+My Subscriptions
+Manage Account
+About
+Search
+Not yet a subscriber? Get market intelligence
+Log In
+Menu
+Not yet a subscriber? Get market intelligence
+Log In
+This content now requires a Defence Insight® subscription to access
+Our Executive Outlook content requires a Basic-level or higher Defence Insight® subscription to access.
+Not a subscriber?
+Explore your options here
+Email Address
+[[ isSubmitting ? 'Please wait...' : 'Continue' ]]
+Password
+[[ isSubmitting ? 'Logging in...' : 'Log in' ]]
+Forgot your password? Reset
+by clicking here
+Confirm your account
+Please enter the four-digit pin below that has been emailed to you.
+Didn't receive the pin yet?
+Resend the email
+[[ isSubmitting ? 'Confirming...' : 'Confirm' ]]
+This pin expires in 20 minutes.
+[[ error ]]
+Home
+>
+News
+>
+Naval Warfare
+>
+Russia Cancels Project 20386 Stealth Corvette Programme
+Russia Cancels Project 20386 Stealth Corvette Programme
+7th July 2023 - 13:00 GMT
+|
+by Shephard News Team in London
+RSS
+The Merkuriy-class (Project 20386) multipurpose corvettes were developed by the Almaz Design Bureau as a follow-on variant to the Steregushchiy-class (Project 20380) pictured. (Photo: WRK)
+Russia has reportedly cancelled its Project 20386 stealth corvette programme, with no further ships of the class to be laid down. The lead ship will reportedly enter service in a modified form.
+Most Viewed
+Most Shared
+GMF 140: Rheinmetall’s transatlantic ambitions for NATO’s future surface fleet
+From Chokepoints to the Deep: ASELSAN’s Naval Vision at EURONAVAL
+Schiebel sees progress in South Korea and Greece despite cautious shipbuilders
+US Navy explores 3D-printed parts for Growler, Poseidon and Arleigh Burke destroyers
+GMF 140: Rheinmetall’s transatlantic ambitions for NATO’s future surface fleet
+Schiebel sees progress in South Korea and Greece despite cautious shipbuilders
+US Navy explores 3D-printed parts for Growler, Poseidon and Arleigh Burke destroyers
+All paths lead to autonomy: what Euronaval’s uncrewed market is telling us
+Moscow has reportedly cancelled its Project 20386 stealth corvette programme, according to Russian state news agency TASS.
+The news agency reported that a defence industry source said no more ships of the class would be laid down, and that the lead ship would be the only vessel of the type.
+The lead ship, the source added, would not enter service in its current form but rather eventually enter service in a ‘modified form’.
+Related Articles
+Supplying F-16 jets to Ukraine won’t win the war, but adds new causes of concern for Russia
+British Army exploring tech lessons from Ukraine
+US pushes Japan to provide 155mm ammo for Ukraine
+The
+Merkuriy
+-class (Project 20386) multipurpose corvettes were developed by the Almaz Design Bureau as a follow-on variant to the
+Steregushchiy
+-class (Project 20380).
+According to
+Shephard Defence Insight
+, Project 20386, while a follow-on to the
+Steregushchiy
+-class, features a fundamentally new superstructure made from polymeric composite materials.
+The corvette’s armament would have consisted of two four-cell 3S-24 inclined launchers with the Kh-35 Uran (SS-N-25 Switchblade) ASMs or containerised launchers for the Kalibr missiles.
+Related Programmes in Defence Insight
+Merkuriy Class (Project 20386)
+Related Equipment in Defence Insight
+Merkuriy Class (Project 20386)
+Author
+Shephard News Team
+LinkedIn
+As part of our promise to deliver comprehensive coverage to Premium News and Defence Insight …
+Read full bio
+Share to
+Facebook
+X
+Linkedin
+Most Viewed
+Most Shared
+GMF 140: Rheinmetall’s transatlantic ambitions for NATO’s future surface fleet
+From Chokepoints to the Deep: ASELSAN’s Naval Vision at EURONAVAL
+Schiebel sees progress in South Korea and Greece despite cautious shipbuilders
+US Navy explores 3D-printed parts for Growler, Poseidon and Arleigh Burke destroyers
+GMF 140: Rheinmetall’s transatlantic ambitions for NATO’s future surface fleet
+Schiebel sees progress in South Korea and Greece despite cautious shipbuilders
+US Navy explores 3D-printed parts for Growler, Poseidon and Arleigh Burke destroyers
+All paths lead to autonomy: what Euronaval’s uncrewed market is telling us
+You may also like
+GMF 140: Rheinmetall’s transatlantic ambitions for NATO’s future surface fleet
+Schiebel sees progress in South Korea and Greece despite cautious shipbuilders
+US Navy explores 3D-printed parts for Growler, Poseidon and Arleigh Burke destroyers
+More from Naval Warfare
+All paths lead to autonomy: what Euronaval’s uncrewed market is telling us
+At Euronaval, exhibitors argued that navies are buying uncrewed vessels now, starting with mine countermeasures and surveillance.
+Who commands the uncrewed systems when the mothership goes down?
+In October 2026, the US Navy sent an uncrewed surface vessel to sea with a carrier strike group for the first time. It is a step forward for hybrid operations, but it raises an awkward question: what happens to the drones if the ship controlling them is lost?
+Greece’s $8.1 billion naval pipeline signals opportunities beyond frigates
+Defence Insight has identified 14 upcoming Greek naval programmes, with submarine replacement, uncrewed systems and longer-term fleet renewal offering potential opportunities for suppliers.
+Connect with us on socials
+News
+Latest news
+Subscribe
+Contact us
+Shephard
+Our mission
+Marketing solutions
+Terms and Conditions
+|
+Privacy Policy
+|
+© 2026 Shephard Press Limited (The), All rights reserved.
+News & Analysis
+▼
+All News
+Air Warfare
+Land Warfare
+Naval Warfare
+Training
+Defence Notes
+Digital Battlespace
+Defence Helicopter
+Special Operations
+Uncrewed Vehicles
+Industry Spotlights
+Studio Content
+Videos
+Podcasts
+Show News Portals
+Market Intelligence
+▼
+All Products
+Access Shephard News
+Defence Insight
+Newsletters
+Market Insights
+Technology Reports
+Whitepapers
+Marketing Solutions
+▼
+All Solutions
+Advertise with us
+Studio
+Case Studies
+Existing Users
+▼
+Defence Insight Dashboard
+My Subscriptions
+Manage Account
+About
+Contact Us
+Start your 14 day trial
+Or
+login
+Stay up to date with our
+Newsletter
