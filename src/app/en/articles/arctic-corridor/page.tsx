@@ -48,18 +48,21 @@ export default function Page() {
           />
         </div>
         <p className="lede">
-          In 2026, wars finally changed the rules of maritime trade. Ships,
-          whatever their flag or cargo, can no longer feel safe near countries
-          at war. A whole series of strategic sea routes has become dangerous,
-          and a voyage can end with the loss of the ship, the cargo and even the
-          crew’s lives. Shippers are looking for ways around. For Russia, which
-          is steadily losing its southern outlets, the obvious way out is an
-          escape into the Arctic. The Northern Sea Route is run as a monopoly by
-          the Russian icebreaker fleet. With no competition at sea and weak
-          neighbours, the Arctic is a convenient corridor for sanctioned goods
-          and other illicit cargo. But can Russia hold on to this influence, and
-          how is the rest of the world preparing to respond? PLITKA Analytics
-          takes a closer look.
+          On 5 December 2026, Russian President Vladimir Putin gave the order to
+          launch the nuclear icebreaker Leningrad, the sixth ship in the Project
+          22220 series, at the Baltic Shipyard in St Petersburg. “While others
+          are making plans, we are getting on with it,” he said from the
+          podium, addressing the West as it tries to close the gap in the Arctic
+          <a className="ref" href="#ref-40">
+            [40]
+          </a>
+          . Nine days earlier, the Kremlin had approved a new Arctic strategy
+          through 2050 demanding “mobilization readiness” across its northern
+          regions
+          <a className="ref" href="#ref-42">
+            [42]
+          </a>
+          .
         </p>
       </div>
 
@@ -84,7 +87,9 @@ export default function Page() {
           <a className="ref" href="#ref-3">
             [3]
           </a>
-          . The main reason is war.
+          . The main reason is war. In this new PLITKA Analytics investigation,
+          we look at how the Northern Sea Route is faring and why it has become
+          a haven for sanctioned and illicit cargo.
         </p>
 
         {/* ===================== § 01 ===================== */}
@@ -438,7 +443,13 @@ export default function Page() {
         <p>
           New icebreakers are under construction. Rosatom promises to commission
           Chukotka in early 2027, bringing the number of nuclear icebreakers to
-          nine. The fifth and sixth serial 22220 ships are being built, and for
+          nine. The fifth serial Project 22220 ship, Leningrad, was launched on
+          5 December 2026, but is scheduled to join the fleet only in 2028 after
+          fitting out and trials
+          <a className="ref" href="#ref-41">
+            [41]
+          </a>
+          . The sixth serial vessel, Stalingrad, remains on the slipway, and for
           the seventh and eighth “work has begun on the instructions of the
           president”. Even so, these ships essentially replace outdated ones
           rather than add capacity
@@ -558,6 +569,24 @@ export default function Page() {
           </a>
           . The plans will almost certainly have to be revised again, and the
           resources will again fall short.
+        </p>
+
+        <p>
+          On paper, those targets are already being softened. On 26 November
+          2026, Putin signed a new Arctic strategy through 2035 with an outlook
+          to 2050, replacing the 2020 framework. The earlier strategy set fixed
+          benchmarks of 80 million tonnes on the NSR in 2024, 90 million in 2030
+          and 130 million in 2035
+          <a className="ref" href="#ref-43">
+            [43]
+          </a>
+          . Actual volume in 2024 reached only 37.9 million tonnes. The new
+          document replaces single targets with ranges: 70–109.1 million tonnes
+          by 2030 and 110–150.6 million by 2035
+          <a className="ref" href="#ref-42">
+            [42]
+          </a>
+          . The ceiling was raised again, but the floor was quietly lowered.
         </p>
 
         <p>
@@ -768,6 +797,27 @@ export default function Page() {
           tries to contain it”
           <a className="ref" href="#ref-10">
             [10]
+          </a>
+          .
+        </p>
+
+        <p>
+          Five weeks after the European programme, Moscow effectively answered
+          with a new Arctic strategy of its own. It explicitly ties the
+          development of the NSR, now framed as the core of a wider
+          “Trans-Arctic Transport Corridor”, to national defence. The document
+          claims NATO views the Arctic as a potential theatre of military
+          operations, practises force deployments including nuclear scenarios,
+          and expands intelligence gathering near Russia’s northern borders with
+          Finland, Sweden and “heightened interest” from Britain. For the first
+          time, it tasks Arctic regions with ensuring “mobilization readiness”,
+          preparing local economies and infrastructure to operate under wartime
+          conditions. It also mandates the modernisation of northern military
+          bases, integrated air, surface and underwater surveillance, and
+          stronger protection of energy and transport infrastructure, including
+          against aerial and sea drone attacks
+          <a className="ref" href="#ref-42">
+            [42]
           </a>
           .
         </p>
@@ -1156,6 +1206,35 @@ export default function Page() {
               Plan”, 05.11.2026. Analysis.{" "}
               <a href="https://www.csis.org/analysis/chinas-nuclear-energy-priorities-under-its-15th-five-year-plan">
                 csis.org
+              </a>
+            </li>
+            <li id="ref-40">
+              Interfax — “Путин дал команду на спуск ледокола ‘Ленинград’ на
+              воду”, 05.12.2026. In Russian.{" "}
+              <a href="https://www.interfax.ru/russia/1133579">interfax.ru</a>
+            </li>
+            <li id="ref-41">
+              Mediapaluba (Paluba.media) — “Балтийский завод ОСК спустил на воду
+              шестой атомный ледокол ‘Ленинград’ проекта 22220”, 05.12.2026. In
+              Russian; 2028 delivery as claimed.{" "}
+              <a href="https://paluba.media/news/231024">paluba.media</a>
+            </li>
+            <li id="ref-42">
+              Russian Presidential Decree No. 872 of 26.11.2026 — “On the
+              Strategy for the Development of the Arctic Zone of the Russian
+              Federation and Ensuring National Security in the Arctic”. In
+              Russian.{" "}
+              <a href="http://publication.pravo.gov.ru/document/0001202611260037">
+                pravo.gov.ru
+              </a>
+            </li>
+            <li id="ref-43">
+              Russian Presidential Decree No. 645 of 26.10.2020 — “On the
+              Strategy for the Development of the Arctic Zone of the Russian
+              Federation and Ensuring National Security through 2035”. In
+              Russian.{" "}
+              <a href="http://publication.pravo.gov.ru/Document/View/0001202010260033">
+                pravo.gov.ru
               </a>
             </li>
           </ol>
