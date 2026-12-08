@@ -218,7 +218,7 @@ export default function Page() {
               <td>
                 <strong>«Інгушетія»</strong>
               </td>
-              <td>600</td>
+              <td>630</td>
               <td>2019</td>
               <td>ЧФ · Новоросійськ</td>
               <td>у строю</td>
@@ -227,7 +227,7 @@ export default function Page() {
               <td>
                 <strong>«Грайворон»</strong>
               </td>
-              <td>622</td>
+              <td>600</td>
               <td>2021</td>
               <td>ЧФ · Новоросійськ</td>
               <td>у строю · ймовірно уражений 28.08.2025</td>
