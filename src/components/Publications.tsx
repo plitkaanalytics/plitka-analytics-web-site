@@ -14,44 +14,54 @@ const strings = {
 } satisfies Record<Locale, unknown>;
 
 /**
- * Картки партнерів без обгортки-секції: сторінка ставить їх під власним
- * заголовком, одразу після вступу.
+ * Рядок логотипів партнерів без обгортки-секції: сторінка ставить його під
+ * власним заголовком, одразу після вступу. Опис — у підказці при наведенні.
  */
 export function PartnerGrid({ locale }: { locale: Locale }) {
   if (partners.length === 0) return null;
 
   return (
-    <div className="grid-2">
+    <ul className="partner-strip">
       {partners.map((p) => {
         const name = locale === 'en' && p.nameEn ? p.nameEn : p.name;
         return (
-          <a
-            key={p.url}
-            className="partner-card"
-            href={p.url}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <li key={p.url} className="partner-strip__item">
             {/* Вордмарк уже містить назву, тож текстом її не дублюємо —
                 вона лишається в alt. Без логотипа показуємо саму назву. */}
             {p.logo ? (
-              <span className="partner-card__plate" style={{ background: p.logo.bg }}>
-                {p.logo.mark && <img className="partner-card__mark" src={p.logo.mark} alt="" />}
-                <img className="partner-card__logo" src={p.logo.src} alt={name} />
-              </span>
+              <a
+                className="partner-chip"
+                style={{ background: p.logo.bg }}
+                href={p.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {p.logo.mark && <img className="partner-chip__mark" src={p.logo.mark} alt="" />}
+                <img
+                  className={`partner-chip__logo${p.logo.tall ? ' partner-chip__logo--tall' : ''}`}
+                  src={p.logo.src}
+                  alt={name}
+                />
+              </a>
             ) : (
-              <span className="partner-card__plate partner-card__plate--bare">
-                <span className="partner-card__name">{name}</span>
-              </span>
+              <a
+                className="partner-chip partner-chip--bare"
+                href={p.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {name}
+              </a>
             )}
-            <span className="partner-card__body">
-              {p.kicker && <span className="partner-card__kicker">{p.kicker[locale]}</span>}
-              <span className="partner-card__desc">{p.desc[locale]}</span>
+            <span className="partner-tip" role="tooltip">
+              <span className="partner-tip__name">{name}</span>
+              {p.kicker && <span className="partner-tip__kicker">{p.kicker[locale]}</span>}
+              <span className="partner-tip__desc">{p.desc[locale]}</span>
             </span>
-          </a>
+          </li>
         );
       })}
-    </div>
+    </ul>
   );
 }
 

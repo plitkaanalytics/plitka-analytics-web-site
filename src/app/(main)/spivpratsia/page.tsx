@@ -10,18 +10,6 @@ export default function SpivpratsiaPage() {
           <div className="section__head">
             <h2 className="section__title">Співпраця</h2>
           </div>
-          <p
-            style={{
-              fontSize: "20px",
-              fontFamily: "var(--serif)",
-              fontStyle: "italic",
-              lineHeight: 1.5,
-              marginBottom: "32px",
-            }}
-          >
-            Наші матеріали виходять у партнерських виданнях, аналітики
-            коментують для медіа.
-          </p>
           <PartnerGrid locale="uk" />
         </div>
       </section>

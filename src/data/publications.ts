@@ -23,6 +23,8 @@ export interface Partner {
     bg: string;
     /** Емблема ліворуч від напису, якщо видання її має. */
     mark?: string;
+    /** Вордмарк у два рядки: у стандартному слоті він виходить задрібним. */
+    tall?: boolean;
   };
   url: string;
   /** Материнське медіа або ключовий партнер, якщо назва сама не пояснює. */
@@ -76,10 +78,42 @@ export const partners: Partner[] = [
   },
   {
     name: 'Wschody',
+    logo: {
+      src: '/images/partners/wschody.png',
+      bg: '#ffffff',
+    },
     url: 'https://wschody.net/pl/',
     desc: {
       uk: 'Емігрантський журнал російською й польською мовами про Росію, війну в Україні та польську політику.',
       en: 'An émigré magazine in Russian and Polish covering Russia, the war in Ukraine and Polish politics.',
+    },
+  },
+  {
+    name: 'Петро і Мазепа',
+    nameEn: 'Petro i Mazepa',
+    logo: {
+      src: '/images/partners/petro-i-mazepa.png',
+      bg: '#000000',
+      mark: '/images/partners/petro-i-mazepa-mark.png',
+    },
+    url: 'https://petrimazepa.com/',
+    desc: {
+      uk: 'Українське онлайн-медіа про політику, війну й суспільство. Гасло редакції — «за Україну і здоровий глузд».',
+      en: 'A Ukrainian online outlet covering politics, the war and society. Its motto: “for Ukraine and common sense”.',
+    },
+  },
+  {
+    name: 'Хочу вернуть',
+    nameEn: 'Khochu vernut',
+    logo: { src: '/images/partners/hochu-vernut.svg', bg: '#063088', tall: true },
+    url: 'https://hochuvernut.com/',
+    kicker: {
+      uk: 'Коордштаб з питань поводження з військовополоненими',
+      en: 'Coordination HQ for the Treatment of POWs',
+    },
+    desc: {
+      uk: 'База поранених і загиблих військових РФ, яку ведуть за підтримки ГУР МО України. Ми використовуємо її у своїх дослідженнях втрат.',
+      en: 'A database of wounded and killed Russian servicemen, run with the support of Ukraineʼs Defence Intelligence (HUR). We draw on it in our research into Russian losses.',
     },
   },
 ];

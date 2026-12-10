@@ -10,18 +10,6 @@ export default function PartnerPageEN() {
           <div className="section__head">
             <h2 className="section__title">Partner with us</h2>
           </div>
-          <p
-            style={{
-              fontSize: '20px',
-              fontFamily: 'var(--serif)',
-              fontStyle: 'italic',
-              lineHeight: 1.5,
-              marginBottom: '32px',
-            }}
-          >
-            Our material runs in partner outlets, and our analysts comment for
-            the media.
-          </p>
           <PartnerGrid locale="en" />
         </div>
       </section>
