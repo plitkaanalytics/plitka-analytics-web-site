@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CookieSettingsButton } from "@/components/CookieConsent";
 import { dict, type Locale } from "@/lib/i18n";
 
 export default function Footer({ locale = "uk" }: { locale?: Locale }) {
@@ -29,6 +30,8 @@ export default function Footer({ locale = "uk" }: { locale?: Locale }) {
           {navItems.map(({ href, label }) => (
             <Link key={href} href={href}>{label}</Link>
           ))}
+          <Link href={`${base}/privacy`}>{t.privacy}</Link>
+          <CookieSettingsButton locale={locale} />
         </nav>
       </div>
     </footer>
